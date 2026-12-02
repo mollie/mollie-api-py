@@ -12,6 +12,8 @@ from .draft_transfer_response import (
     DraftTransferResponseTypedDict,
 )
 from .entity_chargeback import EntityChargeback, EntityChargebackTypedDict
+from .entity_dispute import EntityDispute, EntityDisputeTypedDict
+from .entity_file import EntityFile, EntityFileTypedDict
 from .entity_payout_response import EntityPayoutResponse, EntityPayoutResponseTypedDict
 from .payment_link_response import PaymentLinkResponse, PaymentLinkResponseTypedDict
 from .payment_response import PaymentResponse, PaymentResponseTypedDict
@@ -102,6 +104,12 @@ class EntityWebhookEventWebhookEventTypes(str, Enum, metaclass=utils.OpenEnumMet
     UNMATCHED_CREDIT_TRANSFER_RETURN_FAILED = "unmatched-credit-transfer.return.failed"
     REPORT_COMPLETED = "report.completed"
     REPORT_FAILED = "report.failed"
+    DISPUTE_CREATED = "dispute.created"
+    DISPUTE_UPDATED = "dispute.updated"
+    DISPUTE_RESOLVED = "dispute.resolved"
+    FILE_ACCEPTED = "file.accepted"
+    FILE_REJECTED = "file.rejected"
+    FILE_FAILED = "file.failed"
     WILDCARD_ = "*"
 
 
@@ -110,7 +118,9 @@ EntityTypedDict = TypeAliasType(
     Union[
         BusinessAccountResponseTypedDict,
         EntityChargebackTypedDict,
+        EntityDisputeTypedDict,
         CaptureResponseTypedDict,
+        EntityFileTypedDict,
         RefundResponseTypedDict,
         EntityPayoutResponseTypedDict,
         TransferResponseTypedDict,
@@ -127,7 +137,9 @@ Entity = TypeAliasType(
     Union[
         BusinessAccountResponse,
         EntityChargeback,
+        EntityDispute,
         CaptureResponse,
+        EntityFile,
         RefundResponse,
         EntityPayoutResponse,
         TransferResponse,

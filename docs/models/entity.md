@@ -63,3 +63,15 @@ value: models.DraftTransferResponse = /* values here */
 value: models.BusinessAccountResponse = /* values here */
 ```
 
+### `models.EntityDispute`
+
+```python
+value: models.EntityDispute = /* values here */
+```
+
+### `models.EntityFile`
+
+```python
+value: models.EntityFile = /* values here */
+```
+

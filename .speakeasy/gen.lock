@@ -1,19 +1,19 @@
 lockVersion: ""
 id: ""
 management:
-  docChecksum: 86a079bcb9815920b2c98ce12c82d44f
+  docChecksum: d25df759f2117bc41458cc85f3cc9607
   docVersion: 1.0.0
-  speakeasyVersion: 1.812.1
-  generationVersion: 2.968.17
-  releaseVersion: 1.10.28
-  configChecksum: fc76c85eb9c8f6a910b8d7a48bc84cb6
+  speakeasyVersion: 1.813.1
+  generationVersion: 2.969.4
+  releaseVersion: 1.11.0
+  configChecksum: de096312fd3001c9c0889807fe551a0f
   repoURL: https://github.com/mollie/mollie-api-py.git
   installationURL: https://github.com/mollie/mollie-api-py.git
   published: true
 persistentEdits:
-  generation_id: 6125d819-5083-43a2-b953-43401bbb01ff
-  pristine_commit_hash: 7574159108b5781ca61c247b8b8d342e19016fd4
-  pristine_tree_hash: 71cd0734cc6babe185c62f6f90c96fa2c74b5e05
+  generation_id: 75e9d258-1884-45c6-9ca6-132b3ef1bb3f
+  pristine_commit_hash: 1b17dfb2ad21fb19c6d1529552221e4d53fcfd2a
+  pristine_tree_hash: 290c35a997e50c58b3468939af447f35683fb759
 features:
   python:
     additionalDependencies: 1.1.0
@@ -30,6 +30,7 @@ features:
     globalServerURLs: 3.2.1
     globals: 3.0.0
     groups: 3.0.1
+    ignores: 3.0.1
     inputOutputModels: 3.0.0
     methodArguments: 1.1.1
     methodSecurity: 3.0.3
@@ -564,8 +565,8 @@ trackedFiles:
     pristine_git_object: e60edba45fe1e297cdcb86976a0b158d4a1b750a
   docs/models/entity.md:
     id: 903c73579a5c
-    last_write_checksum: sha1:74300ac601e8a9ee17b50586a34318be93006030
-    pristine_git_object: 7b1abfda05e2833d17754b90f12278ead4652d55
+    last_write_checksum: sha1:cd31cce63589b8d9c9c5c16d6bb560dd5a936a69
+    pristine_git_object: f850f4d522c6a9fee5250bdaa342a958e0904b21
   docs/models/entitybalance.md:
     id: aa9b25037f5a
     last_write_checksum: sha1:c3961942149e135de00a4ad4965647e357df814a
@@ -666,6 +667,34 @@ trackedFiles:
     id: 388bbc5399a9
     last_write_checksum: sha1:837e2914147712fc5950ef07e2a23f2e4d6ce65a
     pristine_git_object: 9a029c5621f9b9eea9ad0832c1652a988642278f
+  docs/models/entitydispute.md:
+    id: ee9e9e6ceabd
+    last_write_checksum: sha1:9230b762e18249f5f2f89c2c52961353824c205d
+    pristine_git_object: 4a8338a4a71a7f73702340ae5d4d3a847db30af4
+  docs/models/entitydisputelinks.md:
+    id: 2dfafc55afc5
+    last_write_checksum: sha1:c9320e10fb4379b47c2c52bf6b9dc3dafca0d7c8
+    pristine_git_object: 4dc0c6fc4b051d68540f35d22063bbcdba77ebb5
+  docs/models/entitydisputereason.md:
+    id: 9a59d2473f5d
+    last_write_checksum: sha1:aada2672aa0cfef160072134c3f881ca82b9dc79
+    pristine_git_object: daeb154820b702dafb1eda318bf925002d0e6bd8
+  docs/models/entitydisputestatus.md:
+    id: c05c23c70948
+    last_write_checksum: sha1:44b830b9bb9f6b8a59310ea497b2cd018aaf2709
+    pristine_git_object: ba1dbecdd1126df1424553ba6c17bd493308dd41
+  docs/models/entityfile.md:
+    id: d99f91f834fd
+    last_write_checksum: sha1:d3dd36645de6dbd5ddf62eef2396746152be7427
+    pristine_git_object: 1859b29a8ccc634b61eedfd8c069922eb64520db
+  docs/models/entityfilelinks.md:
+    id: e7b1956d927f
+    last_write_checksum: sha1:abeecca9a93f930a75b70f04539825bb4bf3c395
+    pristine_git_object: e9f63560ad32f9422b9e5f2faaab33403334b1f3
+  docs/models/entityfilestatus.md:
+    id: f5ddc61c3c25
+    last_write_checksum: sha1:84abf6a922efbb9dc487cab9d842938453c8c18a
+    pristine_git_object: ec41dfa80868ba355a5dfa249bc996767b959f58
   docs/models/entityinvoice.md:
     id: 7f80794812d3
     last_write_checksum: sha1:003bab69f9d681ea1d23ab3e014f1ad8f9cc48b3
@@ -884,8 +913,8 @@ trackedFiles:
     pristine_git_object: b5789efb871223eea993e7a681280a93c1614805
   docs/models/entitywebhookeventwebhookeventtypes.md:
     id: 197b04a2a12d
-    last_write_checksum: sha1:708b3aaf6220a6a9e6bc24032d375934a6906adb
-    pristine_git_object: 0a443488db5a654c11397458ec21e9c007f8490f
+    last_write_checksum: sha1:b707b5b24baa9773254c7185f1ecda29430b4647
+    pristine_git_object: bb006788f4960254e37cea77b7345514f099c2ac
   docs/models/entitywebhooklinks.md:
     id: 604767b2d528
     last_write_checksum: sha1:0965d49ee2486504f0feb948f50c12937f22441f
@@ -2854,6 +2883,10 @@ trackedFiles:
     id: af47c728a319
     last_write_checksum: sha1:6d27852346837a1e8600a2e3b8908684744784f1
     pristine_git_object: b49d28a47e82613fe909445df94f95d66cea050c
+  docs/models/purpose.md:
+    id: 911feb51081e
+    last_write_checksum: sha1:b693fa136ede1c03d4f4a89905880e80a020e12e
+    pristine_git_object: b02a169fe13e584d5dd7ba6310f0fef354277c17
   docs/models/rate.md:
     id: 85de0d5f4416
     last_write_checksum: sha1:23e0dce582cc7b4c2711bc17edd86c86c8ca4220
@@ -3616,8 +3649,8 @@ trackedFiles:
     pristine_git_object: de8e10e1b03eabd5513f465e062ee5d44e8b0cc6
   docs/models/webhookeventtypes.md:
     id: 9f3a891e62d0
-    last_write_checksum: sha1:c9365194d4837661010ade92c3c858dd7198dccb
-    pristine_git_object: 84e198624e598720ecd3ae72044f16590a3c89ef
+    last_write_checksum: sha1:d6e975d5796bc3e6c74149adb9842913516abffa
+    pristine_git_object: c6ebee88fda19217cf334fe2f81a7b37e7f30cb0
   docs/models/webhookstatus.md:
     id: 68d3b89180be
     last_write_checksum: sha1:478687729a43a1a03d7825fe298e43cb6b4ecdd4
@@ -3776,8 +3809,8 @@ trackedFiles:
     pristine_git_object: cb9c15d314c1930557401074329ed7a737147919
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:fdcbecabe60d44d429273a593792293b14704bd6
-    pristine_git_object: d82201c7d41b17a0c4aed9a8c95ad5bd4cc035ee
+    last_write_checksum: sha1:8180c099026289a10e14e5e1956f925654c19b43
+    pristine_git_object: 38b6d17648800c5c1ced225c747ca16302790c7e
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:17dcc3fb79415ed986719b824a6c91ba8b8d3d71
@@ -3804,8 +3837,8 @@ trackedFiles:
     pristine_git_object: e8d4d3154ec8db4ccf1d3cc59ac088776b37863d
   src/mollie/_version.py:
     id: 04555310b049
-    last_write_checksum: sha1:0ffb3f0b9197485ef72e9f90750d272d75d1c324
-    pristine_git_object: dcfca7462c52709adfc6534674d4ab8253d660e9
+    last_write_checksum: sha1:2785a17c94c6f06eccd06650c20d249af6c90cb6
+    pristine_git_object: 74c1dba1e9e9889980797d0d5beed33b1ec59242
   src/mollie/accounts.py:
     id: 83fe34bf1ba6
     last_write_checksum: sha1:1a617d257696ed511e5a4f25d9cf450f2b33aa16
@@ -3876,8 +3909,8 @@ trackedFiles:
     pristine_git_object: ac69e9a62626f62902596ff1ca5c865c51eebfa9
   src/mollie/models/__init__.py:
     id: 6afa296e99ce
-    last_write_checksum: sha1:23ad42e40aaa6d8bd0f7496de7aed2f556399f75
-    pristine_git_object: e51d8680e581c9a802879a6fd1e17fb6f844c481
+    last_write_checksum: sha1:75acb91fa5a9dca8f55c7d6c5da90e4e60af6fda
+    pristine_git_object: 6e341846d97ede58c7f9d4b0f619c85a76341def
   src/mollie/models/account_currency.py:
     id: f3a9a568b45b
     last_write_checksum: sha1:6f8f783be0e2bb7c283c69992d4fc340ee70e4fd
@@ -4262,6 +4295,14 @@ trackedFiles:
     id: cfdfe6d3118f
     last_write_checksum: sha1:c9dbdb335d2924e85b8867b55deff735d4b0e69a
     pristine_git_object: 3175d918a1301e8344ec19f73ddd2c6d8c7e205f
+  src/mollie/models/entity_dispute.py:
+    id: db7679658b82
+    last_write_checksum: sha1:8e73c78105355d5a430bdcb988205c5f6da06728
+    pristine_git_object: e7bc31793261861e8ff105e19d127d3452b27afe
+  src/mollie/models/entity_file.py:
+    id: 77a7a97a5503
+    last_write_checksum: sha1:cb071f32000257a28350f7ee7bffa562e55fe948
+    pristine_git_object: bd46cacc39dd863cf0b69722fe1e5e923baa8b1b
   src/mollie/models/entity_invoice.py:
     id: c841e9894418
     last_write_checksum: sha1:755891e6d530afa3a921f009be736e70db3f1281
@@ -4320,8 +4361,8 @@ trackedFiles:
     pristine_git_object: be63676e77d661662ef25c5d51cd2124a0fa3f62
   src/mollie/models/entity_webhook_event.py:
     id: 2db7196b42ba
-    last_write_checksum: sha1:11a5f50cb51c064f5ba1f776c195fcba5e04b80e
-    pristine_git_object: 70f46336bf83be34ad5963a7e4d483aba61ca4e2
+    last_write_checksum: sha1:45bc4d065ddac48a6035c3a30fe28e46cf7cdc35
+    pristine_git_object: 06c90a69ea18ddfb6427855ce8ff195e5a6fdbf6
   src/mollie/models/error_response.py:
     id: db6489b710b3
     last_write_checksum: sha1:9a442cfe8e30760f983793aa1fc784d3e2c1481e
@@ -5432,8 +5473,8 @@ trackedFiles:
     pristine_git_object: 22cbf4fb830e1ad4efb037964a96a708fd0190f3
   src/mollie/models/webhook_event_types.py:
     id: 2e00ccde906c
-    last_write_checksum: sha1:aa15318d5c47ee0bc3975ef0abd056550ce62a56
-    pristine_git_object: b6fa69ac110828ddc4cd24c0e52f9f0f457a8af9
+    last_write_checksum: sha1:bdf668f512e2ed95fee5c00ae988e1a5ecab13c9
+    pristine_git_object: caf5076d5ba4546fd550a83ff45ff7200b1f0cc7
   src/mollie/models/webhook_status.py:
     id: 450da8431c7d
     last_write_checksum: sha1:3cb36590dc4b85d46178604969915de95b868f73
@@ -10178,3 +10219,4 @@ examples:
           application/hal+json: {"resource": "business-account", "id": "ba_nopqrstuvwxyz23456789A", "accountDetails": {"accountHolderName": "Mollie B.V.", "name": "Main Checking Account", "currency": "EUR", "iban": "NL95MLLE1234567890", "bic": "MLLENL2AXXX"}, "balance": {"total": {"currency": "EUR", "value": "0.00"}}, "status": "active", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://api.mollie.com/v2/business-accounts/accounts/ba_nopqrstuvwxyz23456789A", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/create-business-account", "type": "text/html"}}}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Python SDK Changes:\n* `client.webhooks.create()`: \n  *  `request_body.event_types.union(Array<webhook-event-types>)[]` **Changed**\n  *  `response.event_types[]` **Changed** (Breaking ⚠️)\n* `client.webhooks.list()`: \n  *  `request.event_types` **Changed**\n  *  `response._embedded.webhooks[].event_types[]` **Changed** (Breaking ⚠️)\n* `client.webhooks.update()`: \n  *  `request_body.event_types.union(Array<webhook-event-types>)[]` **Changed**\n  *  `response.event_types[]` **Changed** (Breaking ⚠️)\n* `client.webhooks.get()`:  `response.event_types[]` **Changed** (Breaking ⚠️)\n* `client.webhook_events.get()`:  `response` **Changed** (Breaking ⚠️)\n"
