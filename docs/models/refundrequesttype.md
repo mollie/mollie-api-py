@@ -1,13 +1,13 @@
-# Type
+# RefundRequestType
 
 The type of source. Currently only the source type `organization` is supported.
 
 ## Example Usage
 
 ```python
-from mollie.models import Type
+from mollie.models import RefundRequestType
 
-value = Type.ORGANIZATION
+value = RefundRequestType.ORGANIZATION
 ```
 
 

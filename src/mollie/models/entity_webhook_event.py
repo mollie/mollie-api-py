@@ -151,13 +151,13 @@ Entity = TypeAliasType(
 )
 
 
-class EmbeddedTypedDict(TypedDict):
+class EntityWebhookEventEmbeddedTypedDict(TypedDict):
     r"""Full payload of the event."""
 
     entity: NotRequired[EntityTypedDict]
 
 
-class Embedded(BaseModel):
+class EntityWebhookEventEmbedded(BaseModel):
     r"""Full payload of the event."""
 
     entity: Optional[Entity] = None
@@ -245,7 +245,7 @@ class EntityWebhookEventTypedDict(TypedDict):
     r"""The event's date time of creation."""
     links: EntityWebhookEventLinksTypedDict
     r"""An object with several relevant URLs. Every URL object will contain an `href` and a `type` field."""
-    embedded: NotRequired[Nullable[EmbeddedTypedDict]]
+    embedded: NotRequired[Nullable[EntityWebhookEventEmbeddedTypedDict]]
     r"""Full payload of the event."""
 
 
@@ -270,7 +270,7 @@ class EntityWebhookEvent(BaseModel):
     r"""An object with several relevant URLs. Every URL object will contain an `href` and a `type` field."""
 
     embedded: Annotated[
-        OptionalNullable[Embedded], pydantic.Field(alias="_embedded")
+        OptionalNullable[EntityWebhookEventEmbedded], pydantic.Field(alias="_embedded")
     ] = UNSET
     r"""Full payload of the event."""
 

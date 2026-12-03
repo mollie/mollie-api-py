@@ -1,15 +1,13 @@
-# Purpose
+# FilePurpose
 
 The purpose of the file.
 
 ## Example Usage
 
 ```python
-from mollie.models import Purpose
+from mollie.models import FilePurpose
 
-value = Purpose.DISPUTE_EVIDENCE
-
-# Open enum: unrecognized values are captured as UnrecognizedStr
+value = FilePurpose.DISPUTE_EVIDENCE
 ```
 
 

@@ -21,7 +21,7 @@ from typing import List, Optional
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
-class Type(str, Enum):
+class RefundRequestType(str, Enum):
     r"""The type of source. Currently only the source type `organization` is supported."""
 
     ORGANIZATION = "organization"
@@ -30,14 +30,14 @@ class Type(str, Enum):
 class RefundRequestSourceTypedDict(TypedDict):
     r"""Where the funds will be pulled back from."""
 
-    type: NotRequired[Type]
+    type: NotRequired[RefundRequestType]
     organization_id: NotRequired[str]
 
 
 class RefundRequestSource(BaseModel):
     r"""Where the funds will be pulled back from."""
 
-    type: Optional[Type] = None
+    type: Optional[RefundRequestType] = None
 
     organization_id: Annotated[
         Optional[str], pydantic.Field(alias="organizationId")

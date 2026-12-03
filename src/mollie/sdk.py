@@ -27,7 +27,9 @@ if TYPE_CHECKING:
     from mollie.clients import Clients
     from mollie.customers import Customers
     from mollie.delayed_routing import DelayedRouting
+    from mollie.disputes import Disputes
     from mollie.draft_transfers import DraftTransfers
+    from mollie.files import Files
     from mollie.invoices import Invoices
     from mollie.mandates import Mandates
     from mollie.methods import Methods
@@ -79,6 +81,8 @@ class ClientSDK(BaseSDK):
     wallets: "Wallets"
     payment_links: "PaymentLinks"
     terminals: "Terminals"
+    disputes: "Disputes"
+    files: "Files"
     delayed_routing: "DelayedRouting"
     customers: "Customers"
     mandates: "Mandates"
@@ -118,6 +122,8 @@ class ClientSDK(BaseSDK):
         "wallets": ("mollie.wallets", "Wallets"),
         "payment_links": ("mollie.payment_links", "PaymentLinks"),
         "terminals": ("mollie.terminals", "Terminals"),
+        "disputes": ("mollie.disputes", "Disputes"),
+        "files": ("mollie.files", "Files"),
         "delayed_routing": ("mollie.delayed_routing", "DelayedRouting"),
         "customers": ("mollie.customers", "Customers"),
         "mandates": ("mollie.mandates", "Mandates"),
