@@ -22,7 +22,7 @@ from typing import Optional
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
-class Purpose(str, Enum, metaclass=utils.OpenEnumMeta):
+class EntityFilePurpose(str, Enum, metaclass=utils.OpenEnumMeta):
     r"""The purpose of the file."""
 
     DISPUTE_EVIDENCE = "dispute-evidence"
@@ -97,7 +97,7 @@ class EntityFileTypedDict(TypedDict):
     r"""The original filename."""
     size_in_bytes: int
     r"""File size in bytes."""
-    purpose: Purpose
+    purpose: EntityFilePurpose
     status: EntityFileStatus
     links: EntityFileLinksTypedDict
     r"""An object with several URL objects relevant to the file. Every URL object will contain an `href` and a
@@ -133,7 +133,7 @@ class EntityFile(BaseModel):
     size_in_bytes: Annotated[int, pydantic.Field(alias="sizeInBytes")]
     r"""File size in bytes."""
 
-    purpose: Purpose
+    purpose: EntityFilePurpose
 
     status: EntityFileStatus
 
@@ -166,7 +166,7 @@ class EntityFile(BaseModel):
     def serialize_purpose(self, value):
         if isinstance(value, str):
             try:
-                return models.Purpose(value)
+                return models.EntityFilePurpose(value)
             except ValueError:
                 return value
         return value

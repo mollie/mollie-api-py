@@ -37,6 +37,7 @@ This documentation is for the new Mollie's SDK. You can find more details on how
   * [Available Resources and Operations](#available-resources-and-operations)
   * [Global Parameters](#global-parameters)
   * [Pagination](#pagination)
+  * [File uploads](#file-uploads)
   * [Retries](#retries)
   * [Webhook Signature Validation](#webhook-signature-validation)
   * [Error Handling](#error-handling)
@@ -396,12 +397,28 @@ client = ClientSDK(
 * [list](docs/sdks/delayedrouting/README.md#list) - List payment routes
 * [get](docs/sdks/delayedrouting/README.md#get) - Get a delayed route
 
+### [Disputes](docs/sdks/disputes/README.md)
+
+* [list_for_payment](docs/sdks/disputes/README.md#list_for_payment) - List payment disputes
+* [list](docs/sdks/disputes/README.md#list) - List disputes
+* [get](docs/sdks/disputes/README.md#get) - Get dispute
+* [list_defenses](docs/sdks/disputes/README.md#list_defenses) - List defenses
+* [create_defense](docs/sdks/disputes/README.md#create_defense) - Create defense
+* [create_resolution](docs/sdks/disputes/README.md#create_resolution) - Create dispute resolution
+* [get_defense](docs/sdks/disputes/README.md#get_defense) - Get defense
+
 ### [DraftTransfers](docs/sdks/drafttransfers/README.md)
 
 * [create](docs/sdks/drafttransfers/README.md#create) - Create draft transfer
 * [list](docs/sdks/drafttransfers/README.md#list) - List draft transfers
 * [get](docs/sdks/drafttransfers/README.md#get) - Get draft transfer
 * [cancel](docs/sdks/drafttransfers/README.md#cancel) - Cancel draft transfer
+
+### [Files](docs/sdks/files/README.md)
+
+* [list](docs/sdks/files/README.md#list) - List files
+* [upload](docs/sdks/files/README.md#upload) - Upload file
+* [get](docs/sdks/files/README.md#get) - Get file
 
 ### [Invoices](docs/sdks/invoices/README.md)
 
@@ -643,6 +660,43 @@ with ClientSDK(
 
 ```
 <!-- End Pagination [pagination] -->
+
+<!-- Start File uploads [file-upload] -->
+## File uploads
+
+Certain SDK methods accept file objects as part of a request body or multi-part request. It is possible and typically recommended to upload files as a stream rather than reading the entire contents into memory. This avoids excessive memory consumption and potentially crashing with out-of-memory errors when working with very large files. The following example demonstrates how to attach a file stream to a request.
+
+> [!TIP]
+>
+> For endpoints that handle file uploads bytes arrays can also be used. However, using streams is recommended for large files.
+>
+
+```python
+import mollie
+from mollie import ClientSDK
+import os
+
+
+with ClientSDK(
+    security=mollie.Security(
+        api_key=os.getenv("CLIENT_API_KEY"),
+    ),
+) as client_sdk:
+
+    res = client_sdk.files.upload(request_body={
+        "file": {
+            "file_name": "example.file",
+            "content": open("example.file", "rb"),
+        },
+        "purpose": mollie.FilePurpose.DISPUTE_EVIDENCE,
+        "profile_id": "pfl_5B8cwPMGnU",
+    }, idempotency_key="123e4567-e89b-12d3-a456-426", x_client_signature="MEUCIQDx8sJvK3z...", x_client_signed_at="2025-01-01T12:00:00Z")
+
+    # Handle response
+    print(res)
+
+```
+<!-- End File uploads [file-upload] -->
 
 <!-- Start Retries [retries] -->
 ## Retries

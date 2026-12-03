@@ -44,7 +44,7 @@ with ClientSDK(
                     "value": "10.00",
                 },
                 "source": {
-                    "type": mollie.Type.ORGANIZATION,
+                    "type": mollie.RefundRequestType.ORGANIZATION,
                     "organization_id": "org_1234567",
                 },
             },
@@ -85,7 +85,7 @@ with ClientSDK(
                     "value": "10.00",
                 },
                 "source": {
-                    "type": mollie.Type.ORGANIZATION,
+                    "type": mollie.RefundRequestType.ORGANIZATION,
                     "organization_id": "org_1234567",
                 },
             },

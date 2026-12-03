@@ -37,6 +37,7 @@ This documentation is for the new Mollie's SDK. You can find more details on how
   * [Available Resources and Operations](https://github.com/mollie/mollie-api-py/blob/master/#available-resources-and-operations)
   * [Global Parameters](https://github.com/mollie/mollie-api-py/blob/master/#global-parameters)
   * [Pagination](https://github.com/mollie/mollie-api-py/blob/master/#pagination)
+  * [File uploads](https://github.com/mollie/mollie-api-py/blob/master/#file-uploads)
   * [Retries](https://github.com/mollie/mollie-api-py/blob/master/#retries)
   * [Webhook Signature Validation](https://github.com/mollie/mollie-api-py/blob/master/#webhook-signature-validation)
   * [Error Handling](https://github.com/mollie/mollie-api-py/blob/master/#error-handling)
@@ -396,12 +397,28 @@ client = ClientSDK(
 * [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/delayedrouting/README.md#list) - List payment routes
 * [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/delayedrouting/README.md#get) - Get a delayed route
 
+### [Disputes](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md)
+
+* [list_for_payment](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#list_for_payment) - List payment disputes
+* [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#list) - List disputes
+* [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#get) - Get dispute
+* [list_defenses](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#list_defenses) - List defenses
+* [create_defense](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#create_defense) - Create defense
+* [create_resolution](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#create_resolution) - Create dispute resolution
+* [get_defense](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/disputes/README.md#get_defense) - Get defense
+
 ### [DraftTransfers](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/drafttransfers/README.md)
 
 * [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/drafttransfers/README.md#create) - Create draft transfer
 * [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/drafttransfers/README.md#list) - List draft transfers
 * [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/drafttransfers/README.md#get) - Get draft transfer
 * [cancel](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/drafttransfers/README.md#cancel) - Cancel draft transfer
+
+### [Files](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md)
+
+* [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#list) - List files
+* [upload](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#upload) - Upload file
+* [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#get) - Get file
 
 ### [Invoices](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoices/README.md)
 
@@ -643,6 +660,43 @@ with ClientSDK(
 
 ```
 <!-- End Pagination [pagination] -->
+
+<!-- Start File uploads [file-upload] -->
+## File uploads
+
+Certain SDK methods accept file objects as part of a request body or multi-part request. It is possible and typically recommended to upload files as a stream rather than reading the entire contents into memory. This avoids excessive memory consumption and potentially crashing with out-of-memory errors when working with very large files. The following example demonstrates how to attach a file stream to a request.
+
+> [!TIP]
+>
+> For endpoints that handle file uploads bytes arrays can also be used. However, using streams is recommended for large files.
+>
+
+```python
+import mollie
+from mollie import ClientSDK
+import os
+
+
+with ClientSDK(
+    security=mollie.Security(
+        api_key=os.getenv("CLIENT_API_KEY"),
+    ),
+) as client_sdk:
+
+    res = client_sdk.files.upload(request_body={
+        "file": {
+            "file_name": "example.file",
+            "content": open("example.file", "rb"),
+        },
+        "purpose": mollie.FilePurpose.DISPUTE_EVIDENCE,
+        "profile_id": "pfl_5B8cwPMGnU",
+    }, idempotency_key="123e4567-e89b-12d3-a456-426", x_client_signature="MEUCIQDx8sJvK3z...", x_client_signed_at="2025-01-01T12:00:00Z")
+
+    # Handle response
+    print(res)
+
+```
+<!-- End File uploads [file-upload] -->
 
 <!-- Start Retries [retries] -->
 ## Retries
