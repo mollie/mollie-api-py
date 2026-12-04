@@ -127,8 +127,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst disputes = await client.disputes.listForPayment({\n  paymentId: 'tr_5B8cwPMGnU6qLbRvo7qEZo',\n  limit: 10,\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    disputes = client_sdk.disputes.list_for_payment(\n        payment_id="tr_5B8cwPMGnU6qLbRvo7qEZo",\n        limit=10,\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -305,8 +311,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst disputes = await client.disputes.listForPayment({\n  paymentId: 'tr_5B8cwPMGnU6qLbRvo7qEZo',\n  limit: 10,\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    disputes = client_sdk.disputes.list_for_payment(\n        payment_id="tr_5B8cwPMGnU6qLbRvo7qEZo",\n        limit=10,\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -507,8 +519,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst disputes = await client.disputes.list({\n  sortUpdatedAt: 'asc',\n  updatedSince: new Date('2026-01-15T10:30:00Z'),\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'from datetime import datetime, timezone\nimport mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    disputes = client_sdk.disputes.list(\n        sort_updated_at=mollie.DisputeSortUpdatedAt.ASC,\n        updated_since=datetime(2026, 1, 15, 10, 30, tzinfo=timezone.utc),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -709,8 +727,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst disputes = await client.disputes.list({\n  sortUpdatedAt: 'asc',\n  updatedSince: new Date('2026-01-15T10:30:00Z'),\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'from datetime import datetime, timezone\nimport mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    disputes = client_sdk.disputes.list(\n        sort_updated_at=mollie.DisputeSortUpdatedAt.ASC,\n        updated_since=datetime(2026, 1, 15, 10, 30, tzinfo=timezone.utc),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -889,8 +913,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst dispute = await client.disputes.get({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    dispute = client_sdk.disputes.get(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1026,8 +1056,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst dispute = await client.disputes.get({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    dispute = client_sdk.disputes.get(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1167,8 +1203,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defenses = await client.disputes.listDefenses({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defenses = client_sdk.disputes.list_defenses(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1345,8 +1387,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defenses = await client.disputes.listDefenses({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defenses = client_sdk.disputes.list_defenses(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1534,8 +1582,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defense = await client.disputes.createDefense({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  idempotencyKey: '123e4567-e89b-12d3-a456-426614174000',\n  createDefenseRequest: {\n    description: 'Customer received and used the product before disputing',\n    evidence: [\n      {\n        fileId: 'file_1A2B3C4D5E',\n        description: 'Shipping confirmation',\n        type: 'shipping-proof',\n      },\n    ],\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defense = client_sdk.disputes.create_defense(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        idempotency_key="123e4567-e89b-12d3-a456-426614174000",\n        create_defense_request=mollie.CreateDefenseRequest(\n            description="Customer received and used the product before disputing",\n            evidence=[\n                mollie.CreateDefenseRequestEvidence(\n                    file_id="file_1A2B3C4D5E",\n                    description="Shipping confirmation",\n                    type=mollie.EvidenceType.SHIPPING_PROOF,\n                ),\n            ],\n        ),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1688,8 +1742,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defense = await client.disputes.createDefense({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  idempotencyKey: '123e4567-e89b-12d3-a456-426614174000',\n  createDefenseRequest: {\n    description: 'Customer received and used the product before disputing',\n    evidence: [\n      {\n        fileId: 'file_1A2B3C4D5E',\n        description: 'Shipping confirmation',\n        type: 'shipping-proof',\n      },\n    ],\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defense = client_sdk.disputes.create_defense(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        idempotency_key="123e4567-e89b-12d3-a456-426614174000",\n        create_defense_request=mollie.CreateDefenseRequest(\n            description="Customer received and used the product before disputing",\n            evidence=[\n                mollie.CreateDefenseRequestEvidence(\n                    file_id="file_1A2B3C4D5E",\n                    description="Shipping confirmation",\n                    type=mollie.EvidenceType.SHIPPING_PROOF,\n                ),\n            ],\n        ),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -1850,8 +1910,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nawait client.disputes.createResolution({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  idempotencyKey: '123e4567-e89b-12d3-a456-426614174000',\n  requestBody: {\n    type: 'loss-accepted',\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    client_sdk.disputes.create_resolution(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        idempotency_key="123e4567-e89b-12d3-a456-426614174000",\n        request_body=mollie.CreateDisputeResolutionRequestBody(\n            type=mollie.ResolutionType.LOSS_ACCEPTED,\n        ),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -2012,8 +2078,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nawait client.disputes.createResolution({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  idempotencyKey: '123e4567-e89b-12d3-a456-426614174000',\n  requestBody: {\n    type: 'loss-accepted',\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    client_sdk.disputes.create_resolution(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        idempotency_key="123e4567-e89b-12d3-a456-426614174000",\n        request_body=mollie.CreateDisputeResolutionRequestBody(\n            type=mollie.ResolutionType.LOSS_ACCEPTED,\n        ),\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -2154,8 +2226,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defense = await client.disputes.getDefense({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  defenseId: 'dspd_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defense = client_sdk.disputes.get_defense(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        defense_id="dspd_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -2291,8 +2369,14 @@ class Disputes(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst defense = await client.disputes.getDefense({\n  disputeId: 'dsp_5B8cwPMGnU6qLbRvo7qEZo',\n  defenseId: 'dspd_5B8cwPMGnU6qLbRvo7qEZo',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    defense = client_sdk.disputes.get_defense(\n        dispute_id="dsp_5B8cwPMGnU6qLbRvo7qEZo",\n        defense_id="dspd_5B8cwPMGnU6qLbRvo7qEZo",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }

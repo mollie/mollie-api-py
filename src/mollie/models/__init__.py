@@ -35,6 +35,7 @@ if TYPE_CHECKING:
     from .balance_transfer_status_reason_response import (
         BalanceTransferStatusReasonResponse,
     )
+    from .billing_configuration_embed import BillingConfigurationEmbed
     from .billingaddress import BillingAddress, BillingAddressTypedDict
     from .business_account_response import (
         BusinessAccountResponse,
@@ -147,7 +148,23 @@ if TYPE_CHECKING:
         CreateDraftTransferRequestRequest,
         CreateDraftTransferRequestRequestTypedDict,
     )
+    from .create_invoice_template_request import (
+        CreateInvoiceTemplateRequest,
+        CreateInvoiceTemplateRequestTypedDict,
+    )
+    from .create_invoice_templateop import (
+        CreateInvoiceTemplateRequestRequest,
+        CreateInvoiceTemplateRequestRequestTypedDict,
+    )
     from .create_mandateop import CreateMandateRequest, CreateMandateRequestTypedDict
+    from .create_or_update_tax_scheme_request import (
+        CreateOrUpdateTaxSchemeRequest,
+        CreateOrUpdateTaxSchemeRequestTransactionFees,
+        CreateOrUpdateTaxSchemeRequestTransactionFeesTypedDict,
+        CreateOrUpdateTaxSchemeRequestTypedDict,
+        CreateOrUpdateTaxSchemeRequestVat,
+        CreateOrUpdateTaxSchemeRequestVatTypedDict,
+    )
     from .create_payment_linkop import (
         CreatePaymentLinkApplicationFee,
         CreatePaymentLinkApplicationFeeTypedDict,
@@ -173,6 +190,10 @@ if TYPE_CHECKING:
     from .create_subscriptionop import (
         CreateSubscriptionRequest,
         CreateSubscriptionRequestTypedDict,
+    )
+    from .create_tax_schemeop import (
+        CreateTaxSchemeRequest,
+        CreateTaxSchemeRequestTypedDict,
     )
     from .create_transferop import CreateTransferRequest, CreateTransferRequestTypedDict
     from .create_webhook import (
@@ -208,6 +229,10 @@ if TYPE_CHECKING:
         DeleteCustomerRequestBodyTypedDict,
         DeleteCustomerRequestTypedDict,
     )
+    from .delete_invoice_templateop import (
+        DeleteInvoiceTemplateRequest,
+        DeleteInvoiceTemplateRequestTypedDict,
+    )
     from .delete_payment_linkop import (
         DeletePaymentLinkRequest,
         DeletePaymentLinkRequestBody,
@@ -218,6 +243,10 @@ if TYPE_CHECKING:
     from .delete_sales_invoiceop import (
         DeleteSalesInvoiceRequest,
         DeleteSalesInvoiceRequestTypedDict,
+    )
+    from .delete_tax_schemeop import (
+        DeleteTaxSchemeRequest,
+        DeleteTaxSchemeRequestTypedDict,
     )
     from .delete_values_sales_invoice import (
         DeleteValuesSalesInvoice,
@@ -349,6 +378,12 @@ if TYPE_CHECKING:
         EntityBalanceTransferResponseStatusReasonTypedDict,
         EntityBalanceTransferResponseTypedDict,
     )
+    from .entity_billing_configuration import (
+        EntityBillingConfiguration,
+        EntityBillingConfigurationEmbedded,
+        EntityBillingConfigurationEmbeddedTypedDict,
+        EntityBillingConfigurationTypedDict,
+    )
     from .entity_capability import EntityCapability, EntityCapabilityTypedDict
     from .entity_capability_requirement import (
         EntityCapabilityRequirement,
@@ -425,6 +460,12 @@ if TYPE_CHECKING:
         EntityInvoiceTypedDict,
         EntityInvoiceVatAmount,
         EntityInvoiceVatAmountTypedDict,
+    )
+    from .entity_invoice_template import (
+        EntityInvoiceTemplate,
+        EntityInvoiceTemplateLinks,
+        EntityInvoiceTemplateLinksTypedDict,
+        EntityInvoiceTemplateTypedDict,
     )
     from .entity_method_get import (
         EntityMethodGet,
@@ -516,6 +557,16 @@ if TYPE_CHECKING:
         Revenue,
         RevenueTypedDict,
     )
+    from .entity_tax_scheme import (
+        EntityTaxScheme,
+        EntityTaxSchemeLinks,
+        EntityTaxSchemeLinksTypedDict,
+        EntityTaxSchemeTransactionFees,
+        EntityTaxSchemeTransactionFeesTypedDict,
+        EntityTaxSchemeTypedDict,
+        EntityTaxSchemeVat,
+        EntityTaxSchemeVatTypedDict,
+    )
     from .entity_terminal import (
         EntityTerminal,
         EntityTerminalLinks,
@@ -578,6 +629,10 @@ if TYPE_CHECKING:
         GetBalanceGlobalsTypedDict,
         GetBalanceRequest,
         GetBalanceRequestTypedDict,
+    )
+    from .get_billing_configurationop import (
+        GetBillingConfigurationRequest,
+        GetBillingConfigurationRequestTypedDict,
     )
     from .get_business_account_transactionop import (
         GetBusinessAccountTransactionGlobals,
@@ -654,6 +709,10 @@ if TYPE_CHECKING:
         GetDraftTransferRequestTypedDict,
     )
     from .get_fileop import GetFileRequest, GetFileRequestTypedDict
+    from .get_invoice_templateop import (
+        GetInvoiceTemplateRequest,
+        GetInvoiceTemplateRequestTypedDict,
+    )
     from .get_invoiceop import GetInvoiceRequest, GetInvoiceRequestTypedDict
     from .get_mandateop import (
         GetMandateGlobals,
@@ -789,6 +848,7 @@ if TYPE_CHECKING:
         GetSubscriptionRequest,
         GetSubscriptionRequestTypedDict,
     )
+    from .get_tax_schemeop import GetTaxSchemeRequest, GetTaxSchemeRequestTypedDict
     from .get_terminalop import (
         GetTerminalGlobals,
         GetTerminalGlobalsTypedDict,
@@ -824,6 +884,12 @@ if TYPE_CHECKING:
         GiftcardStatus,
         GiftcardTypedDict,
     )
+    from .invoice_template_delivery_method import InvoiceTemplateDeliveryMethod
+    from .invoice_template_delivery_method_response import (
+        InvoiceTemplateDeliveryMethodResponse,
+    )
+    from .invoice_template_locale import InvoiceTemplateLocale
+    from .invoice_template_locale_response import InvoiceTemplateLocaleResponse
     from .line_categories import LineCategories
     from .line_categories_response import LineCategoriesResponse
     from .list_all_chargebacksop import (
@@ -1132,6 +1198,12 @@ if TYPE_CHECKING:
         ListEntityInvoiceVatAmount,
         ListEntityInvoiceVatAmountTypedDict,
     )
+    from .list_entity_invoice_template import (
+        ListEntityInvoiceTemplate,
+        ListEntityInvoiceTemplateLinks,
+        ListEntityInvoiceTemplateLinksTypedDict,
+        ListEntityInvoiceTemplateTypedDict,
+    )
     from .list_entity_method import (
         ListEntityMethod,
         ListEntityMethodID,
@@ -1180,6 +1252,16 @@ if TYPE_CHECKING:
         ListEntityPermissionLinksTypedDict,
         ListEntityPermissionTypedDict,
     )
+    from .list_entity_tax_scheme import (
+        ListEntityTaxScheme,
+        ListEntityTaxSchemeLinks,
+        ListEntityTaxSchemeLinksTypedDict,
+        ListEntityTaxSchemeTransactionFees,
+        ListEntityTaxSchemeTransactionFeesTypedDict,
+        ListEntityTaxSchemeTypedDict,
+        ListEntityTaxSchemeVat,
+        ListEntityTaxSchemeVatTypedDict,
+    )
     from .list_entity_terminal import (
         ListEntityTerminal,
         ListEntityTerminalLinks,
@@ -1216,6 +1298,16 @@ if TYPE_CHECKING:
         ListFilesResponseBody,
         ListFilesResponseBodyTypedDict,
         ListFilesResponseTypedDict,
+    )
+    from .list_invoice_templatesop import (
+        ListInvoiceTemplatesEmbedded,
+        ListInvoiceTemplatesEmbeddedTypedDict,
+        ListInvoiceTemplatesRequest,
+        ListInvoiceTemplatesRequestTypedDict,
+        ListInvoiceTemplatesResponse,
+        ListInvoiceTemplatesResponseBody,
+        ListInvoiceTemplatesResponseBodyTypedDict,
+        ListInvoiceTemplatesResponseTypedDict,
     )
     from .list_invoicesop import (
         ListInvoicesEmbedded,
@@ -1562,6 +1654,16 @@ if TYPE_CHECKING:
         ListSubscriptionsResponseBodyTypedDict,
         ListSubscriptionsResponseTypedDict,
     )
+    from .list_tax_schemesop import (
+        ListTaxSchemesEmbedded,
+        ListTaxSchemesEmbeddedTypedDict,
+        ListTaxSchemesRequest,
+        ListTaxSchemesRequestTypedDict,
+        ListTaxSchemesResponse,
+        ListTaxSchemesResponseBody,
+        ListTaxSchemesResponseBodyTypedDict,
+        ListTaxSchemesResponseTypedDict,
+    )
     from .list_terminalsop import (
         ListTerminalsEmbedded,
         ListTerminalsEmbeddedTypedDict,
@@ -1809,6 +1911,10 @@ if TYPE_CHECKING:
         RequestApplePayPaymentSessionRequestBodyTypedDict,
         RequestApplePayPaymentSessionRequestTypedDict,
     )
+    from .request_update_billing_configuration import (
+        RequestUpdateBillingConfiguration,
+        RequestUpdateBillingConfigurationTypedDict,
+    )
     from .resolution_type import ResolutionType
     from .responsevalidationerror import ResponseValidationError
     from .return_unmatched_credit_transferop import (
@@ -2025,6 +2131,8 @@ if TYPE_CHECKING:
         SubscriptionResponseStatus,
         SubscriptionResponseTypedDict,
     )
+    from .tax_scheme_vat_treatment import TaxSchemeVatTreatment
+    from .tax_scheme_vat_treatment_response import TaxSchemeVatTreatmentResponse
     from .terminal_brand import TerminalBrand
     from .terminal_model import TerminalModel
     from .terminals_get_pairing_codeop import (
@@ -2103,11 +2211,23 @@ if TYPE_CHECKING:
         UnmatchedCreditTransferMatchRequestTypedDict,
     )
     from .unmatched_credit_transfer_status import UnmatchedCreditTransferStatus
+    from .update_billing_configurationop import (
+        UpdateBillingConfigurationRequest,
+        UpdateBillingConfigurationRequestTypedDict,
+    )
     from .update_customerop import (
         UpdateCustomerRequest,
         UpdateCustomerRequestBody,
         UpdateCustomerRequestBodyTypedDict,
         UpdateCustomerRequestTypedDict,
+    )
+    from .update_invoice_template_request import (
+        UpdateInvoiceTemplateRequest,
+        UpdateInvoiceTemplateRequestTypedDict,
+    )
+    from .update_invoice_templateop import (
+        UpdateInvoiceTemplateRequestRequest,
+        UpdateInvoiceTemplateRequestRequestTypedDict,
     )
     from .update_payment_linkop import (
         UpdatePaymentLinkRequest,
@@ -2138,6 +2258,10 @@ if TYPE_CHECKING:
         UpdateSubscriptionRequestBody,
         UpdateSubscriptionRequestBodyTypedDict,
         UpdateSubscriptionRequestTypedDict,
+    )
+    from .update_tax_schemeop import (
+        UpdateTaxSchemeRequest,
+        UpdateTaxSchemeRequestTypedDict,
     )
     from .update_webhookop import (
         UpdateWebhookEventTypes,
@@ -2221,6 +2345,7 @@ __all__ = [
     "BalanceTypedDict",
     "BillingAddress",
     "BillingAddressTypedDict",
+    "BillingConfigurationEmbed",
     "BusinessAccountResponse",
     "BusinessAccountResponseLinks",
     "BusinessAccountResponseLinksTypedDict",
@@ -2318,8 +2443,18 @@ __all__ = [
     "CreateDraftTransferRequestRequest",
     "CreateDraftTransferRequestRequestTypedDict",
     "CreateDraftTransferRequestTypedDict",
+    "CreateInvoiceTemplateRequest",
+    "CreateInvoiceTemplateRequestRequest",
+    "CreateInvoiceTemplateRequestRequestTypedDict",
+    "CreateInvoiceTemplateRequestTypedDict",
     "CreateMandateRequest",
     "CreateMandateRequestTypedDict",
+    "CreateOrUpdateTaxSchemeRequest",
+    "CreateOrUpdateTaxSchemeRequestTransactionFees",
+    "CreateOrUpdateTaxSchemeRequestTransactionFeesTypedDict",
+    "CreateOrUpdateTaxSchemeRequestTypedDict",
+    "CreateOrUpdateTaxSchemeRequestVat",
+    "CreateOrUpdateTaxSchemeRequestVatTypedDict",
     "CreatePaymentLinkApplicationFee",
     "CreatePaymentLinkApplicationFeeTypedDict",
     "CreatePaymentLinkRequest",
@@ -2344,6 +2479,8 @@ __all__ = [
     "CreateSessionRequestTypedDict",
     "CreateSubscriptionRequest",
     "CreateSubscriptionRequestTypedDict",
+    "CreateTaxSchemeRequest",
+    "CreateTaxSchemeRequestTypedDict",
     "CreateTransferRequest",
     "CreateTransferRequestTypedDict",
     "CreateWebhook",
@@ -2372,6 +2509,8 @@ __all__ = [
     "DeleteCustomerRequestBody",
     "DeleteCustomerRequestBodyTypedDict",
     "DeleteCustomerRequestTypedDict",
+    "DeleteInvoiceTemplateRequest",
+    "DeleteInvoiceTemplateRequestTypedDict",
     "DeletePaymentLinkRequest",
     "DeletePaymentLinkRequestBody",
     "DeletePaymentLinkRequestBodyTypedDict",
@@ -2380,6 +2519,8 @@ __all__ = [
     "DeleteProfileRequestTypedDict",
     "DeleteSalesInvoiceRequest",
     "DeleteSalesInvoiceRequestTypedDict",
+    "DeleteTaxSchemeRequest",
+    "DeleteTaxSchemeRequestTypedDict",
     "DeleteValuesSalesInvoice",
     "DeleteValuesSalesInvoiceTypedDict",
     "DeleteWebhookRequest",
@@ -2455,6 +2596,10 @@ __all__ = [
     "EntityBalanceTransferThresholdTypedDict",
     "EntityBalanceTransferTypedDict",
     "EntityBalanceTypedDict",
+    "EntityBillingConfiguration",
+    "EntityBillingConfigurationEmbedded",
+    "EntityBillingConfigurationEmbeddedTypedDict",
+    "EntityBillingConfigurationTypedDict",
     "EntityCapability",
     "EntityCapabilityRequirement",
     "EntityCapabilityRequirementLinks",
@@ -2513,6 +2658,10 @@ __all__ = [
     "EntityInvoiceNetAmount",
     "EntityInvoiceNetAmountTypedDict",
     "EntityInvoiceStatus",
+    "EntityInvoiceTemplate",
+    "EntityInvoiceTemplateLinks",
+    "EntityInvoiceTemplateLinksTypedDict",
+    "EntityInvoiceTemplateTypedDict",
     "EntityInvoiceTypedDict",
     "EntityInvoiceVatAmount",
     "EntityInvoiceVatAmountTypedDict",
@@ -2578,6 +2727,14 @@ __all__ = [
     "EntitySettlementAmountTypedDict",
     "EntitySettlementStatus",
     "EntitySettlementTypedDict",
+    "EntityTaxScheme",
+    "EntityTaxSchemeLinks",
+    "EntityTaxSchemeLinksTypedDict",
+    "EntityTaxSchemeTransactionFees",
+    "EntityTaxSchemeTransactionFeesTypedDict",
+    "EntityTaxSchemeTypedDict",
+    "EntityTaxSchemeVat",
+    "EntityTaxSchemeVatTypedDict",
     "EntityTerminal",
     "EntityTerminalLinks",
     "EntityTerminalLinksTypedDict",
@@ -2630,6 +2787,8 @@ __all__ = [
     "GetBalanceReportRequestTypedDict",
     "GetBalanceRequest",
     "GetBalanceRequestTypedDict",
+    "GetBillingConfigurationRequest",
+    "GetBillingConfigurationRequestTypedDict",
     "GetBusinessAccountGlobals",
     "GetBusinessAccountGlobalsTypedDict",
     "GetBusinessAccountRequest",
@@ -2684,6 +2843,8 @@ __all__ = [
     "GetFileRequestTypedDict",
     "GetInvoiceRequest",
     "GetInvoiceRequestTypedDict",
+    "GetInvoiceTemplateRequest",
+    "GetInvoiceTemplateRequestTypedDict",
     "GetMandateGlobals",
     "GetMandateGlobalsTypedDict",
     "GetMandateRequest",
@@ -2784,6 +2945,8 @@ __all__ = [
     "GetSubscriptionGlobalsTypedDict",
     "GetSubscriptionRequest",
     "GetSubscriptionRequestTypedDict",
+    "GetTaxSchemeRequest",
+    "GetTaxSchemeRequestTypedDict",
     "GetTerminalGlobals",
     "GetTerminalGlobalsTypedDict",
     "GetTerminalRequest",
@@ -2807,6 +2970,10 @@ __all__ = [
     "GiftcardLinksTypedDict",
     "GiftcardStatus",
     "GiftcardTypedDict",
+    "InvoiceTemplateDeliveryMethod",
+    "InvoiceTemplateDeliveryMethodResponse",
+    "InvoiceTemplateLocale",
+    "InvoiceTemplateLocaleResponse",
     "LineCategories",
     "LineCategoriesResponse",
     "Links",
@@ -3058,6 +3225,10 @@ __all__ = [
     "ListEntityInvoiceNetAmount",
     "ListEntityInvoiceNetAmountTypedDict",
     "ListEntityInvoiceStatus",
+    "ListEntityInvoiceTemplate",
+    "ListEntityInvoiceTemplateLinks",
+    "ListEntityInvoiceTemplateLinksTypedDict",
+    "ListEntityInvoiceTemplateTypedDict",
     "ListEntityInvoiceTypedDict",
     "ListEntityInvoiceVatAmount",
     "ListEntityInvoiceVatAmountTypedDict",
@@ -3099,6 +3270,14 @@ __all__ = [
     "ListEntityPermissionLinks",
     "ListEntityPermissionLinksTypedDict",
     "ListEntityPermissionTypedDict",
+    "ListEntityTaxScheme",
+    "ListEntityTaxSchemeLinks",
+    "ListEntityTaxSchemeLinksTypedDict",
+    "ListEntityTaxSchemeTransactionFees",
+    "ListEntityTaxSchemeTransactionFeesTypedDict",
+    "ListEntityTaxSchemeTypedDict",
+    "ListEntityTaxSchemeVat",
+    "ListEntityTaxSchemeVatTypedDict",
     "ListEntityTerminal",
     "ListEntityTerminalLinks",
     "ListEntityTerminalLinksTypedDict",
@@ -3128,6 +3307,14 @@ __all__ = [
     "ListFilesResponseBody",
     "ListFilesResponseBodyTypedDict",
     "ListFilesResponseTypedDict",
+    "ListInvoiceTemplatesEmbedded",
+    "ListInvoiceTemplatesEmbeddedTypedDict",
+    "ListInvoiceTemplatesRequest",
+    "ListInvoiceTemplatesRequestTypedDict",
+    "ListInvoiceTemplatesResponse",
+    "ListInvoiceTemplatesResponseBody",
+    "ListInvoiceTemplatesResponseBodyTypedDict",
+    "ListInvoiceTemplatesResponseTypedDict",
     "ListInvoicesEmbedded",
     "ListInvoicesEmbeddedTypedDict",
     "ListInvoicesRequest",
@@ -3416,6 +3603,14 @@ __all__ = [
     "ListSubscriptionsResponseBody",
     "ListSubscriptionsResponseBodyTypedDict",
     "ListSubscriptionsResponseTypedDict",
+    "ListTaxSchemesEmbedded",
+    "ListTaxSchemesEmbeddedTypedDict",
+    "ListTaxSchemesRequest",
+    "ListTaxSchemesRequestTypedDict",
+    "ListTaxSchemesResponse",
+    "ListTaxSchemesResponseBody",
+    "ListTaxSchemesResponseBodyTypedDict",
+    "ListTaxSchemesResponseTypedDict",
     "ListTerminalsEmbedded",
     "ListTerminalsEmbeddedTypedDict",
     "ListTerminalsGlobals",
@@ -3644,6 +3839,8 @@ __all__ = [
     "RequestApplePayPaymentSessionRequestBody",
     "RequestApplePayPaymentSessionRequestBodyTypedDict",
     "RequestApplePayPaymentSessionRequestTypedDict",
+    "RequestUpdateBillingConfiguration",
+    "RequestUpdateBillingConfigurationTypedDict",
     "ResolutionType",
     "ResponseValidationError",
     "ReturnUnmatchedCreditTransferRequest",
@@ -3813,6 +4010,8 @@ __all__ = [
     "SubscriptionResponseLinksTypedDict",
     "SubscriptionResponseStatus",
     "SubscriptionResponseTypedDict",
+    "TaxSchemeVatTreatment",
+    "TaxSchemeVatTreatmentResponse",
     "TerminalBrand",
     "TerminalModel",
     "TerminalPairingCode",
@@ -3883,10 +4082,16 @@ __all__ = [
     "UnmatchedCreditTransferMatchRequest",
     "UnmatchedCreditTransferMatchRequestTypedDict",
     "UnmatchedCreditTransferStatus",
+    "UpdateBillingConfigurationRequest",
+    "UpdateBillingConfigurationRequestTypedDict",
     "UpdateCustomerRequest",
     "UpdateCustomerRequestBody",
     "UpdateCustomerRequestBodyTypedDict",
     "UpdateCustomerRequestTypedDict",
+    "UpdateInvoiceTemplateRequest",
+    "UpdateInvoiceTemplateRequestRequest",
+    "UpdateInvoiceTemplateRequestRequestTypedDict",
+    "UpdateInvoiceTemplateRequestTypedDict",
     "UpdatePaymentLinkRequest",
     "UpdatePaymentLinkRequestBody",
     "UpdatePaymentLinkRequestBodyTypedDict",
@@ -3907,6 +4112,8 @@ __all__ = [
     "UpdateSubscriptionRequestBody",
     "UpdateSubscriptionRequestBodyTypedDict",
     "UpdateSubscriptionRequestTypedDict",
+    "UpdateTaxSchemeRequest",
+    "UpdateTaxSchemeRequestTypedDict",
     "UpdateWebhookEventTypes",
     "UpdateWebhookEventTypesTypedDict",
     "UpdateWebhookRequest",
@@ -3973,6 +4180,7 @@ _dynamic_imports: dict[str, str] = {
     "BalanceTransferPartyTypeResponse": ".balance_transfer_party_type_response",
     "BalanceTransferStatus": ".balance_transfer_status",
     "BalanceTransferStatusReasonResponse": ".balance_transfer_status_reason_response",
+    "BillingConfigurationEmbed": ".billing_configuration_embed",
     "BillingAddress": ".billingaddress",
     "BillingAddressTypedDict": ".billingaddress",
     "BusinessAccountResponse": ".business_account_response",
@@ -4053,8 +4261,18 @@ _dynamic_imports: dict[str, str] = {
     "CreateDraftTransferRequestTypedDict": ".create_draft_transfer_request",
     "CreateDraftTransferRequestRequest": ".create_draft_transferop",
     "CreateDraftTransferRequestRequestTypedDict": ".create_draft_transferop",
+    "CreateInvoiceTemplateRequest": ".create_invoice_template_request",
+    "CreateInvoiceTemplateRequestTypedDict": ".create_invoice_template_request",
+    "CreateInvoiceTemplateRequestRequest": ".create_invoice_templateop",
+    "CreateInvoiceTemplateRequestRequestTypedDict": ".create_invoice_templateop",
     "CreateMandateRequest": ".create_mandateop",
     "CreateMandateRequestTypedDict": ".create_mandateop",
+    "CreateOrUpdateTaxSchemeRequest": ".create_or_update_tax_scheme_request",
+    "CreateOrUpdateTaxSchemeRequestTransactionFees": ".create_or_update_tax_scheme_request",
+    "CreateOrUpdateTaxSchemeRequestTransactionFeesTypedDict": ".create_or_update_tax_scheme_request",
+    "CreateOrUpdateTaxSchemeRequestTypedDict": ".create_or_update_tax_scheme_request",
+    "CreateOrUpdateTaxSchemeRequestVat": ".create_or_update_tax_scheme_request",
+    "CreateOrUpdateTaxSchemeRequestVatTypedDict": ".create_or_update_tax_scheme_request",
     "CreatePaymentLinkApplicationFee": ".create_payment_linkop",
     "CreatePaymentLinkApplicationFeeTypedDict": ".create_payment_linkop",
     "CreatePaymentLinkRequest": ".create_payment_linkop",
@@ -4079,6 +4297,8 @@ _dynamic_imports: dict[str, str] = {
     "CreateSessionRequestTypedDict": ".create_sessionop",
     "CreateSubscriptionRequest": ".create_subscriptionop",
     "CreateSubscriptionRequestTypedDict": ".create_subscriptionop",
+    "CreateTaxSchemeRequest": ".create_tax_schemeop",
+    "CreateTaxSchemeRequestTypedDict": ".create_tax_schemeop",
     "CreateTransferRequest": ".create_transferop",
     "CreateTransferRequestTypedDict": ".create_transferop",
     "CreateWebhook": ".create_webhook",
@@ -4105,6 +4325,8 @@ _dynamic_imports: dict[str, str] = {
     "DeleteCustomerRequestBody": ".delete_customerop",
     "DeleteCustomerRequestBodyTypedDict": ".delete_customerop",
     "DeleteCustomerRequestTypedDict": ".delete_customerop",
+    "DeleteInvoiceTemplateRequest": ".delete_invoice_templateop",
+    "DeleteInvoiceTemplateRequestTypedDict": ".delete_invoice_templateop",
     "DeletePaymentLinkRequest": ".delete_payment_linkop",
     "DeletePaymentLinkRequestBody": ".delete_payment_linkop",
     "DeletePaymentLinkRequestBodyTypedDict": ".delete_payment_linkop",
@@ -4113,6 +4335,8 @@ _dynamic_imports: dict[str, str] = {
     "DeleteProfileRequestTypedDict": ".delete_profileop",
     "DeleteSalesInvoiceRequest": ".delete_sales_invoiceop",
     "DeleteSalesInvoiceRequestTypedDict": ".delete_sales_invoiceop",
+    "DeleteTaxSchemeRequest": ".delete_tax_schemeop",
+    "DeleteTaxSchemeRequestTypedDict": ".delete_tax_schemeop",
     "DeleteValuesSalesInvoice": ".delete_values_sales_invoice",
     "DeleteValuesSalesInvoiceTypedDict": ".delete_values_sales_invoice",
     "DeleteWebhookRequest": ".delete_webhookop",
@@ -4215,6 +4439,10 @@ _dynamic_imports: dict[str, str] = {
     "EntityBalanceTransferResponseStatusReason": ".entity_balance_transfer_response",
     "EntityBalanceTransferResponseStatusReasonTypedDict": ".entity_balance_transfer_response",
     "EntityBalanceTransferResponseTypedDict": ".entity_balance_transfer_response",
+    "EntityBillingConfiguration": ".entity_billing_configuration",
+    "EntityBillingConfigurationEmbedded": ".entity_billing_configuration",
+    "EntityBillingConfigurationEmbeddedTypedDict": ".entity_billing_configuration",
+    "EntityBillingConfigurationTypedDict": ".entity_billing_configuration",
     "EntityCapability": ".entity_capability",
     "EntityCapabilityTypedDict": ".entity_capability",
     "EntityCapabilityRequirement": ".entity_capability_requirement",
@@ -4279,6 +4507,10 @@ _dynamic_imports: dict[str, str] = {
     "EntityInvoiceTypedDict": ".entity_invoice",
     "EntityInvoiceVatAmount": ".entity_invoice",
     "EntityInvoiceVatAmountTypedDict": ".entity_invoice",
+    "EntityInvoiceTemplate": ".entity_invoice_template",
+    "EntityInvoiceTemplateLinks": ".entity_invoice_template",
+    "EntityInvoiceTemplateLinksTypedDict": ".entity_invoice_template",
+    "EntityInvoiceTemplateTypedDict": ".entity_invoice_template",
     "EntityMethodGet": ".entity_method_get",
     "EntityMethodGetID": ".entity_method_get",
     "EntityMethodGetImage": ".entity_method_get",
@@ -4349,6 +4581,14 @@ _dynamic_imports: dict[str, str] = {
     "RateTypedDict": ".entity_settlement",
     "Revenue": ".entity_settlement",
     "RevenueTypedDict": ".entity_settlement",
+    "EntityTaxScheme": ".entity_tax_scheme",
+    "EntityTaxSchemeLinks": ".entity_tax_scheme",
+    "EntityTaxSchemeLinksTypedDict": ".entity_tax_scheme",
+    "EntityTaxSchemeTransactionFees": ".entity_tax_scheme",
+    "EntityTaxSchemeTransactionFeesTypedDict": ".entity_tax_scheme",
+    "EntityTaxSchemeTypedDict": ".entity_tax_scheme",
+    "EntityTaxSchemeVat": ".entity_tax_scheme",
+    "EntityTaxSchemeVatTypedDict": ".entity_tax_scheme",
     "EntityTerminal": ".entity_terminal",
     "EntityTerminalLinks": ".entity_terminal",
     "EntityTerminalLinksTypedDict": ".entity_terminal",
@@ -4398,6 +4638,8 @@ _dynamic_imports: dict[str, str] = {
     "GetBalanceGlobalsTypedDict": ".get_balanceop",
     "GetBalanceRequest": ".get_balanceop",
     "GetBalanceRequestTypedDict": ".get_balanceop",
+    "GetBillingConfigurationRequest": ".get_billing_configurationop",
+    "GetBillingConfigurationRequestTypedDict": ".get_billing_configurationop",
     "GetBusinessAccountTransactionGlobals": ".get_business_account_transactionop",
     "GetBusinessAccountTransactionGlobalsTypedDict": ".get_business_account_transactionop",
     "GetBusinessAccountTransactionRequest": ".get_business_account_transactionop",
@@ -4450,6 +4692,8 @@ _dynamic_imports: dict[str, str] = {
     "GetDraftTransferRequestTypedDict": ".get_draft_transferop",
     "GetFileRequest": ".get_fileop",
     "GetFileRequestTypedDict": ".get_fileop",
+    "GetInvoiceTemplateRequest": ".get_invoice_templateop",
+    "GetInvoiceTemplateRequestTypedDict": ".get_invoice_templateop",
     "GetInvoiceRequest": ".get_invoiceop",
     "GetInvoiceRequestTypedDict": ".get_invoiceop",
     "GetMandateGlobals": ".get_mandateop",
@@ -4555,6 +4799,8 @@ _dynamic_imports: dict[str, str] = {
     "GetSubscriptionGlobalsTypedDict": ".get_subscriptionop",
     "GetSubscriptionRequest": ".get_subscriptionop",
     "GetSubscriptionRequestTypedDict": ".get_subscriptionop",
+    "GetTaxSchemeRequest": ".get_tax_schemeop",
+    "GetTaxSchemeRequestTypedDict": ".get_tax_schemeop",
     "GetTerminalGlobals": ".get_terminalop",
     "GetTerminalGlobalsTypedDict": ".get_terminalop",
     "GetTerminalRequest": ".get_terminalop",
@@ -4578,6 +4824,10 @@ _dynamic_imports: dict[str, str] = {
     "GiftcardLinksTypedDict": ".giftcard",
     "GiftcardStatus": ".giftcard",
     "GiftcardTypedDict": ".giftcard",
+    "InvoiceTemplateDeliveryMethod": ".invoice_template_delivery_method",
+    "InvoiceTemplateDeliveryMethodResponse": ".invoice_template_delivery_method_response",
+    "InvoiceTemplateLocale": ".invoice_template_locale",
+    "InvoiceTemplateLocaleResponse": ".invoice_template_locale_response",
     "LineCategories": ".line_categories",
     "LineCategoriesResponse": ".line_categories_response",
     "ListAllChargebacksEmbedded": ".list_all_chargebacksop",
@@ -4832,6 +5082,10 @@ _dynamic_imports: dict[str, str] = {
     "ListEntityInvoiceTypedDict": ".list_entity_invoice",
     "ListEntityInvoiceVatAmount": ".list_entity_invoice",
     "ListEntityInvoiceVatAmountTypedDict": ".list_entity_invoice",
+    "ListEntityInvoiceTemplate": ".list_entity_invoice_template",
+    "ListEntityInvoiceTemplateLinks": ".list_entity_invoice_template",
+    "ListEntityInvoiceTemplateLinksTypedDict": ".list_entity_invoice_template",
+    "ListEntityInvoiceTemplateTypedDict": ".list_entity_invoice_template",
     "ListEntityMethod": ".list_entity_method",
     "ListEntityMethodID": ".list_entity_method",
     "ListEntityMethodImage": ".list_entity_method",
@@ -4872,6 +5126,14 @@ _dynamic_imports: dict[str, str] = {
     "ListEntityPermissionLinks": ".list_entity_permission",
     "ListEntityPermissionLinksTypedDict": ".list_entity_permission",
     "ListEntityPermissionTypedDict": ".list_entity_permission",
+    "ListEntityTaxScheme": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeLinks": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeLinksTypedDict": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeTransactionFees": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeTransactionFeesTypedDict": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeTypedDict": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeVat": ".list_entity_tax_scheme",
+    "ListEntityTaxSchemeVatTypedDict": ".list_entity_tax_scheme",
     "ListEntityTerminal": ".list_entity_terminal",
     "ListEntityTerminalLinks": ".list_entity_terminal",
     "ListEntityTerminalLinksTypedDict": ".list_entity_terminal",
@@ -4901,6 +5163,14 @@ _dynamic_imports: dict[str, str] = {
     "ListFilesResponseBody": ".list_filesop",
     "ListFilesResponseBodyTypedDict": ".list_filesop",
     "ListFilesResponseTypedDict": ".list_filesop",
+    "ListInvoiceTemplatesEmbedded": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesEmbeddedTypedDict": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesRequest": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesRequestTypedDict": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesResponse": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesResponseBody": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesResponseBodyTypedDict": ".list_invoice_templatesop",
+    "ListInvoiceTemplatesResponseTypedDict": ".list_invoice_templatesop",
     "ListInvoicesEmbedded": ".list_invoicesop",
     "ListInvoicesEmbeddedTypedDict": ".list_invoicesop",
     "ListInvoicesRequest": ".list_invoicesop",
@@ -5189,6 +5459,14 @@ _dynamic_imports: dict[str, str] = {
     "ListSubscriptionsResponseBody": ".list_subscriptionsop",
     "ListSubscriptionsResponseBodyTypedDict": ".list_subscriptionsop",
     "ListSubscriptionsResponseTypedDict": ".list_subscriptionsop",
+    "ListTaxSchemesEmbedded": ".list_tax_schemesop",
+    "ListTaxSchemesEmbeddedTypedDict": ".list_tax_schemesop",
+    "ListTaxSchemesRequest": ".list_tax_schemesop",
+    "ListTaxSchemesRequestTypedDict": ".list_tax_schemesop",
+    "ListTaxSchemesResponse": ".list_tax_schemesop",
+    "ListTaxSchemesResponseBody": ".list_tax_schemesop",
+    "ListTaxSchemesResponseBodyTypedDict": ".list_tax_schemesop",
+    "ListTaxSchemesResponseTypedDict": ".list_tax_schemesop",
     "ListTerminalsEmbedded": ".list_terminalsop",
     "ListTerminalsEmbeddedTypedDict": ".list_terminalsop",
     "ListTerminalsGlobals": ".list_terminalsop",
@@ -5397,6 +5675,8 @@ _dynamic_imports: dict[str, str] = {
     "RequestApplePayPaymentSessionRequestBody": ".request_apple_pay_payment_sessionop",
     "RequestApplePayPaymentSessionRequestBodyTypedDict": ".request_apple_pay_payment_sessionop",
     "RequestApplePayPaymentSessionRequestTypedDict": ".request_apple_pay_payment_sessionop",
+    "RequestUpdateBillingConfiguration": ".request_update_billing_configuration",
+    "RequestUpdateBillingConfigurationTypedDict": ".request_update_billing_configuration",
     "ResolutionType": ".resolution_type",
     "ResponseValidationError": ".responsevalidationerror",
     "ReturnUnmatchedCreditTransferRequest": ".return_unmatched_credit_transferop",
@@ -5570,6 +5850,8 @@ _dynamic_imports: dict[str, str] = {
     "SubscriptionResponseLinksTypedDict": ".subscription_response",
     "SubscriptionResponseStatus": ".subscription_response",
     "SubscriptionResponseTypedDict": ".subscription_response",
+    "TaxSchemeVatTreatment": ".tax_scheme_vat_treatment",
+    "TaxSchemeVatTreatmentResponse": ".tax_scheme_vat_treatment_response",
     "TerminalBrand": ".terminal_brand",
     "TerminalModel": ".terminal_model",
     "TerminalsGetPairingCodeRequest": ".terminals_get_pairing_codeop",
@@ -5631,10 +5913,16 @@ _dynamic_imports: dict[str, str] = {
     "UnmatchedCreditTransferMatchRequest": ".unmatched_credit_transfer_match_request",
     "UnmatchedCreditTransferMatchRequestTypedDict": ".unmatched_credit_transfer_match_request",
     "UnmatchedCreditTransferStatus": ".unmatched_credit_transfer_status",
+    "UpdateBillingConfigurationRequest": ".update_billing_configurationop",
+    "UpdateBillingConfigurationRequestTypedDict": ".update_billing_configurationop",
     "UpdateCustomerRequest": ".update_customerop",
     "UpdateCustomerRequestBody": ".update_customerop",
     "UpdateCustomerRequestBodyTypedDict": ".update_customerop",
     "UpdateCustomerRequestTypedDict": ".update_customerop",
+    "UpdateInvoiceTemplateRequest": ".update_invoice_template_request",
+    "UpdateInvoiceTemplateRequestTypedDict": ".update_invoice_template_request",
+    "UpdateInvoiceTemplateRequestRequest": ".update_invoice_templateop",
+    "UpdateInvoiceTemplateRequestRequestTypedDict": ".update_invoice_templateop",
     "UpdatePaymentLinkRequest": ".update_payment_linkop",
     "UpdatePaymentLinkRequestBody": ".update_payment_linkop",
     "UpdatePaymentLinkRequestBodyTypedDict": ".update_payment_linkop",
@@ -5655,6 +5943,8 @@ _dynamic_imports: dict[str, str] = {
     "UpdateSubscriptionRequestBody": ".update_subscriptionop",
     "UpdateSubscriptionRequestBodyTypedDict": ".update_subscriptionop",
     "UpdateSubscriptionRequestTypedDict": ".update_subscriptionop",
+    "UpdateTaxSchemeRequest": ".update_tax_schemeop",
+    "UpdateTaxSchemeRequestTypedDict": ".update_tax_schemeop",
     "UpdateWebhookEventTypes": ".update_webhookop",
     "UpdateWebhookEventTypesTypedDict": ".update_webhookop",
     "UpdateWebhookRequest": ".update_webhookop",

@@ -118,8 +118,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst files = await client.files.list();",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    files = client_sdk.files.list()',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -283,8 +289,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst files = await client.files.list();",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    files = client_sdk.files.list()',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -454,8 +466,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { readFile } from 'node:fs/promises';\nimport { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst file = await client.files.upload({\n  requestBody: {\n    file: {\n      fileName: 'shipping-receipt.pdf',\n      content: await readFile('/path/to/shipping-receipt.pdf'),\n    },\n    purpose: 'dispute-evidence',\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    with open("/path/to/shipping-receipt.pdf", "rb") as f:\n        file = client_sdk.files.upload(\n            request_body=mollie.UploadFileRequestBody(\n                file=mollie.File(\n                    file_name="shipping-receipt.pdf",\n                    content=f,\n                ),\n                purpose=mollie.FilePurpose.DISPUTE_EVIDENCE,\n            ),\n        )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -592,8 +610,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { readFile } from 'node:fs/promises';\nimport { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst file = await client.files.upload({\n  requestBody: {\n    file: {\n      fileName: 'shipping-receipt.pdf',\n      content: await readFile('/path/to/shipping-receipt.pdf'),\n    },\n    purpose: 'dispute-evidence',\n  },\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    with open("/path/to/shipping-receipt.pdf", "rb") as f:\n        file = client_sdk.files.upload(\n            request_body=mollie.UploadFileRequestBody(\n                file=mollie.File(\n                    file_name="shipping-receipt.pdf",\n                    content=f,\n                ),\n                purpose=mollie.FilePurpose.DISPUTE_EVIDENCE,\n            ),\n        )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -718,8 +742,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst file = await client.files.get({\n  fileId: 'file_1A2B3C4D5E',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    file = client_sdk.files.get(\n        file_id="file_1A2B3C4D5E",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
@@ -842,8 +872,14 @@ class Files(BaseSDK):
                                 "language": "shell",
                             },
                             {"code": "", "language": "php"},
-                            {"code": "", "language": "node"},
-                            {"code": "", "language": "python"},
+                            {
+                                "code": "import { Client } from 'mollie-api-typescript';\n\nconst client = new Client({\n  security: { apiKey: 'live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM' },\n});\n\nconst file = await client.files.get({\n  fileId: 'file_1A2B3C4D5E',\n});",
+                                "language": "node",
+                            },
+                            {
+                                "code": 'import mollie\nfrom mollie import ClientSDK\n\nwith ClientSDK(\n    security=mollie.Security(\n        api_key="live_dHar4XY7LxsDOtmnkVtjNVWXLSlXsM",\n    ),\n) as client_sdk:\n    file = client_sdk.files.get(\n        file_id="file_1A2B3C4D5E",\n    )',
+                                "language": "python",
+                            },
                             {"code": "", "language": "ruby"},
                         ]
                     }
