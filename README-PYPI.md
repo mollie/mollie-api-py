@@ -380,6 +380,8 @@ client = ClientSDK(
 
 * [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/clients/README.md#list) - List clients
 * [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/clients/README.md#get) - Get client
+* [get_billing_configuration](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/clients/README.md#get_billing_configuration) - Get billing configuration
+* [update_billing_configuration](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/clients/README.md#update_billing_configuration) - Update billing configuration
 
 ### [Customers](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/customers/README.md)
 
@@ -419,6 +421,14 @@ client = ClientSDK(
 * [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#list) - List files
 * [upload](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#upload) - Upload file
 * [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/files/README.md#get) - Get file
+
+### [InvoiceTemplates](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md)
+
+* [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md#create) - Create invoice template
+* [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md#list) - List invoice templates
+* [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md#get) - Get invoice template
+* [update](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md#update) - Update invoice template
+* [delete](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoicetemplates/README.md#delete) - Delete invoice template
 
 ### [Invoices](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/invoices/README.md)
 
@@ -538,6 +548,14 @@ client = ClientSDK(
 * [cancel](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/subscriptions/README.md#cancel) - Cancel subscription
 * [all](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/subscriptions/README.md#all) - List all subscriptions
 * [list_payments](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/subscriptions/README.md#list_payments) - List subscription payments
+
+### [TaxSchemes](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md)
+
+* [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md#create) - Create tax scheme
+* [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md#list) - List tax schemes
+* [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md#get) - Get tax scheme
+* [update](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md#update) - Update tax scheme
+* [delete](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/taxschemes/README.md#delete) - Delete tax scheme
 
 ### [Terminals](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/terminals/README.md)
 

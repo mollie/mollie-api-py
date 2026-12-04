@@ -30,6 +30,7 @@ if TYPE_CHECKING:
     from mollie.disputes import Disputes
     from mollie.draft_transfers import DraftTransfers
     from mollie.files import Files
+    from mollie.invoice_templates import InvoiceTemplates
     from mollie.invoices import Invoices
     from mollie.mandates import Mandates
     from mollie.methods import Methods
@@ -46,6 +47,7 @@ if TYPE_CHECKING:
     from mollie.sales_invoices import SalesInvoices
     from mollie.settlements import Settlements
     from mollie.subscriptions import Subscriptions
+    from mollie.tax_schemes import TaxSchemes
     from mollie.terminals import Terminals
     from mollie.transfers_sdk import TransfersSDK
     from mollie.unmatched_credit_transfers import UnmatchedCreditTransfers
@@ -71,6 +73,8 @@ class ClientSDK(BaseSDK):
     webhooks: "Webhooks"
     webhook_events: "WebhookEvents"
     balance_transfers: "BalanceTransfers"
+    invoice_templates: "InvoiceTemplates"
+    tax_schemes: "TaxSchemes"
     payments: "PaymentsSDK"
     unmatched_credit_transfers: "UnmatchedCreditTransfers"
     checkout_sessions: "CheckoutSessions"
@@ -109,6 +113,8 @@ class ClientSDK(BaseSDK):
         "webhooks": ("mollie.webhooks", "Webhooks"),
         "webhook_events": ("mollie.webhook_events", "WebhookEvents"),
         "balance_transfers": ("mollie.balance_transfers", "BalanceTransfers"),
+        "invoice_templates": ("mollie.invoice_templates", "InvoiceTemplates"),
+        "tax_schemes": ("mollie.tax_schemes", "TaxSchemes"),
         "payments": ("mollie.payments_sdk", "PaymentsSDK"),
         "unmatched_credit_transfers": (
             "mollie.unmatched_credit_transfers",
