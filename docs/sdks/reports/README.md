@@ -59,10 +59,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 403, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 403, 422, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |
 
 ## get
 
@@ -158,7 +158,7 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 403, 404, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 403, 404, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |

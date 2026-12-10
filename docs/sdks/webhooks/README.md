@@ -60,7 +60,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 422, 429             | application/hal+json |
+| models.ErrorResponse | 401, 422, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list
@@ -114,7 +114,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update
@@ -219,7 +219,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 422, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
@@ -290,7 +290,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 422, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## delete
@@ -335,7 +335,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 422, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## test
@@ -380,5 +380,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 422, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |

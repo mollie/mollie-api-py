@@ -101,7 +101,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 403, 422, 429        | application/hal+json |
+| models.ErrorResponse | 401, 403, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list
@@ -153,7 +153,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
@@ -202,7 +202,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 410, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 410, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update
@@ -294,10 +294,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| models.ErrorResponse    | 403, 404, 410, 422, 429 | application/hal+json    |
-| models.APIError         | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 401, 403, 404, 410, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |
 
 ## delete
 
@@ -338,7 +338,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 410, 429        | application/hal+json |
+| models.ErrorResponse | 401, 404, 410, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get_current
@@ -388,5 +388,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 401, 429             | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |

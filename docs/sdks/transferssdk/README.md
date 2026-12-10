@@ -92,7 +92,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 422, 429             | application/hal+json |
+| models.ErrorResponse | 401, 422, 429        | application/hal+json |
 | models.ErrorResponse | 503                  | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
@@ -169,5 +169,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 429             | application/hal+json |
+| models.ErrorResponse | 401, 404, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |

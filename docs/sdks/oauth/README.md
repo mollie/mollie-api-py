@@ -56,7 +56,7 @@ with ClientSDK() as client_sdk:
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 401, 429             | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## revoke
@@ -102,5 +102,5 @@ with ClientSDK() as client_sdk:
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 401, 429             | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
