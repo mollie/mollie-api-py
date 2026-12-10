@@ -66,7 +66,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
@@ -124,7 +124,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 429             | application/hal+json |
+| models.ErrorResponse | 401, 404, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get_open
@@ -198,7 +198,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 401, 429             | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get_next
@@ -271,7 +271,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 401, 429             | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_payments
@@ -402,7 +402,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_captures
@@ -502,7 +502,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_refunds
@@ -579,7 +579,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_chargebacks
@@ -683,5 +683,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |

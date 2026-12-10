@@ -124,7 +124,7 @@ class Onboarding(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityOnboardingStatus, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -249,7 +249,7 @@ class Onboarding(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityOnboardingStatus, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -396,7 +396,7 @@ class Onboarding(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "204", "*"):
             return
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -543,7 +543,7 @@ class Onboarding(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "204", "*"):
             return
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):

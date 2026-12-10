@@ -156,7 +156,9 @@ class PaymentsSDK(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "201", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
-        if utils.match_response(http_res, ["422", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "422", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "503", "application/hal+json"):
@@ -315,7 +317,9 @@ class PaymentsSDK(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "201", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
-        if utils.match_response(http_res, ["422", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "422", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "503", "application/hal+json"):
@@ -515,7 +519,9 @@ class PaymentsSDK(BaseSDK):
                 ),
                 next=next_func,
             )
-        if utils.match_response(http_res, ["400", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -715,7 +721,9 @@ class PaymentsSDK(BaseSDK):
                 ),
                 next=next_func,
             )
-        if utils.match_response(http_res, ["400", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -863,7 +871,9 @@ class PaymentsSDK(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -1011,7 +1021,9 @@ class PaymentsSDK(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -1162,7 +1174,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1314,7 +1326,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1469,7 +1481,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1624,7 +1636,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.PaymentResponse, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1772,7 +1784,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "202", "*"):
             return
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1920,7 +1932,7 @@ class PaymentsSDK(BaseSDK):
         if utils.match_response(http_res, "202", "*"):
             return
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)

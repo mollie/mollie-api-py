@@ -164,7 +164,9 @@ class UnmatchedCreditTransfers(BaseSDK):
                 ),
                 next=next_func,
             )
-        if utils.match_response(http_res, ["400", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -333,7 +335,9 @@ class UnmatchedCreditTransfers(BaseSDK):
                 ),
                 next=next_func,
             )
-        if utils.match_response(http_res, ["400", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -458,7 +462,9 @@ class UnmatchedCreditTransfers(BaseSDK):
             return unmarshal_json_response(
                 models.EntityUnmatchedCreditTransfer, http_res
             )
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -583,7 +589,9 @@ class UnmatchedCreditTransfers(BaseSDK):
             return unmarshal_json_response(
                 models.EntityUnmatchedCreditTransfer, http_res
             )
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -729,7 +737,7 @@ class UnmatchedCreditTransfers(BaseSDK):
                 models.UnmatchedCreditTransferActionResponse, http_res
             )
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -876,7 +884,7 @@ class UnmatchedCreditTransfers(BaseSDK):
                 models.UnmatchedCreditTransferActionResponse, http_res
             )
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1002,7 +1010,9 @@ class UnmatchedCreditTransfers(BaseSDK):
             return unmarshal_json_response(
                 models.UnmatchedCreditTransferActionResponse, http_res
             )
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -1127,7 +1137,9 @@ class UnmatchedCreditTransfers(BaseSDK):
             return unmarshal_json_response(
                 models.UnmatchedCreditTransferActionResponse, http_res
             )
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
