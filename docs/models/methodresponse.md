@@ -51,7 +51,9 @@ value = MethodResponse.ALMA
 | `VIPPS`          | vipps            |
 | `VOUCHER`        | voucher          |
 | `WERO`           | wero             |
+| `GIROPAY`        | giropay          |
 | `KLARNAPAYLATER` | klarnapaylater   |
 | `KLARNAPAYNOW`   | klarnapaynow     |
 | `KLARNASLICEIT`  | klarnasliceit    |
 | `PAYCONIQ`       | payconiq         |
+| `SOFORT`         | sofort           |
