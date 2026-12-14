@@ -820,7 +820,12 @@ class PaymentResponseTypedDict(TypedDict):
     When creating recurring or stored cards payments, the ID of a specific [mandate](get-mandate) can be supplied to indicate which of
     the customer's accounts should be debited.
     """
-    customer_id: NotRequired[str]
+    customer_id: NotRequired[Nullable[str]]
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
     settlement_id: NotRequired[Nullable[str]]
     r"""The identifier referring to the [settlement](get-settlement) this payment was settled with."""
     order_id: NotRequired[Nullable[str]]
@@ -1103,7 +1108,14 @@ class PaymentResponse(BaseModel):
     the customer's accounts should be debited.
     """
 
-    customer_id: Annotated[Optional[str], pydantic.Field(alias="customerId")] = None
+    customer_id: Annotated[
+        OptionalNullable[str], pydantic.Field(alias="customerId")
+    ] = UNSET
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
 
     settlement_id: Annotated[
         OptionalNullable[str], pydantic.Field(alias="settlementId")
@@ -1289,6 +1301,7 @@ class PaymentResponse(BaseModel):
                 "routing",
                 "subscriptionId",
                 "mandateId",
+                "customerId",
                 "settlementId",
                 "orderId",
                 "statusReason",

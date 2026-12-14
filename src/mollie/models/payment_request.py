@@ -632,7 +632,12 @@ class PaymentRequestTypedDict(TypedDict):
     When creating recurring or stored cards payments, the ID of a specific [mandate](get-mandate) can be supplied to indicate which of
     the customer's accounts should be debited.
     """
-    customer_id: NotRequired[str]
+    customer_id: NotRequired[Nullable[str]]
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
     profile_id: NotRequired[str]
     r"""The identifier referring to the [profile](get-profile) this entity belongs to.
 
@@ -933,7 +938,14 @@ class PaymentRequest(BaseModel):
     the customer's accounts should be debited.
     """
 
-    customer_id: Annotated[Optional[str], pydantic.Field(alias="customerId")] = None
+    customer_id: Annotated[
+        OptionalNullable[str], pydantic.Field(alias="customerId")
+    ] = UNSET
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
 
     profile_id: Annotated[Optional[str], pydantic.Field(alias="profileId")] = None
     r"""The identifier referring to the [profile](get-profile) this entity belongs to.
@@ -1124,6 +1136,7 @@ class PaymentRequest(BaseModel):
                 "applicationFee",
                 "routing",
                 "mandateId",
+                "customerId",
                 "dueDate",
                 "testmode",
             ]

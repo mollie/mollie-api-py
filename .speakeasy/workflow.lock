@@ -1,9 +1,9 @@
-speakeasyVersion: 1.814.2
+speakeasyVersion: 1.814.3
 sources:
     Mollie API:
         sourceNamespace: mollie-api
-        sourceRevisionDigest: sha256:3b745ae7489f85372f785e9fac6ba4dd44d8b66aaa9fb47688ba1fb2c3cd8034
-        sourceBlobDigest: sha256:1bba42aba11c43edac1e03b7b18e903179773dd7650760a6a376db1599bea405
+        sourceRevisionDigest: sha256:488a19265eff16b474e64d52e7296813f1975310a4b7abdebe611ba67d035793
+        sourceBlobDigest: sha256:880ad96670c6b5e8b76f196192f44662daeb2dcfab3aa089f20022987248d0f0
         tags:
             - latest
             - 1.0.0
@@ -11,10 +11,10 @@ targets:
     client:
         source: Mollie API
         sourceNamespace: mollie-api
-        sourceRevisionDigest: sha256:3b745ae7489f85372f785e9fac6ba4dd44d8b66aaa9fb47688ba1fb2c3cd8034
-        sourceBlobDigest: sha256:1bba42aba11c43edac1e03b7b18e903179773dd7650760a6a376db1599bea405
+        sourceRevisionDigest: sha256:488a19265eff16b474e64d52e7296813f1975310a4b7abdebe611ba67d035793
+        sourceBlobDigest: sha256:880ad96670c6b5e8b76f196192f44662daeb2dcfab3aa089f20022987248d0f0
         codeSamplesNamespace: mollie-api-python-code-samples
-        codeSamplesRevisionDigest: sha256:629d39d9c252c5d96358f158f205711c5a9301615af5bc3ef2d36ce8e5fa0dc6
+        codeSamplesRevisionDigest: sha256:6f5d6bf45a3943a7d7e4d1e326afc578c9b7839b234b145d1cef587c402646bf
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
