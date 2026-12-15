@@ -2369,3 +2369,13 @@ Based on:
 - [python v1.12.4] .
 ### Releases
 - [PyPI v1.12.4] https://pypi.org/project/mollie-api-py/1.12.4 - .
+
+## 2026-12-15 10:16:06
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v1.12.5] .
+### Releases
+- [PyPI v1.12.5] https://pypi.org/project/mollie-api-py/1.12.5 - .
