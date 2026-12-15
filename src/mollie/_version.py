@@ -4,10 +4,10 @@
 import importlib.metadata
 
 __title__: str = "mollie-api-py"
-__version__: str = "1.12.4"
+__version__: str = "1.12.5"
 __openapi_doc_version__: str = "1.0.0"
-__gen_version__: str = "2.973.1"
-__user_agent__: str = "speakeasy-sdk/python 1.12.4 2.973.1 1.0.0 mollie-api-py"
+__gen_version__: str = "2.973.3"
+__user_agent__: str = "speakeasy-sdk/python 1.12.5 2.973.3 1.0.0 mollie-api-py"
 
 try:
     if __package__ is not None:
