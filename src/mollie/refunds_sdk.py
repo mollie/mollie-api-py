@@ -713,7 +713,7 @@ class RefundsSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.RefundResponse:
+    ) -> models.RefundResponseEmbedded:
         r"""Get payment refund
 
         Retrieve a single payment refund by its ID and the ID of its parent payment.
@@ -834,7 +834,7 @@ class RefundsSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.RefundResponse, http_res)
+            return unmarshal_json_response(models.RefundResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):
@@ -863,7 +863,7 @@ class RefundsSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.RefundResponse:
+    ) -> models.RefundResponseEmbedded:
         r"""Get payment refund
 
         Retrieve a single payment refund by its ID and the ID of its parent payment.
@@ -984,7 +984,7 @@ class RefundsSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.RefundResponse, http_res)
+            return unmarshal_json_response(models.RefundResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):

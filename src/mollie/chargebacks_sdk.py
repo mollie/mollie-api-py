@@ -415,7 +415,7 @@ class ChargebacksSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.EntityChargeback:
+    ) -> models.EntityChargebackEmbedded:
         r"""Get payment chargeback
 
         Retrieve a single payment chargeback by its ID and the ID of its parent payment.
@@ -535,7 +535,7 @@ class ChargebacksSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.EntityChargeback, http_res)
+            return unmarshal_json_response(models.EntityChargebackEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):
@@ -564,7 +564,7 @@ class ChargebacksSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.EntityChargeback:
+    ) -> models.EntityChargebackEmbedded:
         r"""Get payment chargeback
 
         Retrieve a single payment chargeback by its ID and the ID of its parent payment.
@@ -684,7 +684,7 @@ class ChargebacksSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.EntityChargeback, http_res)
+            return unmarshal_json_response(models.EntityChargebackEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):

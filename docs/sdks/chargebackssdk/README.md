@@ -176,7 +176,7 @@ with ClientSDK(
 
 ### Response
 
-**[models.EntityChargeback](../../models/entitychargeback.md)**
+**[models.EntityChargebackEmbedded](../../models/entitychargebackembedded.md)**
 
 ### Errors
 
