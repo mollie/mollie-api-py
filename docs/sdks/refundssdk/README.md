@@ -218,7 +218,7 @@ with ClientSDK(
 
 ### Response
 
-**[models.RefundResponse](../../models/refundresponse.md)**
+**[models.RefundResponseEmbedded](../../models/refundresponseembedded.md)**
 
 ### Errors
 

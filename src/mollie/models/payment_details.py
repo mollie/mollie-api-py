@@ -162,7 +162,13 @@ class PaymentDetailsTypedDict(TypedDict):
     card_issuer: NotRequired[Nullable[str]]
     r"""The issuer of the Card."""
     failure_reason: NotRequired[Nullable[PaymentDetailsFailureReasonResponse]]
-    r"""A failure code to help understand why the payment failed."""
+    r"""A failure code to help understand why the payment failed.
+
+    Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+    as-is (title case, with a space), unlike every other value in this enum.
+    It's distinct from `unknown_reason`, which is the equivalent fallback for
+    card payments.
+    """
     failure_message: NotRequired[Nullable[str]]
     r"""A human-friendly failure message that can be shown to the customer. The message is translated in accordance
     with the payment's locale setting.
@@ -374,7 +380,13 @@ class PaymentDetails(BaseModel):
         OptionalNullable[PaymentDetailsFailureReasonResponse],
         pydantic.Field(alias="failureReason"),
     ] = UNSET
-    r"""A failure code to help understand why the payment failed."""
+    r"""A failure code to help understand why the payment failed.
+
+    Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+    as-is (title case, with a space), unlike every other value in this enum.
+    It's distinct from `unknown_reason`, which is the equivalent fallback for
+    card payments.
+    """
 
     failure_message: Annotated[
         OptionalNullable[str], pydantic.Field(alias="failureMessage")

@@ -1,19 +1,19 @@
 lockVersion: ""
 id: ""
 management:
-  docChecksum: ba1f0cdc5d4d0435cd1d03ed7cd095d9
+  docChecksum: 0f6741ef586c4085541dc2a152715ecc
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 1.12.5
-  configChecksum: 0c44f76b1cc597ec4ad6685c70e931ae
+  releaseVersion: 1.12.6
+  configChecksum: 4906d40d11087e9d8d39c05f59091f1c
   repoURL: https://github.com/mollie/mollie-api-py.git
   installationURL: https://github.com/mollie/mollie-api-py.git
   published: true
 persistentEdits:
-  generation_id: eb9a3298-098b-44d0-92f4-069e7744ff9e
-  pristine_commit_hash: 2407aa9bdd88fdd783205d68279ddf004c6b2f02
-  pristine_tree_hash: c642104335a9934fa0e436ed3bf3525dc08f521a
+  generation_id: a31dec79-99be-4276-8285-a14995adc2f4
+  pristine_commit_hash: f3a62e93a101c4b9ac3ae2ba19004cc08cbdc256
+  pristine_tree_hash: 4d645d60f85bfb1bf0acc555a20f77d75240f620
 features:
   python:
     additionalDependencies: 1.1.0
@@ -256,6 +256,22 @@ trackedFiles:
     id: 6535f0efad03
     last_write_checksum: sha1:0caba13544d422f4fb5924cac634c4ebcbc3b26e
     pristine_git_object: 456c51d651f59cf740e505313fee64767857ebb5
+  docs/models/captureresponseembedded.md:
+    id: b5be0f065b0e
+    last_write_checksum: sha1:2b3fa7f76e3b273e5497fe4dd534f5f1ada24c7c
+    pristine_git_object: e54cbbb65859a3f48c8286b563359c4c6731690e
+  docs/models/captureresponseembeddedembedded.md:
+    id: 5669069309fa
+    last_write_checksum: sha1:669b68347ded92c8dbbeefd0b763048fcb835eb4
+    pristine_git_object: c43bbd6cf875e410d95c9c9ba6c5cd594f1d6a47
+  docs/models/captureresponseembeddedlinks.md:
+    id: 9280f5ca30ed
+    last_write_checksum: sha1:9a30bc7140dc3233bdf422cf8940ba0cb312bc25
+    pristine_git_object: 7c155bfa06c19e4562809c11c85a89f88a7d4d8b
+  docs/models/captureresponseembeddedstatus.md:
+    id: 8ba2ebcffb44
+    last_write_checksum: sha1:9939b42a1042497e600911322d8211efed527340
+    pristine_git_object: 2a734d17eca08fa97eef753788b6e4a8241e427f
   docs/models/captureresponselinks.md:
     id: dd3dec308eb9
     last_write_checksum: sha1:ac1872d59ff5e7aae9d29f90d75f097b676e4a50
@@ -288,6 +304,10 @@ trackedFiles:
     id: 1f06dacfd325
     last_write_checksum: sha1:f41e5f7a72dde731da1bc761214a47e478153213
     pristine_git_object: 504cd4e687b8c523bb53ff33bd1e0c3d073568b2
+  docs/models/clientsegmentassociationrequest.md:
+    id: ba51f566748c
+    last_write_checksum: sha1:a0a9d2b56ba2c0ca41905edcb8d7732f287a23db
+    pristine_git_object: 564a4b21b724afc59185a5da8f9e3c830de35db9
   docs/models/close.md:
     id: b142f78b9df0
     last_write_checksum: sha1:a3c31af27c145370e6a6db3ce2b9b7d7348bc772
@@ -428,6 +448,18 @@ trackedFiles:
     id: 789815fa2ec4
     last_write_checksum: sha1:13adb45c20e26674f52568a294f1f0db7fd0017c
     pristine_git_object: ab9067db1952d7c8eddc0602f7bc6320883c6294
+  docs/models/createpricingsegmentlinks.md:
+    id: fbb568ff8502
+    last_write_checksum: sha1:cfda0e5ab54f28b41fbf92dac2b686b827638f19
+    pristine_git_object: f19305acc64cc7fa80d72b01a85988426fef6357
+  docs/models/createpricingsegmentrequest.md:
+    id: fad9f075c70d
+    last_write_checksum: sha1:c86504c1a6dc6eb321f84b5c2182e6d301c37d6b
+    pristine_git_object: b4ebb48f48e1947ac2cbf5a9f2dbab6d07ea0c15
+  docs/models/createpricingsegmentresponse.md:
+    id: 4cb77ddfe4c7
+    last_write_checksum: sha1:cae4b316896c1d6038b7d28a2b9965ea141af654
+    pristine_git_object: 3a60e1704ab869542878a34c6d4d0abec325dd2e
   docs/models/createprofilerequest.md:
     id: c5340546b7a7
     last_write_checksum: sha1:af85b85c8aec4ccaac616d31aef0c91f6846701e
@@ -532,6 +564,14 @@ trackedFiles:
     id: 9334021df6e7
     last_write_checksum: sha1:d402f9f2d1c58acd8475a1f43a14867eb229d1ff
     pristine_git_object: 6ea554e5a3a6b361002c5976cfe7a91645109959
+  docs/models/deletepricingraterequest.md:
+    id: 0e4ad1295fb4
+    last_write_checksum: sha1:046e898597963d7d487a20713bd4b526c0cf4570
+    pristine_git_object: abc5196a23ad7fa9abf5824fb0cd377a66bb179f
+  docs/models/deletepricingsegmentrequest.md:
+    id: 8b4476504d0a
+    last_write_checksum: sha1:c1cd07e791015b8e2393193bd60ddd5cd26eaa19
+    pristine_git_object: 8c83fc220e9cc8ea9482e00970475b9cb2b87a92
   docs/models/deleteprofilerequest.md:
     id: c1a3e933ad47
     last_write_checksum: sha1:56c1ce8c0b8fa4bd7045aa72e46aee112927d28a
@@ -540,6 +580,10 @@ trackedFiles:
     id: d561fee4bf8f
     last_write_checksum: sha1:a23f0f1bc30c4c4701d89ae65c95d16eb72abb35
     pristine_git_object: 0d9aa4b55b26ce721f49dc452e06d7d873913220
+  docs/models/deletesegmentpricingraterequest.md:
+    id: 8bdfac81a350
+    last_write_checksum: sha1:11d093b77eaabe8c7aad522248724818b2cd8020
+    pristine_git_object: ffb55b69596f6b4cb476f43728af787985ea7e04
   docs/models/deletetaxschemerequest.md:
     id: 9c03d9c5c97c
     last_write_checksum: sha1:5bfab6f1020bd2a7098c8b506158281b8583deea
@@ -744,6 +788,22 @@ trackedFiles:
     id: 27d9340a10f8
     last_write_checksum: sha1:06b0372a8e143f953611f946f9fc72a18c0fd5ae
     pristine_git_object: 5944b8c68b9d234ff33863d4b5a818290ef299bd
+  docs/models/entitychargebackembedded.md:
+    id: 94624692dd0b
+    last_write_checksum: sha1:e1ce085518abe5bcaa2e282a1c799b22d6279daf
+    pristine_git_object: 7bb96567b855b82758f84f95ea83038146ef505a
+  docs/models/entitychargebackembeddedembedded.md:
+    id: c79faa8bf980
+    last_write_checksum: sha1:a9cd0cd6e548823c3777cd85e53d66dbbfb7c915
+    pristine_git_object: ddf9adee342147643877cfff921609ecf5f76843
+  docs/models/entitychargebackembeddedlinks.md:
+    id: e4d091f09a41
+    last_write_checksum: sha1:65f70b046b6fe97ada5213062b71cf28328af14f
+    pristine_git_object: 276908807740d0ad8014e5ce311fa07d04caf731
+  docs/models/entitychargebackembeddedreason.md:
+    id: 3037924c80cb
+    last_write_checksum: sha1:9df73ef0d2b20aecf23dbbfa69e41e64941d5a2c
+    pristine_git_object: 50bab294281754a48b0b1677e53ecb8936e7df98
   docs/models/entitychargebacklinks.md:
     id: 2d004f4c8ac2
     last_write_checksum: sha1:fbea7a9327cf5c9ac899af66e840e041e31aee7b
@@ -944,6 +1004,26 @@ trackedFiles:
     id: 3cc46309ea55
     last_write_checksum: sha1:cd39de21ed61fbfc3f4477f2a4d879706ed42695
     pristine_git_object: bb0d9276488ba07e2aed8c805bce1f221aacf2ce
+  docs/models/entitypartnerclient.md:
+    id: 434607f67bc2
+    last_write_checksum: sha1:c062fef1dc3106ab92fec0ce3e5cc71fde685375
+    pristine_git_object: 05ada8a0b0be12a03cf9ab1b05c73d5d2c7d1fc4
+  docs/models/entitypartnerclientcommission.md:
+    id: baeafab6a3ee
+    last_write_checksum: sha1:b17e5d2b4adf62e93658c434b334da691e841d84
+    pristine_git_object: 418c94b58e31874605908b57398e329e523fb974
+  docs/models/entitypartnerclientembedded.md:
+    id: 100dec556dac
+    last_write_checksum: sha1:28033f60a6262cc13be5b35b4723f314235f4b49
+    pristine_git_object: 201639bc5f3d297295ebe26b4c6bc8a11f336307
+  docs/models/entitypartnerclientlinks.md:
+    id: ad03434b333f
+    last_write_checksum: sha1:be87150ec710746754e3dc662364db6cf8eebcc7
+    pristine_git_object: 0e26027bda230cd7de3fc82af065f863f08bbe54
+  docs/models/entitypartnerclientpricingsegment.md:
+    id: acdc3cfe6149
+    last_write_checksum: sha1:979775b21e96da519d09548a47dc88cd4b832ccd
+    pristine_git_object: dca0bea5c958bcd50002da9e7db1ae96abc474cb
   docs/models/entitypaymentroute.md:
     id: 67b76bbbb268
     last_write_checksum: sha1:be3e7be492462877d43941f25c688dd0029cdc6b
@@ -980,6 +1060,22 @@ trackedFiles:
     id: 08597b2ee202
     last_write_checksum: sha1:cca0bcb9fe5dd39aae2c013bafd09834e9f2b60c
     pristine_git_object: bc4780dd529700ef0e33f5630abfcabf8ed25eb2
+  docs/models/entitypricingrate.md:
+    id: 5f3b79a9fb81
+    last_write_checksum: sha1:311acb364a92c2998a5f46dcbb970e49d4682a86
+    pristine_git_object: 54cb004e9ae84aa099b942460c0d47c4f0706f70
+  docs/models/entitypricingrateembedded.md:
+    id: 2e967289826a
+    last_write_checksum: sha1:5dd72249f88a7d27f28ee644360b745349b0c5b0
+    pristine_git_object: 08b4637534d2ed5a5950d1fd4b82bdf3ac2d70c2
+  docs/models/entitypricingsegment.md:
+    id: 899775a68d93
+    last_write_checksum: sha1:4fbb9cd8ee747adfd949822e680e29b25daf42e7
+    pristine_git_object: 2d4f4811ab3418033963390d5ae2f7fa5bc1e0fa
+  docs/models/entityproductvariant.md:
+    id: d29f290c047c
+    last_write_checksum: sha1:f666a1022f0956224a74368168dffddb928ed2de
+    pristine_git_object: 91ff97014498af7ced4d7fd32ecb8af0db7ad4f1
   docs/models/entityreport.md:
     id: f493da255fc7
     last_write_checksum: sha1:d60b4491ab1988e48f2ca02b7eee307bd186b10e
@@ -992,6 +1088,10 @@ trackedFiles:
     id: de337896d852
     last_write_checksum: sha1:133775baf4efc6877b46b35e86aea171c1b1adc8
     pristine_git_object: 49b5cded6fa2f4b2edbcd576315f45c1a1380fe7
+  docs/models/entitysegmentclient.md:
+    id: 88ec90b307fa
+    last_write_checksum: sha1:fb98c0761c5a693feb6cafcbb80b1ceed8147028
+    pristine_git_object: 29a73dc6c7092a1b5cdce19feb1623e98f6d9066
   docs/models/entitysettlement.md:
     id: 742b14f02a3c
     last_write_checksum: sha1:d9acbe4fae7f4e57b1fe73b96dfccf2988f43415
@@ -1116,6 +1216,10 @@ trackedFiles:
     id: ed6216584490
     last_write_checksum: sha1:9a1627b948c0d4dbce1514577f63af7d7451f459
     pristine_git_object: 14d7992df26f2c411c2535d9eed191f019a3861e
+  docs/models/fixedrate.md:
+    id: 5879d4b89677
+    last_write_checksum: sha1:78fab6e8696b55684f7bf122bb34e2a093bdd44b
+    pristine_git_object: 3563f58b4b3a330520591a8b94ce65bb65dd0312
   docs/models/getbalanceglobals.md:
     id: f6df578bdbf5
     last_write_checksum: sha1:bc7c83b3ac0ef59fb7b7d8ee78d9e0bbc10dc5d8
@@ -1340,6 +1444,10 @@ trackedFiles:
     id: 8d0cff4657fd
     last_write_checksum: sha1:92d7660aa6e8332d94bcd2049a9a43ee4ac54bc6
     pristine_git_object: 5cfacfe1d440efd36c43a9e67adfaa9139e23570
+  docs/models/getpartnerclientrequest.md:
+    id: e91f156e02bb
+    last_write_checksum: sha1:99ee729f1eef1d2101316e70dc3764b8a33d09ec
+    pristine_git_object: 1926f83ab8f8be469205b326ef7acb64a0019ea6
   docs/models/getpartnerstatuslinks.md:
     id: 1d90a7240f7b
     last_write_checksum: sha1:0c770ca2a4876a915de638bc18eaa6e484b0284b
@@ -1404,6 +1512,18 @@ trackedFiles:
     id: 9d8596f84ac4
     last_write_checksum: sha1:8797f3a4fdf97d267b21603ab387b2b22a72a8f9
     pristine_git_object: b9bbfbba92712e4911874a77507cc38eb0151f70
+  docs/models/getpricingsegmentlinks.md:
+    id: 0c261d37c129
+    last_write_checksum: sha1:0a29d0096491a9ab41b5f3051aeb18c1c1156cbb
+    pristine_git_object: 215fd3e32aaa3b658fe0f9fc98d8d90b65b4cb1c
+  docs/models/getpricingsegmentrequest.md:
+    id: f00758219614
+    last_write_checksum: sha1:8349dabf442f714bf2853820e6937f19b3ac413f
+    pristine_git_object: 2d4818b43b09340a98fd1bff4cee4582197bd858
+  docs/models/getpricingsegmentresponse.md:
+    id: 53164adfbca4
+    last_write_checksum: sha1:e5ab0ee436cef8070cfb0f6042e221a4e77c2e56
+    pristine_git_object: 740ad0ecd38571ab36222422c1de3058350af027
   docs/models/getprimarybalancerequest.md:
     id: 124a2d615ab1
     last_write_checksum: sha1:b670aac8b18a8ef6197782cb731ca0cb1a7b6319
@@ -1772,6 +1892,22 @@ trackedFiles:
     id: 407712883ebf
     last_write_checksum: sha1:ebccc61c8fd920aff76ddbd32991e74a7e4c0eeb
     pristine_git_object: c8d7a8f3999ad8a286bc748457032ed585fac0a6
+  docs/models/listclientpricingratesembedded.md:
+    id: fae629faaf49
+    last_write_checksum: sha1:39905654901048607d7c55390447c23751681937
+    pristine_git_object: bc642acdf8ef85b3761e8973a6c85a54e652f936
+  docs/models/listclientpricingratesrequest.md:
+    id: 28db1f280764
+    last_write_checksum: sha1:acb83f2bd0ef102615ea1cf1967679450fc3d08f
+    pristine_git_object: 60b77225a90d558f3f0c568da9f17eb31df8a82d
+  docs/models/listclientpricingratesresponse.md:
+    id: 707d31b9803c
+    last_write_checksum: sha1:82875db9082fcbed8e055ed25950642c38f7d22b
+    pristine_git_object: 3b21ef85f6f509d998fe5b17f7e9bfea33cdc975
+  docs/models/listclientpricingratesresponsebody.md:
+    id: 1681ce82e774
+    last_write_checksum: sha1:cf6285b90c9b2c110ba272de52fac3aef4bde16d
+    pristine_git_object: 3ed7a3aa1652f7c3254b024ab057955454491a53
   docs/models/listclientsclient.md:
     id: ee4e9f1e692d
     last_write_checksum: sha1:579f0f559452fc703406a0794d5c74256df2af67
@@ -2128,6 +2264,26 @@ trackedFiles:
     id: 464a66cce65a
     last_write_checksum: sha1:5eff02a640ff4591b7264a8f7ec6862c4cfc26e5
     pristine_git_object: 78a8cf2df1f6e69241595cfb5356cee8ddcae026
+  docs/models/listentitypartnerclient.md:
+    id: 97b2165a4bf1
+    last_write_checksum: sha1:2373bcdf098ad555d858436e62b66d73ee3e32a1
+    pristine_git_object: 0578e6c76a40eb52396cd4a3710960d1d29c0747
+  docs/models/listentitypartnerclientcommission.md:
+    id: d8ea9fbec117
+    last_write_checksum: sha1:3d8fa90bf775f12cdf360eedff8535352b1e726d
+    pristine_git_object: 5a828f7a93b85663c641df8aee8ebb8db7681734
+  docs/models/listentitypartnerclientembedded.md:
+    id: 060855935d10
+    last_write_checksum: sha1:159f439f9a2615ef5089c358f310b1fa056f2843
+    pristine_git_object: 3bf0dfd6a8c2ac5a63e01b1c21748decfe78a8ac
+  docs/models/listentitypartnerclientlinks.md:
+    id: "837139524710"
+    last_write_checksum: sha1:2d93c53386405049b91adba1386e0de6e9264e86
+    pristine_git_object: 1da6abfaeaf3c6e253bc7e1644db1e703df773e8
+  docs/models/listentitypartnerclientpricingsegment.md:
+    id: f87a92aec421
+    last_write_checksum: sha1:7e7855fc03247bc893a29c7e15908502fdeb3591
+    pristine_git_object: 4879b06335e96e466ff3bcad64dcde8b584f701c
   docs/models/listentitypayout.md:
     id: 4f55d23ff0c9
     last_write_checksum: sha1:1af55b81530cef285faca2766a0beaa7d3e4d9da
@@ -2316,6 +2472,22 @@ trackedFiles:
     id: e6c15597a00d
     last_write_checksum: sha1:4a215c77eba01b160be691b126a36ae1fbfadd14
     pristine_git_object: 8acd005b2d697dfb2bd1f9b768869c4153f19f90
+  docs/models/listpartnerclientsembedded.md:
+    id: 229b49b5bd59
+    last_write_checksum: sha1:f9ad338d6e7c3fb07b02f1be89e5a529ffd79e58
+    pristine_git_object: 7b54825afd603c6bed05ab04d46966c2d1a37d81
+  docs/models/listpartnerclientsrequest.md:
+    id: cecb78a29db6
+    last_write_checksum: sha1:11d271d389172208fa07a308c15b591d2b806259
+    pristine_git_object: 66bad9ee47b565101304d3e251adc32e7a5eca3f
+  docs/models/listpartnerclientsresponse.md:
+    id: 33ac012ad596
+    last_write_checksum: sha1:d1658d7db5131b598bd841bd3f0e742a51e4b744
+    pristine_git_object: 73dc7aea6fbdb63ee6c630d16843112bd927323b
+  docs/models/listpartnerclientsresponsebody.md:
+    id: 6d4cf6225089
+    last_write_checksum: sha1:603209d2de614b0a588f64f4489f40e213439e59
+    pristine_git_object: 70ef5f643aca3927a613ad3ac8de0a552375fea4
   docs/models/listpaymentdisputesembedded.md:
     id: 668ee9153167
     last_write_checksum: sha1:e35215b13d21c3e60412d069093e8779db7fa54b
@@ -2452,6 +2624,46 @@ trackedFiles:
     id: aa97203e2cd4
     last_write_checksum: sha1:8d5dc42ae2575e6b7bcca4ac55a3188571fa0b49
     pristine_git_object: 70216a1060ef79cdbd964a97075224e643ae667c
+  docs/models/listpricingratesembedded.md:
+    id: 70ac3b6b86f7
+    last_write_checksum: sha1:7cd796748d5c271203996053212a7a3fbb858d28
+    pristine_git_object: 5227593f1807c8e646a1fc2bd25e19eb98d8369d
+  docs/models/listpricingratesfixedrate.md:
+    id: 0171ff88f1a6
+    last_write_checksum: sha1:a5162a4739f2d297e4f518d19cabae3fd771b459
+    pristine_git_object: f2524135bd71acde1aafc7aac6efda7e6c830f3e
+  docs/models/listpricingratesrequest.md:
+    id: 43dc5cbd5470
+    last_write_checksum: sha1:fe2bb2ee5a517adf54a7d5187328b8bd0e1669bb
+    pristine_git_object: 8ee7f14df3789e6f8362c7515025f0d21db6c156
+  docs/models/listpricingratesresponse.md:
+    id: 062c03a3f07d
+    last_write_checksum: sha1:fbca615cea086d1b341b41e24428427a8fc735a0
+    pristine_git_object: 027819170100e012852c6da7212f8fe59114540a
+  docs/models/listpricingratesresponsebody.md:
+    id: 44134beb5914
+    last_write_checksum: sha1:17c9cdbc7216ac8ff4bc1f1e1e4f544bf385b362
+    pristine_git_object: 662dd627b7db27a8477260c49dabca2eaf9063f3
+  docs/models/listpricingratessource.md:
+    id: c8df4adef4db
+    last_write_checksum: sha1:ff5741316f65ca4b70ffa5141ce3daeaec3c483e
+    pristine_git_object: c8ee4a6511574ff0a424cbe2c8bed4a0d263284c
+  docs/models/listpricingsegmentsembedded.md:
+    id: bd0e1073ff61
+    last_write_checksum: sha1:cff3801f21e8f0b70435badd7a7a764dda265fc9
+    pristine_git_object: 78130c8496f8939b0217d2d5619e282049f22823
+  docs/models/listpricingsegmentsrequest.md:
+    id: 6bd92305c95f
+    last_write_checksum: sha1:51e854c445579cdfd78c0671557f0d0e7d4f7e01
+    pristine_git_object: 5b4673439db640554051a269f6aafb1628163c22
+  docs/models/listpricingsegmentsresponse.md:
+    id: 2b0d64911cb5
+    last_write_checksum: sha1:eda646954e2141db0b7e15b16cb8a1d7c4519b36
+    pristine_git_object: fbf5b56d3880a0dddcfcc0fd247d550dd5c224b4
+  docs/models/listpricingsegmentsresponsebody.md:
+    id: fb34b89ed87a
+    last_write_checksum: sha1:3bc2ffedbd16bb891d3c9e6873cf664b617dd98d
+    pristine_git_object: 345b3f848416a41fda36c92a3071370532c7dd27
   docs/models/listprofileresponse.md:
     id: 02dd4ed48736
     last_write_checksum: sha1:c1d116fe47ca62ce04de81af81d2ba2c8cdcc153
@@ -2588,6 +2800,38 @@ trackedFiles:
     id: d862bbcc4d16
     last_write_checksum: sha1:1b64533269da253d5428f2d1c866945114444aa6
     pristine_git_object: 0cb6744f6ae7237326afac88cf762f85912920c4
+  docs/models/listsegmentclientsembedded.md:
+    id: 59d3d82c5c90
+    last_write_checksum: sha1:044a556b93195631a1d37ef353b1f97033f7f8d0
+    pristine_git_object: 1126fa82b0dbc45b75f8b8c80ddfd8da7220e14a
+  docs/models/listsegmentclientsrequest.md:
+    id: 5e1ec6523bbe
+    last_write_checksum: sha1:36098f14110ce7d39897e68ff837f1c6905dcd52
+    pristine_git_object: ee9436224a68eb71c94be31426bbfc227e0537da
+  docs/models/listsegmentclientsresponse.md:
+    id: 30919696ed64
+    last_write_checksum: sha1:038ec931bd651d290695b54e54a79ce75af0d140
+    pristine_git_object: d1151090aa470fefe64bea528fdc7e381aa1cdfa
+  docs/models/listsegmentclientsresponsebody.md:
+    id: 29a0b31a555a
+    last_write_checksum: sha1:5e9974281aa79f787932b232190cbcf864e5ea40
+    pristine_git_object: 8fe77d069539852a8a5655e4ed20178253a76623
+  docs/models/listsegmentpricingratesembedded.md:
+    id: f402becec1d7
+    last_write_checksum: sha1:ea17b04d5b10e4c1c8aaec5452db00fc8502a2f4
+    pristine_git_object: b5aa0b1d09bf910e386f8b5d40cf7b76b72d33af
+  docs/models/listsegmentpricingratesrequest.md:
+    id: 4a0183e49c8f
+    last_write_checksum: sha1:ba32d8e3a15fb89fc1c57c0257c1d2d322c0f52c
+    pristine_git_object: b628637a55c9ad0db261cda30312971331623652
+  docs/models/listsegmentpricingratesresponse.md:
+    id: 1e17cca94837
+    last_write_checksum: sha1:982c8fdc141afc658ec7f8ebddaf23fb9356c840
+    pristine_git_object: 9645269901ffbcd019f421ee7c57748eee729626
+  docs/models/listsegmentpricingratesresponsebody.md:
+    id: aeb90f13b6c1
+    last_write_checksum: sha1:d3f22b7af7c89cbc933abae145c0d0617b66353b
+    pristine_git_object: 38ea75d243e98cb742d53a02cc6bbeea39e402d7
   docs/models/listsettlementcaptureresponse.md:
     id: b49d9bc8a626
     last_write_checksum: sha1:448d527301a0bef0ddfee177280714df6f885f9b
@@ -3078,8 +3322,8 @@ trackedFiles:
     pristine_git_object: ad49b06c2e9c9eb84ce1e302bd6cf628b5e63aac
   docs/models/paymentdetails.md:
     id: 585a23ea991d
-    last_write_checksum: sha1:1f313df710c0393bf7ddd7349a3654d9fd2365c8
-    pristine_git_object: ce8db15ccc21fbf527ac4074b85eb13d0b2609dc
+    last_write_checksum: sha1:f2695518defd32bb97153a486dc3e949a438a6d0
+    pristine_git_object: d706b5958bb39c19fc78ff4481872fafc5b82884
   docs/models/paymentdetailscardauditionresponse.md:
     id: 256118e77ab7
     last_write_checksum: sha1:a042bd32d5e9035674567e1feca2cea61ab13629
@@ -3098,8 +3342,8 @@ trackedFiles:
     pristine_git_object: bf12da6ba329d8de6e6a50ad17e0edda58773eb1
   docs/models/paymentdetailsfailurereasonresponse.md:
     id: 382262ef3674
-    last_write_checksum: sha1:150b4818349caba2db01f53938d590932c698c6d
-    pristine_git_object: b75a4bdad83d4f34aa0d3812366b790e689017b4
+    last_write_checksum: sha1:4a75773eff2aee01c166081a595c61a652590760
+    pristine_git_object: 53e84e9f395b1d856796ca633682d922d182b8f2
   docs/models/paymentdetailsfeeregionresponse.md:
     id: 2999c839070d
     last_write_checksum: sha1:b6ce0555dd82c378d6d7506bb244d7e7f14aa0fe
@@ -3232,6 +3476,50 @@ trackedFiles:
     id: 9dcc6d34704d
     last_write_checksum: sha1:ae92942ec88b06f8f106abf2c5bffd9f57b0826a
     pristine_git_object: cb572e49b1a4f438936bb06e8e32a5e0eaa0056e
+  docs/models/paymentresponseembedded.md:
+    id: 33c3a9c6714a
+    last_write_checksum: sha1:abf2904d08790f58f113926ffbcbc32af4896980
+    pristine_git_object: 3ee49d548679c0bdee5e752e2e76aa010865eb97
+  docs/models/paymentresponseembeddedamountcaptured.md:
+    id: d21a03b591d9
+    last_write_checksum: sha1:f3b74b9995f7b7d24b7283aa428bd1d866a8913a
+    pristine_git_object: afd09d5ba424e9a72c897effdd2e5f08f11ffa06
+  docs/models/paymentresponseembeddedamountchargedback.md:
+    id: 8967f295a3d6
+    last_write_checksum: sha1:b97e197656a66b99cdf2b82ee30ad36a641f8c7e
+    pristine_git_object: 76757b6f3b7943eddb4b01fbfcd38150f77e19be
+  docs/models/paymentresponseembeddedamountrefunded.md:
+    id: 7ffce20f1af1
+    last_write_checksum: sha1:7e0022cfe29102e583143b2db6b1f299465c5188
+    pristine_git_object: e357d55ca51b978fd47778bbd17319c91573f9ce
+  docs/models/paymentresponseembeddedamountremaining.md:
+    id: 04695d31a197
+    last_write_checksum: sha1:085a134aa043cc7c841b67b027669648021c5b73
+    pristine_git_object: f057f04c3189d52b169782a133e61d38dfc3dd98
+  docs/models/paymentresponseembeddedapplicationfee.md:
+    id: b311c319ab00
+    last_write_checksum: sha1:154de19be1b12e24f81ac749f60fc82a31c45cc4
+    pristine_git_object: 46e4cd88d257305bf75324fc36d7641a842098cb
+  docs/models/paymentresponseembeddedbillingaddress.md:
+    id: f07a0a76d272
+    last_write_checksum: sha1:df71c5f45d394d0a8f1f3e97adda5534a36225f9
+    pristine_git_object: 3da27bbd6b3f6aa556a0588b17f7e97c0f34219d
+  docs/models/paymentresponseembeddedembedded.md:
+    id: b36b467b5f25
+    last_write_checksum: sha1:4c474c2a983a04ac94cdc25479fa339643e44f6e
+    pristine_git_object: b4c9ec9235fba98ee367c531b787418437c02bd0
+  docs/models/paymentresponseembeddedline.md:
+    id: 8c7e077a13d5
+    last_write_checksum: sha1:4231239abbc1799dc9a4b9be76cf0b5be3dd77df
+    pristine_git_object: d91f586e79980268bb93d9bff636837aacc9bcfc
+  docs/models/paymentresponseembeddedlinks.md:
+    id: 27dfdb3349c7
+    last_write_checksum: sha1:46de5f219174de02bff5cc8eca13087b2ae696e4
+    pristine_git_object: 116d88674c9289bb6d2e7dfc01123dfed3e1f68e
+  docs/models/paymentresponseembeddedstatus.md:
+    id: ac5a0cea721a
+    last_write_checksum: sha1:0951a2ded03c96534b0c25ee1b419ea838d16913
+    pristine_git_object: 1eb69f21924dca97413554d7ca2fa7949d7b1f14
   docs/models/paymentresponseline.md:
     id: 5d4459797369
     last_write_checksum: sha1:06e4184df214888d75ddfea85895d0798cd9ae28
@@ -3276,6 +3564,26 @@ trackedFiles:
     id: 3f8579be3813
     last_write_checksum: sha1:3f0870977ea5096195459d7059100368790b019d
     pristine_git_object: b90ed3354523ccac0abdf08f9b4f0877e8b28cf0
+  docs/models/pricingrate.md:
+    id: 66d2e7ffa1c7
+    last_write_checksum: sha1:9f4deea7402f873cf7bd1b1e9eeaf770c49c0591
+    pristine_git_object: 57221dc4f9db5556fbb9eb946dd28de63d469444
+  docs/models/pricingrateembedded.md:
+    id: ea4c4c091745
+    last_write_checksum: sha1:45385cef50751f2aa09d21fddedc276fb2c0729e
+    pristine_git_object: 112bbded354679ac5486b38325e34b44518895f2
+  docs/models/pricingratesource.md:
+    id: 283985af2fbd
+    last_write_checksum: sha1:0d0459e2e39cd002e3e767ae2af5dc9d37d799cb
+    pristine_git_object: b6456eb8649e18f0513a2cc6bd79051d12cc9ae0
+  docs/models/productvarianttaxcategory.md:
+    id: 298b0b12ca85
+    last_write_checksum: sha1:b97578dc4731ad58ea01aaf2c0d4186d3e980278
+    pristine_git_object: 8344e4909ed08be1c8025e5df97bb822e2be6542
+  docs/models/productvarianttype.md:
+    id: 0dbc78db91be
+    last_write_checksum: sha1:8c516cc07f255fa634595d4ef2b08298c369f1b6
+    pristine_git_object: 00e7d0736174940cb00e9a8b0bead4c386e2be10
   docs/models/profile.md:
     id: 1ad502ec734e
     last_write_checksum: sha1:365a469a1be2ee28e9cddeff657d40b0e78a29ba
@@ -3340,6 +3648,34 @@ trackedFiles:
     id: b81ffbbfbe9b
     last_write_checksum: sha1:86f30d6b83c1e33c1fa5aa529fca85fa315d0283
     pristine_git_object: 8a97b53ad0a4651244ff33bd3a852729213152ac
+  docs/models/refundresponseembedded.md:
+    id: 9703153d279a
+    last_write_checksum: sha1:845749341d668c84c6675cc5bddd8c338d2ee5dd
+    pristine_git_object: 1890004c3eabeab4d4c046214ae3022ecc299fb2
+  docs/models/refundresponseembeddedembedded.md:
+    id: 216f786453e3
+    last_write_checksum: sha1:d230ce35fab7ff3edae13f22785f0e6c24b6064c
+    pristine_git_object: fbd28a501882ca1fc71a4ac5e57eb61343a234e6
+  docs/models/refundresponseembeddedexternalreference.md:
+    id: c3960c621991
+    last_write_checksum: sha1:8460c23fefe5f90b5402fcfb2ce22914949fe2b6
+    pristine_git_object: bb43252641849b3cbf70f903829ce47959d79bcc
+  docs/models/refundresponseembeddedlinks.md:
+    id: b46743922d97
+    last_write_checksum: sha1:61531ba9588db5cceb4cbeabda074c5b147ea738
+    pristine_git_object: fd3b988cc6809bc55bec61797ca81cff68ef8e0c
+  docs/models/refundresponseembeddedroutingreversal.md:
+    id: e9dbfc798842
+    last_write_checksum: sha1:612f8b1331f8d2293c19fa0d58c2846fa3c563f2
+    pristine_git_object: aa836ad1e2d8b89432e0f2a0850910ae83195852
+  docs/models/refundresponseembeddedsource.md:
+    id: 39ed0c1815bf
+    last_write_checksum: sha1:0e747ada6f3a622996c0a50ad18e0fd5d1e7aa60
+    pristine_git_object: f26309c7d62893e82139d9cf03d853b743beda0b
+  docs/models/refundresponseembeddedstatus.md:
+    id: 157fe36e3837
+    last_write_checksum: sha1:8c832068e7afd1183804181255ae072624413a28
+    pristine_git_object: deb3806e38bda52ce98029e68898847b3341b5f7
   docs/models/refundresponseexternalreference.md:
     id: b8dab9b3d4bb
     last_write_checksum: sha1:266ee6b846788042d1711ba434573baa6ba47ac8
@@ -3600,6 +3936,10 @@ trackedFiles:
     id: 452e4d4eb67a
     last_write_checksum: sha1:1d27eb6077943897af4a2e7694dc634a4167ecec
     pristine_git_object: 6618d8922fde21ef0b1a83eb68f244c6bdd49e54
+  docs/models/segmentrequest.md:
+    id: 1d68db0b4132
+    last_write_checksum: sha1:52205a5104afe42f1ea42ce61739b34520a8ede3
+    pristine_git_object: bf38fd0de6e931c9f9e433c37dcc5f4e85075573
   docs/models/sequencetype.md:
     id: 4264bf2c5127
     last_write_checksum: sha1:3d3719c5589b1fc038f6012841feb3e458017151
@@ -3980,6 +4320,10 @@ trackedFiles:
     id: 6b9bd4a122a2
     last_write_checksum: sha1:8f05b7b15c3d60200dec5d4daecd04b96515b96c
     pristine_git_object: 64b9011bbcff5a847642bb695324c58b2012d15d
+  docs/models/updateclientsegmentassociationrequest.md:
+    id: 2cec631e5b74
+    last_write_checksum: sha1:7c3bd11333e9f9f9c2093321199d78f0496798d9
+    pristine_git_object: 3822fbe4fe47b12483cccccbea5d587d51092eb6
   docs/models/updatecustomerrequest.md:
     id: e94184de35ad
     last_write_checksum: sha1:ff80da2c5fe1fd82b856eb68bd959d400215230f
@@ -4012,6 +4356,26 @@ trackedFiles:
     id: 38294e4df37e
     last_write_checksum: sha1:2141113b7dc6b7824dbdf3b55d23deedd5de7b67
     pristine_git_object: 5420f9159cddc1e0d3a4da9a232188d413e72a0e
+  docs/models/updatepricingraterequest.md:
+    id: ee75dbc44e2a
+    last_write_checksum: sha1:133c56ac92cc770f758d451a27d238f7285a3fb6
+    pristine_git_object: 973832d2948d6d91bd21fdbc72dde3a5c8d443bb
+  docs/models/updatepricingraterequestrequest.md:
+    id: 9661d362ec82
+    last_write_checksum: sha1:8589abd40d59f8371799bf19af562002f2ca8b5a
+    pristine_git_object: d1d36d66461c097ae83e84daade35482e215c963
+  docs/models/updatepricingsegmentlinks.md:
+    id: 6244e9da923b
+    last_write_checksum: sha1:c54aac83a60a2468aed678d672673355ac014c8a
+    pristine_git_object: 50c258fcacffc9c4c5395d883d9dc96e7e37216c
+  docs/models/updatepricingsegmentrequest.md:
+    id: 0cb284c1c32d
+    last_write_checksum: sha1:2b91cdb6bcd90706ac00825b627fa699b28fa2a5
+    pristine_git_object: 099c85fb9b37087611a77a1d23143f05ec47f6d9
+  docs/models/updatepricingsegmentresponse.md:
+    id: 7a29d8eefa3d
+    last_write_checksum: sha1:85e6a207b48288e15a758ae0a912ee0b175f1905
+    pristine_git_object: 213fcc019a0eac6c1f80918fae781b2a2be86d2a
   docs/models/updateprofilerequest.md:
     id: b6e6102977b1
     last_write_checksum: sha1:8ab370b1a07c5535c81aa1d1890708c091dacd72
@@ -4028,6 +4392,10 @@ trackedFiles:
     id: 4b2708780296
     last_write_checksum: sha1:14b04f36fea8002b46703388609f82c989620d7e
     pristine_git_object: 012894637b4f1e93d8092d7dcb88a82734749576
+  docs/models/updatesegmentpricingraterequest.md:
+    id: f3d29dbbf37c
+    last_write_checksum: sha1:522d32d1f29e379226f71c30b60e27fccc71deb1
+    pristine_git_object: 23df3d8a87b4aaca295aeb9127293dbe9e1cec0a
   docs/models/updatesubscriptionrequest.md:
     id: ced5f0dce2be
     last_write_checksum: sha1:3393e57e8d2df067eb91cc33f32772de17b1223f
@@ -4138,12 +4506,12 @@ trackedFiles:
     pristine_git_object: ccea970d16f570bda07944dc3c84ee070ae3ad9f
   docs/sdks/captures/README.md:
     id: 7598191d8c6a
-    last_write_checksum: sha1:bdd7776522dc77fa947b44148105a958de8f49b5
-    pristine_git_object: d3ca27871e82ff923e8c767c8cf2db488efeac28
+    last_write_checksum: sha1:87a0c2e32d06e50878b869a7fe28389ff8d14637
+    pristine_git_object: 5188137af4f12930abe4b75b5628c7053573e057
   docs/sdks/chargebackssdk/README.md:
     id: f80c4a789a4c
-    last_write_checksum: sha1:9a2808fe17393a8a2f6ae70b8bda73900c8f79a5
-    pristine_git_object: 9f0809ac91417c930ad06d6e455494d3b90fb4d6
+    last_write_checksum: sha1:de686396110f389d8ab7291c254a0bdb44dd762b
+    pristine_git_object: 4dbd390981bb1870e265e4431ffaba23c01d84cf
   docs/sdks/checkoutsessions/README.md:
     id: 093cc3fe624c
     last_write_checksum: sha1:e71499d53da72e057ec4e07ddfcf32092620750a
@@ -4182,8 +4550,8 @@ trackedFiles:
     pristine_git_object: 4c4046ce6ab617ab49141e7cb55abed4bc19a1ce
   docs/sdks/invoicetemplates/README.md:
     id: bbbb66fbde8b
-    last_write_checksum: sha1:60ac23e77c6abc02b4bced3712c9ee32f3d700b1
-    pristine_git_object: 7b751503e33f6797444f1f4f7d253c30639d4136
+    last_write_checksum: sha1:0e1ac8149abf0b93e5a9b3871ceb388aae6b204c
+    pristine_git_object: e82ed7adc5df229d41fab0c58e47cd865b553099
   docs/sdks/mandates/README.md:
     id: 5166fb580165
     last_write_checksum: sha1:9431cf251dc638ce8f4ae730af688bac6014667d
@@ -4210,8 +4578,8 @@ trackedFiles:
     pristine_git_object: 58fe2518114cc01976aa209853b2bd2afe1a3a5a
   docs/sdks/paymentssdk/README.md:
     id: 2d135e36b175
-    last_write_checksum: sha1:cd46323e9d8cb98ad50075e7e1f48a690a70b38b
-    pristine_git_object: b6b7ccf91dc7828143a93a9958e9c04c5f7d08db
+    last_write_checksum: sha1:6fffc44949394b15aae0f6a8c1c33b0729634f13
+    pristine_git_object: 14348063538453caf6573693dc0a0219235320ef
   docs/sdks/payouts/README.md:
     id: 184ed4a74471
     last_write_checksum: sha1:9a0f2e905456166b7d0af0f7cd55857d6a6c5907
@@ -4226,12 +4594,16 @@ trackedFiles:
     pristine_git_object: 889e7c31465aeaa6f1f99682c5314c4f34fa04d6
   docs/sdks/refundssdk/README.md:
     id: a95d23651926
-    last_write_checksum: sha1:83c889cfdc2ba4ac44828b18964320492c4a03da
-    pristine_git_object: daed783f950641aa0640c1c18293ea535d52f033
+    last_write_checksum: sha1:da6d2680ed7c2c8430c093c57874a6c24f0bce87
+    pristine_git_object: eba16c11513fe1cd77bdac48663419334fd03845
   docs/sdks/reports/README.md:
     id: 66bfd66f1efc
     last_write_checksum: sha1:035237b4ef598bcac9c920e5405104d2aa57af64
     pristine_git_object: d9957dc74e6bf56686f82b3834e518bdf741f3b3
+  docs/sdks/resellpricing/README.md:
+    id: e72f80c66b38
+    last_write_checksum: sha1:0f3811ed012c13a1822a784b679ca9baff0a9705
+    pristine_git_object: ed14673c9122cce5dbcb9b1ecf666f07c0550d2e
   docs/sdks/salesinvoices/README.md:
     id: 7b2a80290a07
     last_write_checksum: sha1:75d670ec364db188c0c1c8bbfdd641d479d84bfb
@@ -4246,8 +4618,8 @@ trackedFiles:
     pristine_git_object: f8c602cf6898919374c19193285842b4300fb2fc
   docs/sdks/taxschemes/README.md:
     id: 69df6a5d534b
-    last_write_checksum: sha1:0299a5d5e36a92a4a80ecee5f6cf5be0ea138380
-    pristine_git_object: 83c5814b351ff6debff87fba7f29af35e9e1b39e
+    last_write_checksum: sha1:9f27cabd1632117c036d8cb8b8dc1b5dd99dda09
+    pristine_git_object: a2375bf3eca227856a32fec51ceea145350cae60
   docs/sdks/terminals/README.md:
     id: 4b9f7986e224
     last_write_checksum: sha1:f9b5002825f5aa53989e69acac5adb75e6c449d9
@@ -4266,12 +4638,12 @@ trackedFiles:
     pristine_git_object: 5d167adaedc7ce7b718b629611322db3a7bcebf9
   docs/sdks/wallets/README.md:
     id: d9388c541e1a
-    last_write_checksum: sha1:3c2fc8c34a1a84434877b690cc89f2a08e23e003
-    pristine_git_object: c130a286c5a656a2d45906de83635c2253ff639e
+    last_write_checksum: sha1:38f71194f3d874aa5d36e44178e6b8dc68a9caec
+    pristine_git_object: 70441ee4673ba972993688bfdb59381fd9eed5dc
   docs/sdks/webhookevents/README.md:
     id: 558c274bf82a
-    last_write_checksum: sha1:5ccdf8d3dfc5ee7be06753d0e0bc14382edadd72
-    pristine_git_object: e37e41a82e0e4c1bc0756cf71d4cd3c3f159eae3
+    last_write_checksum: sha1:750a188d9715ed66fd0e51fcec6f8a6c610e7f98
+    pristine_git_object: 74a9fa99052f8c2295d45b459948d5eb765a1d90
   docs/sdks/webhooks/README.md:
     id: e21b32d786a4
     last_write_checksum: sha1:41da9bafb9f7ab2b5962540ebabf86b47496c917
@@ -4290,8 +4662,8 @@ trackedFiles:
     pristine_git_object: cb9c15d314c1930557401074329ed7a737147919
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:cbfee967cddc04e834f5f48a3477675854c37ce0
-    pristine_git_object: 5d52bb5249ce4ede2ffb59f826400d7982721f05
+    last_write_checksum: sha1:ef6324e366c038853f7fd76ba204b6c66c1b82c1
+    pristine_git_object: 2be085080c4326e560d25592e90d1215d15c32cb
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:17dcc3fb79415ed986719b824a6c91ba8b8d3d71
@@ -4318,8 +4690,8 @@ trackedFiles:
     pristine_git_object: e8d4d3154ec8db4ccf1d3cc59ac088776b37863d
   src/mollie/_version.py:
     id: 04555310b049
-    last_write_checksum: sha1:f542b1174c59cccdbd088e6a87481475ba71f4f8
-    pristine_git_object: 9d081c82fa19f54e6e5e27e204ba82ddbd91c699
+    last_write_checksum: sha1:e08f5e9c5ffbe2d96ff5de1645ec29e2a0bd2a4b
+    pristine_git_object: e3ebd05a50fbc14757f03e341cdff4e2b234a7a3
   src/mollie/accounts.py:
     id: 83fe34bf1ba6
     last_write_checksum: sha1:ea3c9bac2e5a5d5d85526572d622ade20be35863
@@ -4342,12 +4714,12 @@ trackedFiles:
     pristine_git_object: efebf9d8e05d513eb1b788d2efac76a1ba676fd3
   src/mollie/captures.py:
     id: 60d0766933cb
-    last_write_checksum: sha1:bb0b12ffc108f4e19f9d8157ce69d7a14a8269c6
-    pristine_git_object: 7947a526d84e916d0f973792b2b9b2fdd7038063
+    last_write_checksum: sha1:f3ac6288150c7bf1a9fdd11cfe8539dc482d6f7b
+    pristine_git_object: 027c5a50f23434beb1193e81727a9ddf8588c37c
   src/mollie/chargebacks_sdk.py:
     id: b00d22a87dca
-    last_write_checksum: sha1:ef79479c051937602c800259a8b1a235cffe786d
-    pristine_git_object: 806b58402c793882c6ab7e9017b4879378e4bf18
+    last_write_checksum: sha1:9731682b555ea6e3a0915b59e621b22b4db2259b
+    pristine_git_object: 711a7734b60e2a20b1f3afc91cdb87f4a8499c0f
   src/mollie/checkout_sessions.py:
     id: 05c4b409f4c3
     last_write_checksum: sha1:9b454742376838dce4f93cb88888a1e1d9eea924
@@ -4386,8 +4758,8 @@ trackedFiles:
     pristine_git_object: 2374d93988343feb119a07ef513ebd2e4cc2efa5
   src/mollie/invoice_templates.py:
     id: c7f1e36ee3ba
-    last_write_checksum: sha1:0648adf517ed6dd3b3bd49abb01d9cec7da3c3dc
-    pristine_git_object: bc54518f22a6170dc6a95809fb58e567245bbf24
+    last_write_checksum: sha1:24319bb038461053fa2f01352af74715355e4312
+    pristine_git_object: c6c2604be7ae6af00abcef001f807717803dcab7
   src/mollie/invoices.py:
     id: f5651ea88b74
     last_write_checksum: sha1:64114e4a7f175433beb0270ad470bdf61fffd740
@@ -4402,8 +4774,8 @@ trackedFiles:
     pristine_git_object: 27691c483155ebd6c70bf8e19509179168d58de9
   src/mollie/models/__init__.py:
     id: 6afa296e99ce
-    last_write_checksum: sha1:0e85d44769523644cf79255f3bda08cc935b8b25
-    pristine_git_object: 7288aefa8f5b7d330d8dc0639a1dbc1da9df4f86
+    last_write_checksum: sha1:0258330096ea0e7aab03ae72b8409d04c9953cb2
+    pristine_git_object: 83ee41a95ef8320f179bf471c4d5e35f9f7c9efa
   src/mollie/models/_links.py:
     id: c778bf22f272
     last_write_checksum: sha1:69f20edde25278dfe630734f8e5784e006d0358c
@@ -4564,6 +4936,10 @@ trackedFiles:
     id: 830db198aae3
     last_write_checksum: sha1:372b70972d6b6da364b84c6d38e68d9df9c283bd
     pristine_git_object: 55c92eb6ad76f09948fc39cfe1d034f80f84b190
+  src/mollie/models/capture_response_embedded.py:
+    id: 3fcc154f095a
+    last_write_checksum: sha1:0b8660debbb768096db0f90d686c848f206fbfcc
+    pristine_git_object: 7a03c04f8ff97e7c6db1bd4255a98a61c828b7de
   src/mollie/models/client_link_request.py:
     id: 2d7ee4c4db46
     last_write_checksum: sha1:f5d40299d68cb59aeb5b0fb16d7fc9e851c6a0b5
@@ -4572,6 +4948,10 @@ trackedFiles:
     id: 96be8dee98c3
     last_write_checksum: sha1:f0f74bae14efb6e8123d4f151b2f2a435f70e5cb
     pristine_git_object: cdc1a88c45ca866f83cb6cfaa5f18d1f8b1accca
+  src/mollie/models/client_segment_association_request.py:
+    id: 7ea67ab8ea61
+    last_write_checksum: sha1:fe9fe5bfa9a90dce2e569840a7020d6a8733d542
+    pristine_git_object: 7477c1c7b2a7c53e2089f6a9fcca6920b1514a38
   src/mollie/models/clienterror.py:
     id: b4c99acc91e1
     last_write_checksum: sha1:e8860f06d275c42312091cefa039b3ad4ebb70e6
@@ -4652,6 +5032,10 @@ trackedFiles:
     id: 29acbca9a46e
     last_write_checksum: sha1:2b1baf4f897ccd22e607b7dd0c8f1a780768f8d1
     pristine_git_object: dba97497b3c66c89faa5e757ab7c1aab1b570f28
+  src/mollie/models/create_pricing_segmentop.py:
+    id: c63ce394df36
+    last_write_checksum: sha1:91fca88ee9aca5e47eadb84c99271fe7ecadf925
+    pristine_git_object: 621116df847cef66a4a27190df9405a491c728f3
   src/mollie/models/create_profileop.py:
     id: 4c1afc2fdf99
     last_write_checksum: sha1:2b7bb2814e1102094de68dc477dcb594ff979ff1
@@ -4728,6 +5112,14 @@ trackedFiles:
     id: eeaff121460d
     last_write_checksum: sha1:fae52d393d85eef8bf65d71660958fc5a40a5687
     pristine_git_object: edcd17ed65f4d7e14dab493d216ba4be520124b6
+  src/mollie/models/delete_pricing_rateop.py:
+    id: 1ab21b249db8
+    last_write_checksum: sha1:e415a6d5d629a287ed45aa399a34bd187a1a4392
+    pristine_git_object: 11d38f3b96ee4c401c3f8c73742dc565e030b4d5
+  src/mollie/models/delete_pricing_segmentop.py:
+    id: 528f3854ca14
+    last_write_checksum: sha1:5151e8d1aa2aaef1b413eb472e0fc374c8aa9daa
+    pristine_git_object: 976de32e368d62e3a94abad61c67e8b9fe90ebb3
   src/mollie/models/delete_profileop.py:
     id: 7067f879e24c
     last_write_checksum: sha1:b9f9e5039f11267a20daff214166b0e5fffca95c
@@ -4736,6 +5128,10 @@ trackedFiles:
     id: 2e40191051a5
     last_write_checksum: sha1:51e7745e718f7911202b2170255b9307471caa06
     pristine_git_object: 517628f77005aa617a90a0c2a8de09d862b6340c
+  src/mollie/models/delete_segment_pricing_rateop.py:
+    id: 591c338d28b2
+    last_write_checksum: sha1:3be33d34b61e219fb3e1b46c8945d85c70955679
+    pristine_git_object: 428db4fe7d362118e9e229942235ae9c86f73617
   src/mollie/models/delete_tax_schemeop.py:
     id: 84899382aa30
     last_write_checksum: sha1:9bfef87df59515100892e9e40edbca20d4a09dee
@@ -4848,6 +5244,10 @@ trackedFiles:
     id: 83dec36c7e59
     last_write_checksum: sha1:6d21c2d5874b64b88fba89a75e825a50604f597b
     pristine_git_object: 58e3a3cdc9cbb533b43b2aa808ef607ce99c1faf
+  src/mollie/models/entity_chargeback_embedded.py:
+    id: 37d809c99e0d
+    last_write_checksum: sha1:a233c372f478a820f200f17c76b4bf7705b242ae
+    pristine_git_object: 1e210aaa3ab76ec9aac8983668e5f783b9a4fe94
   src/mollie/models/entity_customer.py:
     id: cfdfe6d3118f
     last_write_checksum: sha1:c9dbdb335d2924e85b8867b55deff735d4b0e69a
@@ -4896,6 +5296,10 @@ trackedFiles:
     id: 330a16854c16
     last_write_checksum: sha1:27808221f5f17fa3430c7c6466b2182d1c06dc2f
     pristine_git_object: c2f524a070e7e361f6d1686411eedd141ad416d4
+  src/mollie/models/entity_partner_client.py:
+    id: 2b45bbc88acd
+    last_write_checksum: sha1:8c71f8afff70cdf1a97612063244ed5976c94b74
+    pristine_git_object: fd3743bc7f344a2ee918bbf52a2ffe62e74b264f
   src/mollie/models/entity_payment_route.py:
     id: 130f285e6897
     last_write_checksum: sha1:a0d8f51db4a14bccefc426d38bd5543006d6f234
@@ -4912,10 +5316,26 @@ trackedFiles:
     id: a00740a13c3f
     last_write_checksum: sha1:a98675b40f3045de7c7fa3b30e32626a43edf386
     pristine_git_object: 3dbb4fe22cb1badca640a3582f255f173aa3d659
+  src/mollie/models/entity_pricing_rate.py:
+    id: f2cb7cd9cb85
+    last_write_checksum: sha1:84e2019dfe1d100e99f66275e2bfc5f1888a1cf7
+    pristine_git_object: bc8c407bb2c6f4380e6402fbd9f447feade7fdd8
+  src/mollie/models/entity_pricing_segment.py:
+    id: 1c40d6d1e154
+    last_write_checksum: sha1:5ee2d202b43cddaf38c92fd222f727d39641e1c8
+    pristine_git_object: 464cad4e30e450a64e230c3074f7eeff18624026
+  src/mollie/models/entity_product_variant.py:
+    id: e4d7d6328174
+    last_write_checksum: sha1:3c71d8d31c81e9b1bedb3702f4065591ba5231b7
+    pristine_git_object: 0c13abec8fcb9c3816175983b3ed964b256c8b6a
   src/mollie/models/entity_report.py:
     id: 3876f2176c27
     last_write_checksum: sha1:0d2ccd26ba2d17ac611f49c3de7ae5275b686a53
     pristine_git_object: b2a56a6ef81d18c74e1104a8f2ea9bb220eca06a
+  src/mollie/models/entity_segment_client.py:
+    id: "001535170e24"
+    last_write_checksum: sha1:ae367853ff4295cb1f95112f553168668275425b
+    pristine_git_object: f57b03c97f7ffaf5248095389f912a395c10ee86
   src/mollie/models/entity_settlement.py:
     id: 59d05b1038b3
     last_write_checksum: sha1:60da4edb8a296e7ce72de5824843644f07b37585
@@ -5052,6 +5472,10 @@ trackedFiles:
     id: 035a98036533
     last_write_checksum: sha1:3cf1cf9f73bff81abd499f54cf2b2263ce0e834c
     pristine_git_object: 5a4171c1df7b63c07977299968a45ea51dbbb41a
+  src/mollie/models/get_partner_clientop.py:
+    id: e76c97703b15
+    last_write_checksum: sha1:73353b675f0ccaaffeb6d1069d220e7178b82294
+    pristine_git_object: 762df2125e04cbf69069ad4537f635580fcf109f
   src/mollie/models/get_partner_statusop.py:
     id: 2e7e96ce3758
     last_write_checksum: sha1:4a903d5fe416350306b6b807ae44cfdeff1fe269
@@ -5076,6 +5500,10 @@ trackedFiles:
     id: da666e6480cf
     last_write_checksum: sha1:dbb84af397497c4720895e8f41aa92ca9cccd6c3
     pristine_git_object: c90f4f22fb1ee771b628b99fc826793c46e18022
+  src/mollie/models/get_pricing_segmentop.py:
+    id: ecab0db8bc17
+    last_write_checksum: sha1:bbef00797b7c33e3f55b79f959d04a4f96d3edeb
+    pristine_git_object: eea96c2d87fc36caab946237d075ce4d5cda5d2e
   src/mollie/models/get_primary_balanceop.py:
     id: b7e2f29b3091
     last_write_checksum: sha1:e4ddf63d2876fa1859cc9db43e0f7bc8d5f7d4b1
@@ -5220,6 +5648,10 @@ trackedFiles:
     id: 3462c1e3039b
     last_write_checksum: sha1:be109e3aba1632abe931846994c9b4962dabaa89
     pristine_git_object: a27fe5ef4949873b5eba900574335b288334aba6
+  src/mollie/models/list_client_pricing_ratesop.py:
+    id: e1f040293d7e
+    last_write_checksum: sha1:e68b1e9d950360c2d89d67e17148e3089abf228b
+    pristine_git_object: ef8e70f496857f455df76e79a37df48ed13fd4cc
   src/mollie/models/list_clientsop.py:
     id: 3c2c92be7cad
     last_write_checksum: sha1:0a9549af8096fe248c9237e1390d3757c8740031
@@ -5288,6 +5720,10 @@ trackedFiles:
     id: 28109001c08a
     last_write_checksum: sha1:cb11076078984f41c4e58ad5dd97ccc0f5034f31
     pristine_git_object: 2bfadcce52df94bfb0a4093e2337e25f9f6f9b2c
+  src/mollie/models/list_entity_partner_client.py:
+    id: 18002877afc6
+    last_write_checksum: sha1:a2a1760b89fb5f4901d15a12ae73bb9d716f97be
+    pristine_git_object: 623ae4f085b596f8db0ee847374004e6dda8f6e0
   src/mollie/models/list_entity_payout.py:
     id: c6238d21f82e
     last_write_checksum: sha1:0f2b67a274495baefa6b3aa4cb2066b70e4b5d45
@@ -5340,6 +5776,10 @@ trackedFiles:
     id: 7d9f911ed6b8
     last_write_checksum: sha1:5d94353e7c6268391c5052fabe32a0d49e81ce90
     pristine_git_object: 4ed53205db97ad2e5d34a6b7b7a6bf066e315fb4
+  src/mollie/models/list_partner_clientsop.py:
+    id: b1b825b39254
+    last_write_checksum: sha1:e9e5d880b2489b5d8ae41352e1801ea9587ae100
+    pristine_git_object: ad9bc8a6552c28332af1cfd9125cfafcba17222e
   src/mollie/models/list_payment_disputesop.py:
     id: 69726e0935d6
     last_write_checksum: sha1:3d277e2ddb50fa632d7b320ed61e67fa1828da4e
@@ -5364,6 +5804,14 @@ trackedFiles:
     id: 05496c209b61
     last_write_checksum: sha1:02b26f9a77164b872f6ddf2ba37ee6115fd8ca21
     pristine_git_object: 15ab252541450923548f25357aff041e91da581c
+  src/mollie/models/list_pricing_ratesop.py:
+    id: a942ef8b51f1
+    last_write_checksum: sha1:7d94b66e7936ba4587a849b60e8c47516b161e10
+    pristine_git_object: 837b0ab13def2ad299f6a9f62a994150dbea2fd0
+  src/mollie/models/list_pricing_segmentsop.py:
+    id: 8e345c0d7181
+    last_write_checksum: sha1:b9f6623b8db02c0dac06ebc675451909236857f4
+    pristine_git_object: 905989ba91a888d26f1988c9f2a1c9e912224494
   src/mollie/models/list_profile_response.py:
     id: 6fe107b20f69
     last_write_checksum: sha1:4feef40d483e6050b8b87d49166dffec4d3762b8
@@ -5392,6 +5840,14 @@ trackedFiles:
     id: 1d35824f6978
     last_write_checksum: sha1:2732cce3310c7978e030e9e34626c8422ce66ba0
     pristine_git_object: 8afbee41b24b50f76d3da28ea8976bb40293e7b8
+  src/mollie/models/list_segment_clientsop.py:
+    id: c3dee2808175
+    last_write_checksum: sha1:c8ae4f17548f55b3111e4b74f7093df16e94fa73
+    pristine_git_object: 94e31b5e974669aadbe16bf4faa78a584dd7965e
+  src/mollie/models/list_segment_pricing_ratesop.py:
+    id: ea043f23ea41
+    last_write_checksum: sha1:28b98b28f6d5171b63ce6365ae7697f1bd701a44
+    pristine_git_object: eb23e00e647e15c108c89b861eb2d504e319891d
   src/mollie/models/list_settlement_capture_response.py:
     id: 453fe2036564
     last_write_checksum: sha1:8c878b541c36c110a475f38df4a3e4d56f53c2e3
@@ -5582,8 +6038,8 @@ trackedFiles:
     pristine_git_object: 8db9bddb7e75f4a047f0beb00366a6dbeb8a9cec
   src/mollie/models/payment_details.py:
     id: a205d59e4f6c
-    last_write_checksum: sha1:52aa37d28dbd7bee76764ad34ae772e8224a35bf
-    pristine_git_object: b44906354bf3dd86fc5b28f8ba226e957c2ab180
+    last_write_checksum: sha1:e94a687bab0a14c6bc46b4c1746d9c720fde20dc
+    pristine_git_object: bfa266368c144f5298950dee0ab54d5b96e56e61
   src/mollie/models/payment_details_card_audition_response.py:
     id: 3d59439f65ce
     last_write_checksum: sha1:4c5843653a84d02561808e67235a285e3b9cddc9
@@ -5602,8 +6058,8 @@ trackedFiles:
     pristine_git_object: 10e610810401168354ca7ab2f71f35ee7a720aa7
   src/mollie/models/payment_details_failure_reason_response.py:
     id: 0cdd99bd16cf
-    last_write_checksum: sha1:faf900dc10419951808ab10255d50fd15edd2a60
-    pristine_git_object: 906764df463640cbcb4199d2d1fc135321e11275
+    last_write_checksum: sha1:39bfc54877224c06b2164b4f6f7f5ebcf3bb5711
+    pristine_git_object: 2aec3b8acf51354edb2b7feb96797773559c8a60
   src/mollie/models/payment_details_fee_region_response.py:
     id: d5aedbf611fa
     last_write_checksum: sha1:82f0d8b511fc6f2a9ac36d9000c0511d5d4708d5
@@ -5672,6 +6128,10 @@ trackedFiles:
     id: b84539114322
     last_write_checksum: sha1:5874c713ab5b385cd85d139a9b420c98690871a3
     pristine_git_object: 28a42d6c183a685aafe0e8bb4cdc58ca31361653
+  src/mollie/models/payment_response_embedded.py:
+    id: aa81e5153ada
+    last_write_checksum: sha1:05cf03775148651bc2295a2eafa0ad131a4d3458
+    pristine_git_object: f3822383cac5774e6af96b40a30c06c539fc0109
   src/mollie/models/payout_request.py:
     id: 16a84e419317
     last_write_checksum: sha1:f0cb74b3ee68d4c65a9704f4bf62cc718050ed81
@@ -5688,6 +6148,18 @@ trackedFiles:
     id: 15ebb7c30ad9
     last_write_checksum: sha1:0f7a95796cde810952051d9569b2cd346d835697
     pristine_git_object: 41cf6085354a1810d55e9537203867f23c7df3bb
+  src/mollie/models/pricing_rate_source.py:
+    id: fa7cfa2bf086
+    last_write_checksum: sha1:f56567cfa6e1a95c1dd251347eb815b4fe8bf236
+    pristine_git_object: 38c3c67d29ba9ea049a2d18d545bf6446e216819
+  src/mollie/models/product_variant_tax_category.py:
+    id: 55df01f2ea93
+    last_write_checksum: sha1:6a520513c2fd19c1310d7e16bd7fbd3728ef122c
+    pristine_git_object: f9b069e6ac6a13de9deaab59ec08ac0d68390f18
+  src/mollie/models/product_variant_type.py:
+    id: 02eb9119f53a
+    last_write_checksum: sha1:6ae8692faf048292811a673c7b2abc808d97cc90
+    pristine_git_object: f955cc826546a97816339931f4fee1742316699d
   src/mollie/models/profile_request.py:
     id: 17e80f45d2db
     last_write_checksum: sha1:3f16894bb9d99f3b58768118c50026eab3627e6f
@@ -5720,6 +6192,10 @@ trackedFiles:
     id: 40a5d6596d95
     last_write_checksum: sha1:5d9346eba7afd99b1467ed53e5fc4bb6af8fd6d0
     pristine_git_object: 0cc462140cf50cd538d824b3358457c6c657b674
+  src/mollie/models/refund_response_embedded.py:
+    id: 5f381d0f92da
+    last_write_checksum: sha1:734b57e433d5016be34aaa1ac83ee047111004fb
+    pristine_git_object: 161e9ed1a13fccd202fa03eab5c3d1e58d57e9b1
   src/mollie/models/release_authorizationop.py:
     id: 8c555b129716
     last_write_checksum: sha1:8df1f8e0224dbdbbb9230ffa8c00f26b4b8c944d
@@ -5896,6 +6372,10 @@ trackedFiles:
     id: 715be4f21a34
     last_write_checksum: sha1:758198ebc955e08ae59f8f9da1a368007557e208
     pristine_git_object: 997c6707879148492726a1d39cdf20c5908773bb
+  src/mollie/models/segment_request.py:
+    id: d95dbc3ff86a
+    last_write_checksum: sha1:b1eccee283ec5b1dd5fb18529914e7ac5d4e591a
+    pristine_git_object: 03d06d731ab5a184bf569bd25f28038271280261
   src/mollie/models/sequence_type.py:
     id: e6fb679cf1c0
     last_write_checksum: sha1:c4e326789541296323f995876736059c5a4ab8d8
@@ -6116,6 +6596,10 @@ trackedFiles:
     id: 97fe2e2acbc1
     last_write_checksum: sha1:5c6a1c47d6f6c6edd1a532bec9a85dd935548c7e
     pristine_git_object: 3a9454337e8610ab95119f56a92e5c792ce5959f
+  src/mollie/models/update_client_segment_associationop.py:
+    id: a6fb3c986962
+    last_write_checksum: sha1:ca47f8eecb7e7a856dca0f392df1a4388145e8e3
+    pristine_git_object: 8871f3af96164649f5ccee4622146306567fba81
   src/mollie/models/update_customerop.py:
     id: fd3287904396
     last_write_checksum: sha1:0a5b1a2573f7be94f65dd5bcf3c44f3993b06a31
@@ -6136,6 +6620,18 @@ trackedFiles:
     id: 5f35bfe45385
     last_write_checksum: sha1:a85aeb916a29b92868ebd2be9d1a964374038e27
     pristine_git_object: 308d32e200a7ffb0c4c7ec17c0f3dad0d0d852f0
+  src/mollie/models/update_pricing_rate_request.py:
+    id: 8dea30193051
+    last_write_checksum: sha1:23ac89e163b8ef0bc9bffae0840fd0f63cc1fd34
+    pristine_git_object: 683e621a17662b5552dfe3b3b3239132c39b7a9b
+  src/mollie/models/update_pricing_rateop.py:
+    id: 0fcb64afad97
+    last_write_checksum: sha1:020c6a6789a3696d40d3b86e2945629784cef561
+    pristine_git_object: 8f5b58f5a36f1625360fcb8f127024645b6d0db6
+  src/mollie/models/update_pricing_segmentop.py:
+    id: 3d2c703e94f7
+    last_write_checksum: sha1:ff35ba0c08bc396a7c080777e944d740345db8d9
+    pristine_git_object: a24bc23c133cb08431b89a833670031d71ff5eb7
   src/mollie/models/update_profileop.py:
     id: 20c1ad3a48c6
     last_write_checksum: sha1:05febab26599872bd12ec62de93833eb11a572d1
@@ -6144,6 +6640,10 @@ trackedFiles:
     id: e6e53b895cf6
     last_write_checksum: sha1:87006cdc92b17767f8bd53f2b66351006811570d
     pristine_git_object: 695f425796ff4e14dc73972b6da14818a3355ef5
+  src/mollie/models/update_segment_pricing_rateop.py:
+    id: ea9fbe1aec62
+    last_write_checksum: sha1:37a868cafcf1102c296204a99233d1575e905c10
+    pristine_git_object: c8e5c367986b95417dd27aa8188630e2820fffaa
   src/mollie/models/update_subscriptionop.py:
     id: c407f3650d62
     last_write_checksum: sha1:93c4747ce0aed52377f4c100d45dbe6358974b03
@@ -6214,8 +6714,8 @@ trackedFiles:
     pristine_git_object: 030013608fdb423082f9cadde3949edc0ff2e872
   src/mollie/payments_sdk.py:
     id: 43a3fa158138
-    last_write_checksum: sha1:ff9a46a76c5d60f7df6cfdb011a9443128731761
-    pristine_git_object: 0d54d3c27f97b1df0aec8955c5cc4d41ac4fc54e
+    last_write_checksum: sha1:a4105a4681b94a879a984fafce5f6ca2b0b53849
+    pristine_git_object: 01b5bc8432bb19d5c56b1527d2fb4993ad413f1b
   src/mollie/payouts.py:
     id: 5ec207215ef0
     last_write_checksum: sha1:5924d693903ea56da45a1cee7bdb502ccc914a52
@@ -6234,20 +6734,24 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   src/mollie/refunds_sdk.py:
     id: 049b771f577a
-    last_write_checksum: sha1:93798afabaf6b94d7082e2afe2fda02b9cb37c03
-    pristine_git_object: 804ae60a47c17119d18fb497f73f2fa9c982b9fe
+    last_write_checksum: sha1:0c2344711633370aec4e6659a55973a429a43d9e
+    pristine_git_object: f37ea81c658a06a7c94d72798564830d7514ca17
   src/mollie/reports.py:
     id: a4ef8b666bf9
     last_write_checksum: sha1:49cfd645f9f91dccfd8316e67e7671f6023de795
     pristine_git_object: 89723730bc8c8a02229126e7657fefdca4588c96
+  src/mollie/resell_pricing.py:
+    id: 0c88ed4b68e6
+    last_write_checksum: sha1:456d0e6b08c4325ff42f95f56575eae77e3d18a8
+    pristine_git_object: 0ccb0d462bbfcee8c1b000c5abb4bbed5aa626c2
   src/mollie/sales_invoices.py:
     id: dde27618d36e
     last_write_checksum: sha1:379ce7c8ffb1693eab16ba4c437a4ce6a137552c
     pristine_git_object: b71a52cbb7653c90dddf41943637d9edc53cf75a
   src/mollie/sdk.py:
     id: 1ca5a15b9874
-    last_write_checksum: sha1:1733152df1801322f65d1838b4477eeaf1fb63b3
-    pristine_git_object: 01d8f42a5c90fcb1bff9f6394f6ba4eb6e648741
+    last_write_checksum: sha1:7accf4373cc1e6662cd398975bd9a567a745ac75
+    pristine_git_object: 40b1ff86a24104b142ff82c02fb65975dda6df66
   src/mollie/sdkconfiguration.py:
     id: a34a915b8def
     last_write_checksum: sha1:54a198c7c8e33939d370210e6829a35a33f18b3d
@@ -6262,8 +6766,8 @@ trackedFiles:
     pristine_git_object: 0745be794529fe58eabefda072ceeb03bf9e9ab0
   src/mollie/tax_schemes.py:
     id: 25d8a219d06d
-    last_write_checksum: sha1:158121986f19ad678d1b9ea52aa85e6095df8f95
-    pristine_git_object: 2babcc6dd608fbf5a932f1181365730a1fe22da3
+    last_write_checksum: sha1:359cbbb6eba933385e42c753c3ecaedefa644919
+    pristine_git_object: c5c0d6f51574733ba60547c6973d6c5c46c11b5c
   src/mollie/terminals.py:
     id: 4ca0266eee84
     last_write_checksum: sha1:c10e250b349cfdd63ca5b1b595fd2b3d46e2c114
@@ -6366,12 +6870,12 @@ trackedFiles:
     pristine_git_object: c3f835ca117e923da5e43812707c5d7dd0ee3230
   src/mollie/wallets.py:
     id: ff89f41f13c5
-    last_write_checksum: sha1:76aa4cd5a5650a97e7b851116f6b085a7e9f00c8
-    pristine_git_object: b0e0a3e0e7bb8215531c32d9e2aa14de0167c9ad
+    last_write_checksum: sha1:d829de0890da76ede60ca0cb882c6a64e2b14a3c
+    pristine_git_object: bb5b0511d706de4226da86dc6e9ea7890ced1b1f
   src/mollie/webhook_events.py:
     id: 7503f3bc7548
-    last_write_checksum: sha1:16430b6a4c9008eb274b7d12bc0af47a149f5543
-    pristine_git_object: 5215f4a0239b5e3803848677f27811c6cc3df466
+    last_write_checksum: sha1:8be67b911a5658084636955b552b60831ed5575e
+    pristine_git_object: 9985abf53960c07e9302f39a00d4b38c015ec847
   src/mollie/webhooks.py:
     id: 2bc9465c792e
     last_write_checksum: sha1:81f42497ccbc37687b07f62c18997c89d9dedacb
@@ -7751,6 +8255,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "400":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-connect-balance-transfer:
     create-balance-transfer-200-1:
       parameters:
@@ -8101,7 +8607,7 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "200":
-          application/hal+json: {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": null, "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "10"}, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00+00:00", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "ELIGIBLE", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}}
+          application/hal+json: {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": null, "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "10"}, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00+00:00", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "ELIGIBLE", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"captures": [{"resource": "capture", "id": "cpt_vytxeTZskVKR7C7WgdSP3d", "mode": "live", "description": "Capture for cart #12345", "amount": null, "status": "succeeded", "paymentId": "tr_5B8cwPMGnU", "shipmentId": "shp_5x4xQJDWGNcY3tKGL7X5J", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "shipment": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}], "refunds": [{"resource": "refund", "id": "re_5B8cwPMGnU", "mode": "live", "description": "Refunding a Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "metadata": ["<value 1>", "<value 2>"], "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "status": "queued", "createdAt": "2024-03-20T09:13:37+00:00", "externalReference": {"type": "acquirer-reference", "id": "123456789012345"}, "routingReversals": [{"amount": {"currency": "EUR", "value": "10.00"}, "source": {"organizationId": "org_1234567"}}], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}], "chargebacks": [{"resource": "chargeback", "id": "chb_xFzwUN4ci8HAmSGUACS4J", "amount": {"currency": "EUR", "value": "10.00"}, "reason": {"code": "AC01", "description": "Account identifier incorrect (i.e. invalid IBAN)"}, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "reversedAt": "2024-03-21T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}]}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
@@ -8564,7 +9070,7 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "200":
-          application/hal+json: {"resource": "refund", "id": "re_5B8cwPMGnU", "mode": "live", "description": "Refunding a Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "metadata": null, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "status": "queued", "createdAt": "2024-03-20T09:13:37+00:00", "externalReference": {"type": "acquirer-reference", "id": "123456789012345"}, "routingReversals": [{"amount": {"currency": "EUR", "value": "10.00"}, "source": {"organizationId": "org_1234567"}}], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+          application/hal+json: {"resource": "refund", "id": "re_5B8cwPMGnU", "mode": "live", "description": "Refunding a Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "metadata": null, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "status": "queued", "createdAt": "2024-03-20T09:13:37+00:00", "externalReference": {"type": "acquirer-reference", "id": "123456789012345"}, "routingReversals": [{"amount": {"currency": "EUR", "value": "10.00"}, "source": {"organizationId": "org_1234567"}}], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"payment": {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": [{"type": "physical", "description": "LEGO 4440 Forest Police Station", "quantity": 1, "quantityUnit": "pcs", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discountAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "vatRate": "21.00", "vatAmount": {"currency": "EUR", "value": "10.00"}, "sku": "9780241661628", "categories": ["meal", "eco"], "imageUrl": "https://...", "productUrl": "https://...", "recurring": {"description": "Gym subscription", "interval": "12 months", "amount": {"currency": "EUR", "value": "10.00"}, "times": 1, "startDate": "2024-12-12"}}], "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": null, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00+00:00", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "ELIGIBLE", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
@@ -8708,7 +9214,7 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "200":
-          application/hal+json: {"resource": "chargeback", "id": "chb_xFzwUN4ci8HAmSGUACS4J", "amount": {"currency": "EUR", "value": "10.00"}, "reason": {"code": "AC01", "description": "Account identifier incorrect (i.e. invalid IBAN)"}, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "reversedAt": "2024-03-21T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+          application/hal+json: {"resource": "chargeback", "id": "chb_xFzwUN4ci8HAmSGUACS4J", "amount": {"currency": "EUR", "value": "10.00"}, "reason": {"code": "AC01", "description": "Account identifier incorrect (i.e. invalid IBAN)"}, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "reversedAt": "2024-03-21T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"payment": {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": [{"type": "physical", "description": "LEGO 4440 Forest Police Station", "quantity": 1, "quantityUnit": "pcs", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discountAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "vatRate": "21.00", "vatAmount": {"currency": "EUR", "value": "10.00"}, "sku": "9780241661628", "categories": ["meal", "eco"], "imageUrl": "https://...", "productUrl": "https://...", "recurring": {"description": "Gym subscription", "interval": "12 months", "amount": {"currency": "EUR", "value": "10.00"}, "times": 1, "startDate": "2024-12-12"}}], "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00+00:00", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "ELIGIBLE", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
@@ -8893,7 +9399,7 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "200":
-          application/hal+json: {"resource": "capture", "id": "cpt_vytxeTZskVKR7C7WgdSP3d", "mode": "live", "description": "Capture for cart #12345", "amount": {"currency": "EUR", "value": "10.00"}, "status": "succeeded", "paymentId": "tr_5B8cwPMGnU", "shipmentId": "shp_5x4xQJDWGNcY3tKGL7X5J", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "shipment": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+          application/hal+json: {"resource": "capture", "id": "cpt_vytxeTZskVKR7C7WgdSP3d", "mode": "live", "description": "Capture for cart #12345", "amount": {"currency": "EUR", "value": "10.00"}, "status": "succeeded", "paymentId": "tr_5B8cwPMGnU", "shipmentId": "shp_5x4xQJDWGNcY3tKGL7X5J", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "shipment": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"payment": {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": [{"type": "physical", "description": "LEGO 4440 Forest Police Station", "quantity": 1, "quantityUnit": "pcs", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discountAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "vatRate": "21.00", "vatAmount": {"currency": "EUR", "value": "10.00"}, "sku": "9780241661628", "categories": ["meal", "eco"], "imageUrl": "https://...", "productUrl": "https://...", "recurring": {"description": "Gym subscription", "interval": "12 months", "amount": {"currency": "EUR", "value": "10.00"}, "times": 1, "startDate": "2024-12-12"}}], "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00+00:00", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "ELIGIBLE", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
@@ -8924,6 +9430,8 @@ examples:
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "400":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-payment-link:
     create-payment-link-201-1:
@@ -11743,5 +12251,354 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-pricing-segments:
+    list-pricing-segments-200-1:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"pricingSegments": [{"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars"}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments?limit=5", "type": "application/hal+json"}, "previous": null, "next": {"href": "https://api.mollie.com/v2/connect/pricing-segments?from=rpst_y27tcqhafthxeHYn5g9AH&limit=5", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/list-pricing-segments", "type": "text/html"}}}
+    speakeasy-default-list-pricing-segments:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"pricingSegments": []}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  create-pricing-segment:
+    create-pricing-segment-201-1:
+      parameters:
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"name": "Amsterdam Bars"}
+      responses:
+        "201":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9BJ", "name": "Amsterdam Bars", "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments/rpst_y27tcqhafthxeHYn5g9BJ", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/create-pricing-segment", "type": "text/html"}}}
+    speakeasy-default-create-pricing-segment:
+      parameters:
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"name": "Amsterdam Bars"}
+      responses:
+        "201":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "400":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  get-pricing-segment:
+    get-pricing-segment-200-1:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars", "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments/rpst_y27tcqhafthxeHYn5g9AH", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/get-pricing-segment", "type": "text/html"}}}
+    speakeasy-default-get-pricing-segment:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  update-pricing-segment:
+    update-pricing-segment-200-1:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"name": "Amsterdam Bars"}
+      responses:
+        "200":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars Updated", "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments/rpst_y27tcqhafthxeHYn5g9AH", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/update-pricing-segment", "type": "text/html"}}}
+    speakeasy-default-update-pricing-segment:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"name": "Amsterdam Bars"}
+      responses:
+        "200":
+          application/hal+json: {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  delete-pricing-segment:
+    speakeasy-default-delete-pricing-segment:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-segment-pricing-rates:
+    list-segment-pricing-rates-200-1:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"pricingRates": [{"resource": "pricing-rate", "id": "rpr_A3DsqetQiPs3DeYlteqpN", "productVariantId": "bvar_F7HzswwWiPa7BdUhzehoH", "name": "Cards - Online - European Visa Consumer Debit", "source": "segment", "fixedRate": {"currency": "EUR", "value": "1.25"}, "variableRate": "0.10", "_embedded": {"productVariant": {"resource": "product-variant", "id": "bvar_F7HzswwWiPa7BdUhzehoH", "description": "Cards - Online - European Visa Consumer Debit", "type": "payment-method", "taxCategory": "transaction-fees", "dimensions": {"paymentMethod": "cards", "channel": "online", "transactionType": "payment"}}}}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments/rpst_y27tcqhafthxeHYn5g9AH/rates?limit=5", "type": "application/hal+json"}, "previous": null, "next": null, "documentation": {"href": "https://docs.mollie.com/reference/list-segment-pricing-rates", "type": "text/html"}}}
+    speakeasy-default-list-segment-pricing-rates:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"pricingRates": []}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": null, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  update-segment-pricing-rate:
+    speakeasy-default-update-segment-pricing-rate:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          productVariantId: "bvar_F7HzswwWiPa7BdUhzehoH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"variableRate": "2.50", "fixedRate": {"currency": "EUR", "value": "10.00"}}
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  delete-segment-pricing-rate:
+    speakeasy-default-delete-segment-pricing-rate:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          productVariantId: "bvar_F7HzswwWiPa7BdUhzehoH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-segment-clients:
+    list-segment-clients-200-1:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"clients": [{"resource": "client", "id": "org_12345678"}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-segments/rpst_y27tcqhafthxeHYn5g9AH/clients?limit=5", "type": "application/hal+json"}, "previous": null, "next": null, "documentation": {"href": "https://docs.mollie.com/reference/list-segment-clients", "type": "text/html"}}}
+    speakeasy-default-list-segment-clients:
+      parameters:
+        path:
+          pricingSegmentId: "rpst_y27tcqhafthxeHYn5g9AH"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"clients": []}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-pricing-rates:
+    list-pricing-rates-200-1:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"pricingRates": [{"resource": "pricing-rate", "id": "rpr_34Cjhh98jBPkKXDEUngeR8", "productVariantId": "bvar_9v68TdhaBgpd6hmShxPoH", "name": "POS Cards - Visa Debit European Business", "source": "base", "fixedRate": {"currency": "EUR", "value": "0.10"}, "variableRate": "2.50", "_embedded": {"productVariant": {"resource": "product-variant", "id": "bvar_9v68TdhaBgpd6hmShxPoH", "description": "Cards - Terminal - European Visa Commercial Debit", "type": "payment-method", "taxCategory": "transaction-fees", "dimensions": {"paymentMethod": "cards", "channel": "point-of-sale", "transactionType": "payment"}}}}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/pricing-rates?limit=5", "type": "application/hal+json"}, "previous": null, "next": {"href": "https://api.mollie.com/v2/connect/pricing-rates?from=rpr_34Cjhh98jBPkKXDEUngeR8&limit=5", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/list-pricing-rates", "type": "text/html"}}}
+    speakeasy-default-list-pricing-rates:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"pricingRates": [{"resource": "pricing-rate", "id": "rpr_A3DsqetQiPs3DeYlteqpN", "productVariantId": "bvar_F7HzswwWiPa7BdUhzehoH", "name": "iDEAL", "source": "base", "fixedRate": {"currency": "EUR", "value": "10.00"}, "variableRate": "2.50", "_embedded": {"productVariant": {"resource": "product-variant", "id": "bvar_F7HzswwWiPa7BdUhzehoH", "description": "Cards - Online - European Visa Consumer Debit", "type": "payment-method", "taxCategory": "transaction-fees", "dimensions": {"paymentMethod": "cards", "channel": "online", "transactionType": "payment"}}}}]}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  update-pricing-rate:
+    speakeasy-default-update-pricing-rate:
+      parameters:
+        query:
+          productVariantId: "bvar_F7HzswwWiPa7BdUhzehoH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"variableRate": "2.50", "fixedRate": {"currency": "EUR", "value": "10.00"}}
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  delete-pricing-rate:
+    speakeasy-default-delete-pricing-rate:
+      parameters:
+        query:
+          productVariantId: "bvar_F7HzswwWiPa7BdUhzehoH"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-partner-clients:
+    list-partner-clients-200-1:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"clients": [{"resource": "client", "id": "org_12345678", "organizationCreatedAt": "2023-04-06T13:10:19+00:00", "_links": {"dashboard": {"href": "https://my.mollie.com/dashboard/org_12345678/clients", "type": "text/html"}}, "_embedded": {"pricingSegment": {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars"}}}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/clients?limit=50", "type": "application/hal+json"}, "previous": null, "next": {"href": "https://api.mollie.com/v2/connect/clients?from=org_12345678&limit=50", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/list-partner-clients", "type": "text/html"}}}
+    speakeasy-default-list-partner-clients:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"clients": []}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  list-client-pricing-rates:
+    list-client-pricing-rates-200-1:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 1, "_embedded": {"pricingRates": [{"resource": "pricing-rate", "id": "rpr_A3DsqetQiPs3DeYlteqpN", "productVariantId": "bvar_F7HzswwWiPa7BdUhzehoH", "name": "Cards - Online - European Visa Consumer Debit", "source": "base", "fixedRate": {"currency": "EUR", "value": "1.25"}, "variableRate": "1.10", "_embedded": {"productVariant": {"resource": "product-variant", "id": "bvar_F7HzswwWiPa7BdUhzehoH", "description": "Cards - Online - European Visa Consumer Debit", "type": "payment-method", "taxCategory": "transaction-fees", "dimensions": {"paymentMethod": "cards", "channel": "online", "transactionType": "payment"}}}}]}, "_links": {"self": {"href": "https://api.mollie.com/v2/connect/clients/org_123/pricing-rates?limit=5", "type": "application/hal+json"}, "previous": null, "next": null, "documentation": {"href": "https://docs.mollie.com/reference/list-client-pricing-rates", "type": "text/html"}}}
+    speakeasy-default-list-client-pricing-rates:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"pricingRates": [{"resource": "pricing-rate", "id": "rpr_A3DsqetQiPs3DeYlteqpN", "productVariantId": "bvar_F7HzswwWiPa7BdUhzehoH", "name": "iDEAL", "source": "base", "fixedRate": {"currency": "EUR", "value": "10.00"}, "variableRate": "2.50", "_embedded": {"productVariant": {"resource": "product-variant", "id": "bvar_F7HzswwWiPa7BdUhzehoH", "description": "Cards - Online - European Visa Consumer Debit", "type": "payment-method", "taxCategory": "transaction-fees", "dimensions": {"paymentMethod": "cards", "channel": "online", "transactionType": "payment"}}}}]}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": null, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  get-partner-client:
+    get-partner-client-200-1:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "client", "id": "org_12345678", "organizationCreatedAt": "2023-04-06T13:10:19+00:00", "_links": {"dashboard": {"href": "https://my.mollie.com/dashboard/org_12345678/clients", "type": "text/html"}}, "_embedded": {"pricingSegment": {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars"}}}
+    speakeasy-default-get-partner-client:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "client", "id": "org_1234567", "commission": {"count": 10}, "organizationCreatedAt": "2023-01-15T13:45:30+00:00", "_links": {"dashboard": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"organization": {"resource": "organization", "id": "org_1234567", "name": "My Online Store", "email": "example@mail.com", "locale": "en_US", "address": {"streetAndNumber": "Keizersgracht 126", "postalCode": "1015 CW", "city": "Amsterdam", "country": "NL"}, "registrationNumber": "12345678", "vatNumber": "NL123456789B01", "vatRegulation": "dutch", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}, "onboarding": {"resource": "onboarding", "name": "My webshop", "status": "completed", "canReceivePayments": true, "canReceiveSettlements": true, "signedUpAt": "2023-01-15T13:45:30+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "organization": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}, "capabilities": [{"resource": "capability", "name": "payments", "status": "pending", "statusReason": "requirement-past-due", "requirements": [{"id": "needs-data", "status": "past-due", "dueDate": "2024-01-01T12:00:00+00:00", "_links": {"dashboard": {"href": "https://...", "type": "application/hal+json"}}}]}], "pricingSegment": {"resource": "pricing-segment", "id": "rpst_y27tcqhafthxeHYn5g9AH", "name": "Amsterdam Bars"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+  update-client-segment-association:
+    speakeasy-default-update-client-segment-association:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"pricingSegment": "rpst_y27tcqhafthxeHYn5g9AH"}
+      responses:
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: "## Python SDK Changes:\n* `client.resell_pricing.list()`: **Added**\n* `client.resell_pricing.create()`: **Added**\n* `client.resell_pricing.get()`: **Added**\n* `client.resell_pricing.update()`: **Added**\n* `client.resell_pricing.delete()`: **Added**\n* `client.resell_pricing.list_segment_rates()`: **Added**\n* `client.resell_pricing.update_segment_rate()`: **Added**\n* `client.resell_pricing.delete_segment_rate()`: **Added**\n* `client.resell_pricing.list_segment_clients()`: **Added**\n* `client.resell_pricing.list_rates()`: **Added**\n* `client.resell_pricing.update_rate()`: **Added**\n* `client.resell_pricing.delete_rate()`: **Added**\n* `client.resell_pricing.list_clients()`: **Added**\n* `client.resell_pricing.list_client_rates()`: **Added**\n* `client.resell_pricing.get_client()`: **Added**\n* `client.resell_pricing.update_client_segment()`: **Added**\n* `client.settlements.list_payments()`:  `response._embedded.payments[].details.failure_reason` **Changed**\n* `client.webhook_events.get()`: \n  *  `response._embedded.entity.union(payment-response).details.failure_reason` **Changed**\n  *  `error.status[400]` **Added**\n* `client.payments.create()`:  `response.details.failure_reason` **Changed**\n* `client.payments.list()`:  `response._embedded.payments[].details.failure_reason` **Changed**\n* `client.payments.get()`:  `response` **Changed**\n* `client.payments.update()`:  `response.details.failure_reason` **Changed**\n* `client.payments.cancel()`:  `response.details.failure_reason` **Changed**\n* `client.refunds.get()`:  `response._embedded` **Added**\n* `client.chargebacks.get()`:  `response._embedded` **Added**\n* `client.captures.get()`:  `response._embedded` **Added**\n* `client.wallets.request_apple_pay_session()`:  `error.status[400]` **Added**\n* `client.payment_links.list_payments()`:  `response._embedded.payments[].details.failure_reason` **Changed**\n* `client.customers.create_payment()`:  `response.details.failure_reason` **Changed**\n* `client.customers.list_payments()`:  `response._embedded.payments[].details.failure_reason` **Changed**\n* `client.subscriptions.list_payments()`:  `response._embedded.payments[].details.failure_reason` **Changed**\n"

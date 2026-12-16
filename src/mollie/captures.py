@@ -713,7 +713,7 @@ class Captures(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.CaptureResponse:
+    ) -> models.CaptureResponseEmbedded:
         r"""Get capture
 
         Retrieve a single payment capture by its ID and the ID of its parent
@@ -835,7 +835,7 @@ class Captures(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.CaptureResponse, http_res)
+            return unmarshal_json_response(models.CaptureResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):
@@ -864,7 +864,7 @@ class Captures(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.CaptureResponse:
+    ) -> models.CaptureResponseEmbedded:
         r"""Get capture
 
         Retrieve a single payment capture by its ID and the ID of its parent
@@ -986,7 +986,7 @@ class Captures(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.CaptureResponse, http_res)
+            return unmarshal_json_response(models.CaptureResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):

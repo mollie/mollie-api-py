@@ -520,6 +520,25 @@ client = ClientSDK(
 * [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/reports/README.md#create) - Create report
 * [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/reports/README.md#get) - Get report
 
+### [ResellPricing](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md)
+
+* [list](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list) - List pricing segments
+* [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#create) - Create pricing segment
+* [get](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#get) - Get pricing segment
+* [update](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#update) - Update pricing segment
+* [delete](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#delete) - Delete pricing segment
+* [list_segment_rates](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list_segment_rates) - List segment pricing rates
+* [update_segment_rate](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#update_segment_rate) - Update segment pricing rate
+* [delete_segment_rate](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#delete_segment_rate) - Reset segment pricing rate
+* [list_segment_clients](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list_segment_clients) - List segment clients
+* [list_rates](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list_rates) - List pricing rates
+* [update_rate](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#update_rate) - Update base pricing rate
+* [delete_rate](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#delete_rate) - Reset base pricing rate
+* [list_clients](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list_clients) - List partner clients
+* [list_client_rates](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#list_client_rates) - List client pricing rates
+* [get_client](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#get_client) - Get partner client
+* [update_client_segment](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/resellpricing/README.md#update_client_segment) - Update client segment association
+
 ### [SalesInvoices](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/salesinvoices/README.md)
 
 * [create](https://github.com/mollie/mollie-api-py/blob/master/docs/sdks/salesinvoices/README.md#create) - Create sales invoice

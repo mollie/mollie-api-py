@@ -749,7 +749,7 @@ class PaymentsSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.PaymentResponse:
+    ) -> models.PaymentResponseEmbedded:
         r"""Get payment
 
         Retrieve a single payment object by its payment ID.
@@ -870,7 +870,7 @@ class PaymentsSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.PaymentResponse, http_res)
+            return unmarshal_json_response(models.PaymentResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):
@@ -899,7 +899,7 @@ class PaymentsSDK(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.PaymentResponse:
+    ) -> models.PaymentResponseEmbedded:
         r"""Get payment
 
         Retrieve a single payment object by its payment ID.
@@ -1020,7 +1020,7 @@ class PaymentsSDK(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.PaymentResponse, http_res)
+            return unmarshal_json_response(models.PaymentResponseEmbedded, http_res)
         if utils.match_response(
             http_res, ["401", "404", "429"], "application/hal+json"
         ):

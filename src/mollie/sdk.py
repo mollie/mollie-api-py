@@ -44,6 +44,7 @@ if TYPE_CHECKING:
     from mollie.profiles import Profiles
     from mollie.refunds_sdk import RefundsSDK
     from mollie.reports import Reports
+    from mollie.resell_pricing import ResellPricing
     from mollie.sales_invoices import SalesInvoices
     from mollie.settlements import Settlements
     from mollie.subscriptions import Subscriptions
@@ -73,6 +74,7 @@ class ClientSDK(BaseSDK):
     webhooks: "Webhooks"
     webhook_events: "WebhookEvents"
     balance_transfers: "BalanceTransfers"
+    resell_pricing: "ResellPricing"
     invoice_templates: "InvoiceTemplates"
     tax_schemes: "TaxSchemes"
     payments: "PaymentsSDK"
@@ -113,6 +115,7 @@ class ClientSDK(BaseSDK):
         "webhooks": ("mollie.webhooks", "Webhooks"),
         "webhook_events": ("mollie.webhook_events", "WebhookEvents"),
         "balance_transfers": ("mollie.balance_transfers", "BalanceTransfers"),
+        "resell_pricing": ("mollie.resell_pricing", "ResellPricing"),
         "invoice_templates": ("mollie.invoice_templates", "InvoiceTemplates"),
         "tax_schemes": ("mollie.tax_schemes", "TaxSchemes"),
         "payments": ("mollie.payments_sdk", "PaymentsSDK"),

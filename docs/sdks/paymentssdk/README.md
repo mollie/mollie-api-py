@@ -2141,7 +2141,7 @@ with ClientSDK(
 
 ### Response
 
-**[models.PaymentResponse](../../models/paymentresponse.md)**
+**[models.PaymentResponseEmbedded](../../models/paymentresponseembedded.md)**
 
 ### Errors
 

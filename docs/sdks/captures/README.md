@@ -243,7 +243,7 @@ with ClientSDK(
 
 ### Response
 
-**[models.CaptureResponse](../../models/captureresponse.md)**
+**[models.CaptureResponseEmbedded](../../models/captureresponseembedded.md)**
 
 ### Errors
 
