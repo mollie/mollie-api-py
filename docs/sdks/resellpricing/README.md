@@ -72,7 +72,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## create
@@ -177,7 +177,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update
@@ -229,10 +229,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 404, 422, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |
 
 ## delete
 
@@ -278,7 +278,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_segment_rates
@@ -334,7 +334,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update_segment_rate
@@ -386,10 +386,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| models.ErrorResponse    | 401, 403, 404, 422, 429 | application/hal+json    |
-| models.APIError         | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |
 
 ## delete_segment_rate
 
@@ -435,7 +435,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_segment_clients
@@ -490,7 +490,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_rates
@@ -546,7 +546,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update_rate
@@ -598,10 +598,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| models.ErrorResponse    | 401, 403, 404, 422, 429 | application/hal+json    |
-| models.APIError         | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |
 
 ## delete_rate
 
@@ -646,7 +646,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_clients
@@ -702,7 +702,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list_client_rates
@@ -758,7 +758,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get_client
@@ -811,7 +811,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## update_client_segment
@@ -859,7 +859,7 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 404, 422, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |

@@ -140,7 +140,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 401, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## all
@@ -281,7 +281,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 401, 429        | application/hal+json |
+| models.ErrorResponse | 400, 401, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
@@ -345,10 +345,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 404, 422, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |
 
 ## enable
 
@@ -444,10 +444,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |
 
 ## disable
 
@@ -490,10 +490,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 429        | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 403, 404, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |
 
 ## enable_issuer
 
@@ -547,10 +547,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |
 
 ## disable_issuer
 
@@ -596,7 +596,7 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 404, 422, 429   | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |

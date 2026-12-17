@@ -2,9 +2,8 @@
 # @generated-id: 7a05c53622d2
 
 from __future__ import annotations
-from .list_links import ListLinks, ListLinksTypedDict
-from .list_payment_response import ListPaymentResponse, ListPaymentResponseTypedDict
 from .sorting import Sorting
+from .two_hundred import TwoHundred, TwoHundredTypedDict
 from mollie.types import (
     BaseModel,
     Nullable,
@@ -23,7 +22,7 @@ from mollie.utils import (
 )
 import pydantic
 from pydantic import model_serializer
-from typing import Awaitable, Callable, List, Optional, Union
+from typing import Awaitable, Callable, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -246,73 +245,8 @@ class ListCustomerPaymentsRequest(BaseModel):
         return m
 
 
-class ListCustomerPaymentsEmbeddedTypedDict(TypedDict):
-    payments: NotRequired[List[ListPaymentResponseTypedDict]]
-    r"""An array of payment objects."""
-
-
-class ListCustomerPaymentsEmbedded(BaseModel):
-    payments: Optional[List[ListPaymentResponse]] = None
-    r"""An array of payment objects."""
-
-    @model_serializer(mode="wrap")
-    def _serialize_model_with_info(self, handler, info):
-        return serialize_with_info(self.serialize_model, handler, info)
-
-    def serialize_model(self, handler):
-        optional_fields = set(["payments"])
-        exclude_none = current_exclude_none()
-        skip_filtered = exclude_none is False or current_filtered_dump()
-        serialized = handler(self)
-        m = {}
-
-        for n, f in type(self).model_fields.items():
-            k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and skip_filtered:
-                continue
-            val = serialized.get(k, serialized.get(n))
-
-            if val != UNSET_SENTINEL:
-                if val is not None or k not in optional_fields:
-                    m[k] = val
-
-        return m
-
-
-class ListCustomerPaymentsResponseBodyTypedDict(TypedDict):
-    r"""A list of payment objects."""
-
-    count: int
-    r"""The number of items in this result set. If more items are available, a `_links.next` URL will be present in the result
-    as well.
-
-    The maximum number of items per result set is controlled by the `limit` property provided in the request. The default
-    limit is 50 items.
-    """
-    embedded: ListCustomerPaymentsEmbeddedTypedDict
-    links: ListLinksTypedDict
-    r"""Links to help navigate through the lists of items. Every URL object will contain an `href` and a `type` field."""
-
-
-class ListCustomerPaymentsResponseBody(BaseModel):
-    r"""A list of payment objects."""
-
-    count: int
-    r"""The number of items in this result set. If more items are available, a `_links.next` URL will be present in the result
-    as well.
-
-    The maximum number of items per result set is controlled by the `limit` property provided in the request. The default
-    limit is 50 items.
-    """
-
-    embedded: Annotated[ListCustomerPaymentsEmbedded, pydantic.Field(alias="_embedded")]
-
-    links: Annotated[ListLinks, pydantic.Field(alias="_links")]
-    r"""Links to help navigate through the lists of items. Every URL object will contain an `href` and a `type` field."""
-
-
 class ListCustomerPaymentsResponseTypedDict(TypedDict):
-    result: ListCustomerPaymentsResponseBodyTypedDict
+    result: TwoHundredTypedDict
 
 
 class ListCustomerPaymentsResponse(BaseModel):
@@ -321,10 +255,4 @@ class ListCustomerPaymentsResponse(BaseModel):
         Callable[[], Awaitable[Optional[ListCustomerPaymentsResponse]]],
     ]
 
-    result: ListCustomerPaymentsResponseBody
-
-
-try:
-    ListCustomerPaymentsResponseBody.model_rebuild()
-except NameError:
-    pass
+    result: TwoHundred

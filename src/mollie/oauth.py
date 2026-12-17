@@ -135,7 +135,9 @@ class Oauth(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
             return unmarshal_json_response(models.OauthGenerateTokensResponse, http_res)
-        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -271,7 +273,9 @@ class Oauth(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
             return unmarshal_json_response(models.OauthGenerateTokensResponse, http_res)
-        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -407,7 +411,9 @@ class Oauth(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "204", "*"):
             return
-        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -543,7 +549,9 @@ class Oauth(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "204", "*"):
             return
-        if utils.match_response(http_res, ["401", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
