@@ -403,7 +403,7 @@ class Permissions(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityPermission, http_res)
         if utils.match_response(
-            http_res, ["401", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -544,7 +544,7 @@ class Permissions(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityPermission, http_res)
         if utils.match_response(
-            http_res, ["401", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)

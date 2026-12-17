@@ -64,5 +64,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 401, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 429        | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
