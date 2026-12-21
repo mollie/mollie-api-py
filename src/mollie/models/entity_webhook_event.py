@@ -89,6 +89,13 @@ class EntityWebhookEventWebhookEventTypes(str, Enum, metaclass=utils.OpenEnumMet
     BUSINESS_ACCOUNT_DRAFT_TRANSFER_DECLINED = (
         "business-account-draft-transfer.declined"
     )
+    BUSINESS_ACCOUNT_DRAFT_TRANSFER_REQUESTED = (
+        "business-account-draft-transfer.requested"
+    )
+    BUSINESS_ACCOUNT_DRAFT_TRANSFER_EXECUTED = (
+        "business-account-draft-transfer.executed"
+    )
+    BUSINESS_ACCOUNT_DRAFT_TRANSFER_FAILED = "business-account-draft-transfer.failed"
     BUSINESS_ACCOUNT_CREATED = "business-account.created"
     UNMATCHED_CREDIT_TRANSFER_RECEIVED = "unmatched-credit-transfer.received"
     UNMATCHED_CREDIT_TRANSFER_MATCHED = "unmatched-credit-transfer.matched"
