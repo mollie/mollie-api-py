@@ -971,7 +971,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: The start date of the report, in `YYYY-MM-DD` format. The from date is
             'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will
             include transactions from 2024-01-01 0:00:00 CET and onwards.
@@ -1127,7 +1128,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: The start date of the report, in `YYYY-MM-DD` format. The from date is
             'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will
             include transactions from 2024-01-01 0:00:00 CET and onwards.
@@ -1286,7 +1288,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
             result set.
         :param limit: The maximum number of items to return. Defaults to 50 items.
@@ -1471,7 +1474,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
             result set.
         :param limit: The maximum number of items to return. Defaults to 50 items.
