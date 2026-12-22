@@ -5,6 +5,7 @@ from __future__ import annotations
 from .amount_nullable import AmountNullable, AmountNullableTypedDict
 from .metadata import Metadata, MetadataTypedDict
 from .mode import Mode
+from .payment_response_core import PaymentResponseCore, PaymentResponseCoreTypedDict
 from .url import URL, URLTypedDict
 from .url_nullable import URLNullable, URLNullableTypedDict
 from enum import Enum
@@ -94,6 +95,47 @@ class ListCaptureResponseLinks(BaseModel):
         return m
 
 
+class ListCaptureResponseEmbeddedTypedDict(TypedDict):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get capture when the `embed` parameter was used; never present on other capture
+    operations.
+    """
+
+    payment: NotRequired[PaymentResponseCoreTypedDict]
+
+
+class ListCaptureResponseEmbedded(BaseModel):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get capture when the `embed` parameter was used; never present on other capture
+    operations.
+    """
+
+    payment: Optional[PaymentResponseCore] = None
+
+    @model_serializer(mode="wrap")
+    def _serialize_model_with_info(self, handler, info):
+        return serialize_with_info(self.serialize_model, handler, info)
+
+    def serialize_model(self, handler):
+        optional_fields = set(["payment"])
+        exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias if f.alias is not None else n
+            if k not in serialized and n not in serialized and skip_filtered:
+                continue
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 class ListCaptureResponseTypedDict(TypedDict):
     resource: str
     r"""Indicates the response contains a capture object. Will always contain the string `capture` for this endpoint."""
@@ -125,6 +167,11 @@ class ListCaptureResponseTypedDict(TypedDict):
     settlement_id: NotRequired[Nullable[str]]
     r"""The identifier referring to the settlement this capture was settled with. For example, `stl_BkEjN2eBb`. This field
     is omitted if the capture is not settled (yet).
+    """
+    embedded: NotRequired[ListCaptureResponseEmbeddedTypedDict]
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get capture when the `embed` parameter was used; never present on other capture
+    operations.
     """
 
 
@@ -176,6 +223,14 @@ class ListCaptureResponse(BaseModel):
     is omitted if the capture is not settled (yet).
     """
 
+    embedded: Annotated[
+        Optional[ListCaptureResponseEmbedded], pydantic.Field(alias="_embedded")
+    ] = None
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get capture when the `embed` parameter was used; never present on other capture
+    operations.
+    """
+
     @field_serializer("mode")
     def serialize_mode(self, value):
         if isinstance(value, str):
@@ -199,7 +254,9 @@ class ListCaptureResponse(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["description", "metadata", "shipmentId", "settlementId"])
+        optional_fields = set(
+            ["description", "metadata", "shipmentId", "settlementId", "_embedded"]
+        )
         nullable_fields = set(["amount", "metadata", "shipmentId", "settlementId"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()

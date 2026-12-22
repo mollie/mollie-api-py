@@ -4,6 +4,7 @@
 from __future__ import annotations
 from .amount import Amount, AmountTypedDict
 from .metadata import Metadata, MetadataTypedDict
+from .payment_response_core import PaymentResponseCore, PaymentResponseCoreTypedDict
 from .refund_external_reference_type_response import RefundExternalReferenceTypeResponse
 from .settlement_mode import SettlementMode
 from .settlement_refund_status import SettlementRefundStatus
@@ -204,6 +205,47 @@ class ListSettlementRefundResponseLinks(BaseModel):
         return m
 
 
+class ListSettlementRefundResponseEmbeddedTypedDict(TypedDict):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get refund when the `embed` parameter was used; never present on other refund
+    operations.
+    """
+
+    payment: NotRequired[PaymentResponseCoreTypedDict]
+
+
+class ListSettlementRefundResponseEmbedded(BaseModel):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get refund when the `embed` parameter was used; never present on other refund
+    operations.
+    """
+
+    payment: Optional[PaymentResponseCore] = None
+
+    @model_serializer(mode="wrap")
+    def _serialize_model_with_info(self, handler, info):
+        return serialize_with_info(self.serialize_model, handler, info)
+
+    def serialize_model(self, handler):
+        optional_fields = set(["payment"])
+        exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias if f.alias is not None else n
+            if k not in serialized and n not in serialized and skip_filtered:
+                continue
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 class ListSettlementRefundResponseSettlementAmountTypedDict(TypedDict):
     r"""The amount deducted from your account balance for this refund, converted to the currency your account is
     settled in. Always a **negative** amount.
@@ -276,6 +318,11 @@ class ListSettlementRefundResponseTypedDict(TypedDict):
     needs to be reversed from which merchant(s).
 
     If you simply want to fully reverse the routed funds, you can also use the `reverseRouting` parameter instead.
+    """
+    embedded: NotRequired[ListSettlementRefundResponseEmbeddedTypedDict]
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get refund when the `embed` parameter was used; never present on other refund
+    operations.
     """
     settlement_amount: NotRequired[
         Nullable[ListSettlementRefundResponseSettlementAmountTypedDict]
@@ -350,6 +397,15 @@ class ListSettlementRefundResponse(BaseModel):
     If you simply want to fully reverse the routed funds, you can also use the `reverseRouting` parameter instead.
     """
 
+    embedded: Annotated[
+        Optional[ListSettlementRefundResponseEmbedded],
+        pydantic.Field(alias="_embedded"),
+    ] = None
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get refund when the `embed` parameter was used; never present on other refund
+    operations.
+    """
+
     settlement_amount: Annotated[
         OptionalNullable[ListSettlementRefundResponseSettlementAmount],
         pydantic.Field(alias="settlementAmount"),
@@ -388,6 +444,7 @@ class ListSettlementRefundResponse(BaseModel):
                 "settlementId",
                 "externalReference",
                 "routingReversals",
+                "_embedded",
                 "settlementAmount",
             ]
         )

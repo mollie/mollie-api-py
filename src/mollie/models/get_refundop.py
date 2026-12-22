@@ -2,11 +2,9 @@
 # @generated-id: 8934ca8af042
 
 from __future__ import annotations
+from enum import Enum
 from mollie.types import (
     BaseModel,
-    Nullable,
-    OptionalNullable,
-    UNSET,
     UNSET_SENTINEL,
     current_exclude_none,
     serialize_with_info,
@@ -70,12 +68,20 @@ class GetRefundGlobals(BaseModel):
         return m
 
 
+class GetRefundEmbed(str, Enum):
+    r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
+    parameter.
+    """
+
+    PAYMENT = "payment"
+
+
 class GetRefundRequestTypedDict(TypedDict):
     payment_id: str
     r"""Provide the ID of the related payment."""
     refund_id: str
     r"""Provide the ID of the related refund."""
-    embed: NotRequired[Nullable[str]]
+    embed: NotRequired[GetRefundEmbed]
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -110,9 +116,9 @@ class GetRefundRequest(BaseModel):
     r"""Provide the ID of the related refund."""
 
     embed: Annotated[
-        OptionalNullable[str],
+        Optional[GetRefundEmbed],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = UNSET
+    ] = None
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -163,7 +169,6 @@ class GetRefundRequest(BaseModel):
                 "X-Client-Signed-At",
             ]
         )
-        nullable_fields = set(["embed"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
@@ -174,17 +179,9 @@ class GetRefundRequest(BaseModel):
             if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
-            is_nullable_and_explicitly_set = (
-                k in nullable_fields
-                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
-            )
 
             if val != UNSET_SENTINEL:
-                if (
-                    val is not None
-                    or k not in optional_fields
-                    or is_nullable_and_explicitly_set
-                ):
+                if val is not None or k not in optional_fields:
                     m[k] = val
 
         return m

@@ -314,7 +314,7 @@ class Captures(BaseSDK):
         payment_id: str,
         from_: Optional[str] = None,
         limit: OptionalNullable[int] = UNSET,
-        embed: OptionalNullable[str] = UNSET,
+        embed: Optional[models.ListCapturesEmbed] = None,
         testmode: Optional[bool] = None,
         idempotency_key: Optional[str] = None,
         x_client_signature: Optional[str] = None,
@@ -508,7 +508,7 @@ class Captures(BaseSDK):
         payment_id: str,
         from_: Optional[str] = None,
         limit: OptionalNullable[int] = UNSET,
-        embed: OptionalNullable[str] = UNSET,
+        embed: Optional[models.ListCapturesEmbed] = None,
         testmode: Optional[bool] = None,
         idempotency_key: Optional[str] = None,
         x_client_signature: Optional[str] = None,
@@ -704,7 +704,7 @@ class Captures(BaseSDK):
         *,
         payment_id: str,
         capture_id: str,
-        embed: OptionalNullable[str] = UNSET,
+        embed: Optional[models.GetCaptureEmbed] = None,
         testmode: Optional[bool] = None,
         idempotency_key: Optional[str] = None,
         x_client_signature: Optional[str] = None,
@@ -713,7 +713,7 @@ class Captures(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.CaptureResponseEmbedded:
+    ) -> models.CaptureResponse:
         r"""Get capture
 
         Retrieve a single payment capture by its ID and the ID of its parent
@@ -835,7 +835,7 @@ class Captures(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.CaptureResponseEmbedded, http_res)
+            return unmarshal_json_response(models.CaptureResponse, http_res)
         if utils.match_response(
             http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
@@ -855,7 +855,7 @@ class Captures(BaseSDK):
         *,
         payment_id: str,
         capture_id: str,
-        embed: OptionalNullable[str] = UNSET,
+        embed: Optional[models.GetCaptureEmbed] = None,
         testmode: Optional[bool] = None,
         idempotency_key: Optional[str] = None,
         x_client_signature: Optional[str] = None,
@@ -864,7 +864,7 @@ class Captures(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> models.CaptureResponseEmbedded:
+    ) -> models.CaptureResponse:
         r"""Get capture
 
         Retrieve a single payment capture by its ID and the ID of its parent
@@ -986,7 +986,7 @@ class Captures(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
-            return unmarshal_json_response(models.CaptureResponseEmbedded, http_res)
+            return unmarshal_json_response(models.CaptureResponse, http_res)
         if utils.match_response(
             http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):

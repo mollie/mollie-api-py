@@ -5,6 +5,7 @@ from __future__ import annotations
 from .list_entity_chargeback import ListEntityChargeback, ListEntityChargebackTypedDict
 from .list_links import ListLinks, ListLinksTypedDict
 from .sorting import Sorting
+from enum import Enum
 from mollie.types import (
     BaseModel,
     Nullable,
@@ -87,6 +88,14 @@ class ListAllChargebacksGlobals(BaseModel):
         return m
 
 
+class ListAllChargebacksEmbed(str, Enum):
+    r"""This endpoint allows you to embed additional information via the
+    `embed` query string parameter.
+    """
+
+    PAYMENT = "payment"
+
+
 class ListAllChargebacksRequestTypedDict(TypedDict):
     from_: NotRequired[str]
     r"""Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
@@ -94,7 +103,7 @@ class ListAllChargebacksRequestTypedDict(TypedDict):
     """
     limit: NotRequired[Nullable[int]]
     r"""The maximum number of items to return. Defaults to 50 items."""
-    embed: NotRequired[Nullable[str]]
+    embed: NotRequired[ListAllChargebacksEmbed]
     r"""This endpoint allows you to embed additional information via the
     `embed` query string parameter.
     """
@@ -144,9 +153,9 @@ class ListAllChargebacksRequest(BaseModel):
     r"""The maximum number of items to return. Defaults to 50 items."""
 
     embed: Annotated[
-        OptionalNullable[str],
+        Optional[ListAllChargebacksEmbed],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = UNSET
+    ] = None
     r"""This endpoint allows you to embed additional information via the
     `embed` query string parameter.
     """
@@ -224,7 +233,7 @@ class ListAllChargebacksRequest(BaseModel):
                 "X-Client-Signed-At",
             ]
         )
-        nullable_fields = set(["limit", "embed"])
+        nullable_fields = set(["limit"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

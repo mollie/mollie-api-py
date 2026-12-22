@@ -7,6 +7,7 @@ from .list_settlement_chargeback_response import (
     ListSettlementChargebackResponse,
     ListSettlementChargebackResponseTypedDict,
 )
+from enum import Enum
 from mollie.types import (
     BaseModel,
     Nullable,
@@ -75,6 +76,12 @@ class ListSettlementChargebacksGlobals(BaseModel):
         return m
 
 
+class ListSettlementChargebacksEmbed(str, Enum):
+    r"""This endpoint allows you to embed additional information via the `embed` query string parameter."""
+
+    PAYMENT = "payment"
+
+
 class ListSettlementChargebacksRequestTypedDict(TypedDict):
     settlement_id: str
     r"""Provide the ID of the related settlement."""
@@ -84,7 +91,7 @@ class ListSettlementChargebacksRequestTypedDict(TypedDict):
     """
     limit: NotRequired[Nullable[int]]
     r"""The maximum number of items to return. Defaults to 50 items."""
-    embed: NotRequired[Nullable[str]]
+    embed: NotRequired[ListSettlementChargebacksEmbed]
     r"""This endpoint allows you to embed additional information via the `embed` query string parameter."""
     testmode: NotRequired[bool]
     r"""Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
@@ -125,9 +132,9 @@ class ListSettlementChargebacksRequest(BaseModel):
     r"""The maximum number of items to return. Defaults to 50 items."""
 
     embed: Annotated[
-        OptionalNullable[str],
+        Optional[ListSettlementChargebacksEmbed],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = UNSET
+    ] = None
     r"""This endpoint allows you to embed additional information via the `embed` query string parameter."""
 
     testmode: Annotated[
@@ -178,7 +185,7 @@ class ListSettlementChargebacksRequest(BaseModel):
                 "X-Client-Signed-At",
             ]
         )
-        nullable_fields = set(["limit", "embed"])
+        nullable_fields = set(["limit"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
