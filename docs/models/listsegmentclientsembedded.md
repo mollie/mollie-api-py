@@ -1,8 +1,8 @@
-# ListCustomerPaymentsEmbedded
+# ListSegmentClientsEmbedded
 
 
 ## Fields
 
 | Field                                                                | Type                                                                 | Required                                                             | Description                                                          |
 | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `payments`                                                           | List[[models.ListPaymentResponse](../models/listpaymentresponse.md)] | :heavy_minus_sign:                                                   | An array of payment objects.                                         |
+| `clients`                                                            | List[[models.EntitySegmentClient](../models/entitysegmentclient.md)] | :heavy_check_mark:                                                   | A list of clients assigned to this pricing segment.                  |

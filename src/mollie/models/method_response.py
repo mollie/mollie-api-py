@@ -43,6 +43,8 @@ class MethodResponse(str, Enum, metaclass=utils.OpenEnumMeta):
     VIPPS = "vipps"
     VOUCHER = "voucher"
     WERO = "wero"
+    # No longer available
+    GIROPAY = "giropay"
     # Deprecated, use 'klarna' instead
     KLARNAPAYLATER = "klarnapaylater"
     # Deprecated, use 'klarna' instead
@@ -51,3 +53,5 @@ class MethodResponse(str, Enum, metaclass=utils.OpenEnumMeta):
     KLARNASLICEIT = "klarnasliceit"
     # No longer available
     PAYCONIQ = "payconiq"
+    # No longer available
+    SOFORT = "sofort"

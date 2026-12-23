@@ -77,7 +77,9 @@ class ListBalanceTransactionsGlobals(BaseModel):
 
 class ListBalanceTransactionsRequestTypedDict(TypedDict):
     balance_id: str
-    r"""Provide the ID of the related balance."""
+    r"""Provide the ID of the related balance, or the alias `primary` to refer to
+    the organization's primary balance.
+    """
     from_: NotRequired[Nullable[str]]
     r"""Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
     result set.
@@ -103,7 +105,9 @@ class ListBalanceTransactionsRequest(BaseModel):
         pydantic.Field(alias="balanceId"),
         FieldMetadata(path=PathParamMetadata(style="simple", explode=False)),
     ]
-    r"""Provide the ID of the related balance."""
+    r"""Provide the ID of the related balance, or the alias `primary` to refer to
+    the organization's primary balance.
+    """
 
     from_: Annotated[
         OptionalNullable[str],

@@ -96,7 +96,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 422, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## list
@@ -156,7 +156,7 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 400, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 403, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
@@ -247,10 +247,10 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 429             | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type              | Status Code             | Content Type            |
+| ----------------------- | ----------------------- | ----------------------- |
+| models.ErrorResponse    | 400, 401, 403, 404, 429 | application/hal+json    |
+| models.APIError         | 4XX, 5XX                | \*/\*                   |
 
 ## cancel
 
@@ -299,7 +299,7 @@ with ClientSDK(
 
 ### Errors
 
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 404, 409, 429        | application/hal+json |
-| models.APIError      | 4XX, 5XX             | \*/\*                |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| models.ErrorResponse         | 400, 401, 403, 404, 409, 429 | application/hal+json         |
+| models.APIError              | 4XX, 5XX                     | \*/\*                        |

@@ -9,12 +9,6 @@
 
 ## create
 
-> 🚧 Beta feature
->
-> This feature is currently in beta.
->
-> The `shipping` and `requiredCustomerDetails` properties are still in private beta.
-
 Create a Checkout Session to start a checkout process with Mollie Components.
 
 ### Example Usage: create-session-201-1
@@ -356,16 +350,10 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 422, 429             | application/hal+json |
+| models.ErrorResponse | 400, 401, 422, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |
 
 ## get
-
-> 🚧 Beta feature
->
-> This feature is currently in beta.
->
-> The `shipping` and `requiredCustomerDetails` properties are still in private beta.
 
 Retrieve a Checkout Session to view its details and status to inform your customers about the checkout process.
 
@@ -409,5 +397,5 @@ with ClientSDK(
 
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
-| models.ErrorResponse | 429                  | application/hal+json |
+| models.ErrorResponse | 400, 401, 404, 429   | application/hal+json |
 | models.APIError      | 4XX, 5XX             | \*/\*                |

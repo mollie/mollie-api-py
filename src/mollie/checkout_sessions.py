@@ -27,12 +27,6 @@ class CheckoutSessions(BaseSDK):
     ) -> models.SessionResponse:
         r"""Create Checkout Session
 
-        > 🚧 Beta feature
-        >
-        > This feature is currently in beta.
-        >
-        > The `shipping` and `requiredCustomerDetails` properties are still in private beta.
-
         Create a Checkout Session to start a checkout process with Mollie Components.
 
         If set, this operation will use one of `api_key`, `advanced_access_token`, or `o_auth` from the global security.
@@ -144,7 +138,9 @@ class CheckoutSessions(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "201", "application/hal+json"):
             return unmarshal_json_response(models.SessionResponse, http_res)
-        if utils.match_response(http_res, ["422", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "422", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -172,12 +168,6 @@ class CheckoutSessions(BaseSDK):
     ) -> models.SessionResponse:
         r"""Create Checkout Session
 
-        > 🚧 Beta feature
-        >
-        > This feature is currently in beta.
-        >
-        > The `shipping` and `requiredCustomerDetails` properties are still in private beta.
-
         Create a Checkout Session to start a checkout process with Mollie Components.
 
         If set, this operation will use one of `api_key`, `advanced_access_token`, or `o_auth` from the global security.
@@ -289,7 +279,9 @@ class CheckoutSessions(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "201", "application/hal+json"):
             return unmarshal_json_response(models.SessionResponse, http_res)
-        if utils.match_response(http_res, ["422", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "422", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -314,12 +306,6 @@ class CheckoutSessions(BaseSDK):
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> models.SessionResponse:
         r"""Get Checkout Session
-
-        > 🚧 Beta feature
-        >
-        > This feature is currently in beta.
-        >
-        > The `shipping` and `requiredCustomerDetails` properties are still in private beta.
 
         Retrieve a Checkout Session to view its details and status to inform your customers about the checkout process.
 
@@ -420,7 +406,9 @@ class CheckoutSessions(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.SessionResponse, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -445,12 +433,6 @@ class CheckoutSessions(BaseSDK):
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> models.SessionResponse:
         r"""Get Checkout Session
-
-        > 🚧 Beta feature
-        >
-        > This feature is currently in beta.
-        >
-        > The `shipping` and `requiredCustomerDetails` properties are still in private beta.
 
         Retrieve a Checkout Session to view its details and status to inform your customers about the checkout process.
 
@@ -551,7 +533,9 @@ class CheckoutSessions(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.SessionResponse, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):

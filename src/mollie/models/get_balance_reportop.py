@@ -71,7 +71,9 @@ class GetBalanceReportGlobals(BaseModel):
 
 class GetBalanceReportRequestTypedDict(TypedDict):
     balance_id: str
-    r"""Provide the ID of the related balance."""
+    r"""Provide the ID of the related balance, or the alias `primary` to refer to
+    the organization's primary balance.
+    """
     from_: str
     r"""The start date of the report, in `YYYY-MM-DD` format. The from date is
     'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will
@@ -109,7 +111,9 @@ class GetBalanceReportRequest(BaseModel):
         pydantic.Field(alias="balanceId"),
         FieldMetadata(path=PathParamMetadata(style="simple", explode=False)),
     ]
-    r"""Provide the ID of the related balance."""
+    r"""Provide the ID of the related balance, or the alias `primary` to refer to
+    the organization's primary balance.
+    """
 
     from_: Annotated[
         str,

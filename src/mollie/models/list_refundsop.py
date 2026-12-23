@@ -4,6 +4,7 @@
 from __future__ import annotations
 from .list_links import ListLinks, ListLinksTypedDict
 from .list_refund_response import ListRefundResponse, ListRefundResponseTypedDict
+from enum import Enum
 from mollie.types import (
     BaseModel,
     Nullable,
@@ -72,6 +73,14 @@ class ListRefundsGlobals(BaseModel):
         return m
 
 
+class ListRefundsEmbed(str, Enum):
+    r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
+    parameter.
+    """
+
+    PAYMENT = "payment"
+
+
 class ListRefundsRequestTypedDict(TypedDict):
     payment_id: str
     r"""Provide the ID of the related payment."""
@@ -81,7 +90,7 @@ class ListRefundsRequestTypedDict(TypedDict):
     """
     limit: NotRequired[Nullable[int]]
     r"""The maximum number of items to return. Defaults to 50 items."""
-    embed: NotRequired[Nullable[str]]
+    embed: NotRequired[ListRefundsEmbed]
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -124,9 +133,9 @@ class ListRefundsRequest(BaseModel):
     r"""The maximum number of items to return. Defaults to 50 items."""
 
     embed: Annotated[
-        OptionalNullable[str],
+        Optional[ListRefundsEmbed],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = UNSET
+    ] = None
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -179,7 +188,7 @@ class ListRefundsRequest(BaseModel):
                 "X-Client-Signed-At",
             ]
         )
-        nullable_fields = set(["limit", "embed"])
+        nullable_fields = set(["limit"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

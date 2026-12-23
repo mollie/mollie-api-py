@@ -183,7 +183,7 @@ class Balances(BaseSDK):
                 next=next_func,
             )
         if utils.match_response(
-            http_res, ["400", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -370,7 +370,7 @@ class Balances(BaseSDK):
                 next=next_func,
             )
         if utils.match_response(
-            http_res, ["400", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -521,7 +521,9 @@ class Balances(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalance, http_res)
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -671,7 +673,9 @@ class Balances(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalance, http_res)
-        if utils.match_response(http_res, ["404", "429"], "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -797,7 +801,9 @@ class Balances(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalance, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -923,7 +929,9 @@ class Balances(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalance, http_res)
-        if utils.match_response(http_res, "429", "application/hal+json"):
+        if utils.match_response(
+            http_res, ["400", "401", "429"], "application/hal+json"
+        ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
         if utils.match_response(http_res, "4XX", "*"):
@@ -963,7 +971,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: The start date of the report, in `YYYY-MM-DD` format. The from date is
             'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will
             include transactions from 2024-01-01 0:00:00 CET and onwards.
@@ -1078,7 +1087,7 @@ class Balances(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalanceReport, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1119,7 +1128,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: The start date of the report, in `YYYY-MM-DD` format. The from date is
             'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will
             include transactions from 2024-01-01 0:00:00 CET and onwards.
@@ -1234,7 +1244,7 @@ class Balances(BaseSDK):
         if utils.match_response(http_res, "200", "application/hal+json"):
             return unmarshal_json_response(models.EntityBalanceReport, http_res)
         if utils.match_response(
-            http_res, ["404", "422", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "422", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1278,7 +1288,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
             result set.
         :param limit: The maximum number of items to return. Defaults to 50 items.
@@ -1419,7 +1430,7 @@ class Balances(BaseSDK):
                 next=next_func,
             )
         if utils.match_response(
-            http_res, ["400", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)
@@ -1463,7 +1474,8 @@ class Balances(BaseSDK):
 
         If set, this operation will use either `advanced_access_token` or `o_auth` from the global security.
 
-        :param balance_id: Provide the ID of the related balance.
+        :param balance_id: Provide the ID of the related balance, or the alias `primary` to refer to
+            the organization's primary balance.
         :param from_: Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
             result set.
         :param limit: The maximum number of items to return. Defaults to 50 items.
@@ -1607,7 +1619,7 @@ class Balances(BaseSDK):
                 next=next_func,
             )
         if utils.match_response(
-            http_res, ["400", "404", "429"], "application/hal+json"
+            http_res, ["400", "401", "404", "429"], "application/hal+json"
         ):
             response_data = unmarshal_json_response(models.ErrorResponseData, http_res)
             raise models.ErrorResponse(response_data, http_res)

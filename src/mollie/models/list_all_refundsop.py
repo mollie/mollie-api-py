@@ -5,6 +5,7 @@ from __future__ import annotations
 from .list_links import ListLinks, ListLinksTypedDict
 from .list_refund_response import ListRefundResponse, ListRefundResponseTypedDict
 from .sorting import Sorting
+from enum import Enum
 from mollie.types import (
     BaseModel,
     Nullable,
@@ -87,6 +88,14 @@ class ListAllRefundsGlobals(BaseModel):
         return m
 
 
+class ListAllRefundsEmbed(str, Enum):
+    r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
+    parameter.
+    """
+
+    PAYMENT = "payment"
+
+
 class ListAllRefundsRequestTypedDict(TypedDict):
     from_: NotRequired[str]
     r"""Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
@@ -98,7 +107,7 @@ class ListAllRefundsRequestTypedDict(TypedDict):
     r"""Used for setting the direction of the result set. Defaults to descending order, meaning the results are ordered from
     newest to oldest.
     """
-    embed: NotRequired[Nullable[str]]
+    embed: NotRequired[ListAllRefundsEmbed]
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -149,9 +158,9 @@ class ListAllRefundsRequest(BaseModel):
     """
 
     embed: Annotated[
-        OptionalNullable[str],
+        Optional[ListAllRefundsEmbed],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = UNSET
+    ] = None
     r"""This endpoint allows embedding related API items by appending the following values via the `embed` query string
     parameter.
     """
@@ -218,7 +227,7 @@ class ListAllRefundsRequest(BaseModel):
                 "X-Client-Signed-At",
             ]
         )
-        nullable_fields = set(["limit", "embed"])
+        nullable_fields = set(["limit"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)

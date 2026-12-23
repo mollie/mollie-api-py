@@ -4,10 +4,16 @@
 from __future__ import annotations
 from .amount import Amount, AmountTypedDict
 from .capture_mode_response import CaptureModeResponse
+from .entity_capture_response import (
+    EntityCaptureResponse,
+    EntityCaptureResponseTypedDict,
+)
+from .entity_chargeback_core import EntityChargebackCore, EntityChargebackCoreTypedDict
 from .entity_payment_route_response import (
     EntityPaymentRouteResponse,
     EntityPaymentRouteResponseTypedDict,
 )
+from .entity_refund_response import EntityRefundResponse, EntityRefundResponseTypedDict
 from .line_categories_response import LineCategoriesResponse
 from .locale_response import LocaleResponse
 from .metadata import Metadata, MetadataTypedDict
@@ -631,6 +637,59 @@ class ListSettlementPaymentResponseLinks(BaseModel):
         return m
 
 
+class ListSettlementPaymentResponseEmbeddedTypedDict(TypedDict):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get payment when the `embed` parameter was used; never present on the responses of
+    Create, Update, or Cancel payment.
+    """
+
+    captures: NotRequired[List[EntityCaptureResponseTypedDict]]
+    r"""The captures created for this payment. Only present when `embed=captures` is requested."""
+    refunds: NotRequired[List[EntityRefundResponseTypedDict]]
+    r"""The refunds created for this payment. Only present when `embed=refunds` is requested."""
+    chargebacks: NotRequired[List[EntityChargebackCoreTypedDict]]
+    r"""The chargebacks created for this payment. Only present when `embed=chargebacks` is requested."""
+
+
+class ListSettlementPaymentResponseEmbedded(BaseModel):
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get payment when the `embed` parameter was used; never present on the responses of
+    Create, Update, or Cancel payment.
+    """
+
+    captures: Optional[List[EntityCaptureResponse]] = None
+    r"""The captures created for this payment. Only present when `embed=captures` is requested."""
+
+    refunds: Optional[List[EntityRefundResponse]] = None
+    r"""The refunds created for this payment. Only present when `embed=refunds` is requested."""
+
+    chargebacks: Optional[List[EntityChargebackCore]] = None
+    r"""The chargebacks created for this payment. Only present when `embed=chargebacks` is requested."""
+
+    @model_serializer(mode="wrap")
+    def _serialize_model_with_info(self, handler, info):
+        return serialize_with_info(self.serialize_model, handler, info)
+
+    def serialize_model(self, handler):
+        optional_fields = set(["captures", "refunds", "chargebacks"])
+        exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias if f.alias is not None else n
+            if k not in serialized and n not in serialized and skip_filtered:
+                continue
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 class ListSettlementPaymentResponseSettlementAmountTypedDict(TypedDict):
     r"""The amount settled to your account for this payment, converted to the currency your account is settled in.
 
@@ -832,7 +891,12 @@ class ListSettlementPaymentResponseTypedDict(TypedDict):
     When creating recurring or stored cards payments, the ID of a specific [mandate](get-mandate) can be supplied to indicate which of
     the customer's accounts should be debited.
     """
-    customer_id: NotRequired[str]
+    customer_id: NotRequired[Nullable[str]]
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
     settlement_id: NotRequired[Nullable[str]]
     r"""The identifier referring to the [settlement](get-settlement) this payment was settled with."""
     order_id: NotRequired[Nullable[str]]
@@ -874,6 +938,11 @@ class ListSettlementPaymentResponseTypedDict(TypedDict):
     failed_at: NotRequired[Nullable[str]]
     r"""The date and time the payment failed, in ISO 8601 format. This parameter is omitted if the payment did not fail
     (yet).
+    """
+    embedded: NotRequired[ListSettlementPaymentResponseEmbeddedTypedDict]
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get payment when the `embed` parameter was used; never present on the responses of
+    Create, Update, or Cancel payment.
     """
     settlement_amount: NotRequired[
         ListSettlementPaymentResponseSettlementAmountTypedDict
@@ -1122,7 +1191,14 @@ class ListSettlementPaymentResponse(BaseModel):
     the customer's accounts should be debited.
     """
 
-    customer_id: Annotated[Optional[str], pydantic.Field(alias="customerId")] = None
+    customer_id: Annotated[
+        OptionalNullable[str], pydantic.Field(alias="customerId")
+    ] = UNSET
+    r"""The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+    payments, but can also be used on regular payments to enable single-click payments.
+
+    If `sequenceType` is set to `recurring`, this field is required.
+    """
 
     settlement_id: Annotated[
         OptionalNullable[str], pydantic.Field(alias="settlementId")
@@ -1191,6 +1267,15 @@ class ListSettlementPaymentResponse(BaseModel):
     )
     r"""The date and time the payment failed, in ISO 8601 format. This parameter is omitted if the payment did not fail
     (yet).
+    """
+
+    embedded: Annotated[
+        Optional[ListSettlementPaymentResponseEmbedded],
+        pydantic.Field(alias="_embedded"),
+    ] = None
+    r"""An object with the embedded resources you requested via the `embed` query string parameter. Only present
+    in the response of Get payment when the `embed` parameter was used; never present on the responses of
+    Create, Update, or Cancel payment.
     """
 
     settlement_amount: Annotated[
@@ -1293,6 +1378,7 @@ class ListSettlementPaymentResponse(BaseModel):
                 "expiresAt",
                 "expiredAt",
                 "failedAt",
+                "_embedded",
                 "settlementAmount",
             ]
         )
@@ -1314,6 +1400,7 @@ class ListSettlementPaymentResponse(BaseModel):
                 "routing",
                 "subscriptionId",
                 "mandateId",
+                "customerId",
                 "settlementId",
                 "orderId",
                 "statusReason",
