@@ -690,7 +690,7 @@ if TYPE_CHECKING:
         EntityWebhookEventLinks,
         EntityWebhookEventLinksTypedDict,
         EntityWebhookEventTypedDict,
-        EntityWebhookEventWebhookEventTypes,
+        EntityWebhookEventWebhookEventTypesResponse,
     )
     from .error_response import (
         ErrorResponse,
@@ -2557,6 +2557,7 @@ if TYPE_CHECKING:
         VoucherTypedDict,
     )
     from .webhook_event_types import WebhookEventTypes
+    from .webhook_event_types_response import WebhookEventTypesResponse
     from .webhook_status import WebhookStatus
     from . import internal
 
@@ -3074,7 +3075,7 @@ __all__ = [
     "EntityWebhookEventLinks",
     "EntityWebhookEventLinksTypedDict",
     "EntityWebhookEventTypedDict",
-    "EntityWebhookEventWebhookEventTypes",
+    "EntityWebhookEventWebhookEventTypesResponse",
     "EntityWebhookLinks",
     "EntityWebhookLinksTypedDict",
     "EntityWebhookTypedDict",
@@ -4593,6 +4594,7 @@ __all__ = [
     "VoucherStatus",
     "VoucherTypedDict",
     "WebhookEventTypes",
+    "WebhookEventTypesResponse",
     "WebhookStatus",
 ]
 
@@ -5132,7 +5134,7 @@ _dynamic_imports: dict[str, str] = {
     "EntityWebhookEventLinks": ".entity_webhook_event",
     "EntityWebhookEventLinksTypedDict": ".entity_webhook_event",
     "EntityWebhookEventTypedDict": ".entity_webhook_event",
-    "EntityWebhookEventWebhookEventTypes": ".entity_webhook_event",
+    "EntityWebhookEventWebhookEventTypesResponse": ".entity_webhook_event",
     "ErrorResponse": ".error_response",
     "ErrorResponseData": ".error_response",
     "ErrorsDocumentation": ".error_response",
@@ -6628,6 +6630,7 @@ _dynamic_imports: dict[str, str] = {
     "VoucherStatus": ".voucher",
     "VoucherTypedDict": ".voucher",
     "WebhookEventTypes": ".webhook_event_types",
+    "WebhookEventTypesResponse": ".webhook_event_types_response",
     "WebhookStatus": ".webhook_status",
 }
 

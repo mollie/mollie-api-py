@@ -1,4 +1,4 @@
-# EntityWebhookEventWebhookEventTypes
+# EntityWebhookEventWebhookEventTypesResponse
 
 The list of events to enable for this webhook. You may specify `'*'` to add all events, except those
 that require explicit selection.
@@ -6,9 +6,9 @@ that require explicit selection.
 ## Example Usage
 
 ```python
-from mollie.models import EntityWebhookEventWebhookEventTypes
+from mollie.models import EntityWebhookEventWebhookEventTypesResponse
 
-value = EntityWebhookEventWebhookEventTypes.PAYMENT_PAID
+value = EntityWebhookEventWebhookEventTypesResponse.PAYMENT_PAID
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
 ```

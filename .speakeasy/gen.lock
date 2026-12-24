@@ -1,19 +1,19 @@
 lockVersion: ""
 id: ""
 management:
-  docChecksum: 61132a282355ea77c1c51068a8244ace
+  docChecksum: a410975c8dfc5945048a4407ea1397b3
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.7
-  generationVersion: 2.973.8
-  releaseVersion: 1.12.10
-  configChecksum: fcfbd890a3cb63e636fad30cf158e2a4
+  speakeasyVersion: 1.814.8
+  generationVersion: 2.973.9
+  releaseVersion: 1.12.11
+  configChecksum: 7f6df6e8dc15ee0b6440409785beadcc
   repoURL: https://github.com/mollie/mollie-api-py.git
   installationURL: https://github.com/mollie/mollie-api-py.git
   published: true
 persistentEdits:
-  generation_id: 1e409243-50e3-4809-8b86-fe861abdb5f1
-  pristine_commit_hash: a3754a893963a9c8639442a5b8e6206b60c25b7b
-  pristine_tree_hash: 254e87072811d79bf77c487f09021e2755ebcb84
+  generation_id: 27299660-cfe0-40d1-89fb-3069cfd6a9f0
+  pristine_commit_hash: 6449358a5fe02ea7ad733267c6ecb37fc3200156
+  pristine_tree_hash: a818d0cf3811b87f4b3c54faa0df5a41010ecfcd
 features:
   python:
     additionalDependencies: 1.1.0
@@ -486,8 +486,8 @@ trackedFiles:
     pristine_git_object: d3d8fcd50a47ddd9612869db1223037cda27e6fa
   docs/models/createwebhook.md:
     id: 3103d2a611e4
-    last_write_checksum: sha1:eb81f5d68c194b4d5f78325e9b4e960550e393d7
-    pristine_git_object: a1df6f5d48defd2407a9d0d2905c6f56de873d26
+    last_write_checksum: sha1:30ad94653c6616bc1f81d796d9cb83a684acb81a
+    pristine_git_object: 5aa6ac90c8445994b605ca3755980c05a4ce2b89
   docs/models/createwebhookeventtypes.md:
     id: 3fdeaa142ee5
     last_write_checksum: sha1:64ed888422e2a53260daad540f194582c9fe1c06
@@ -1186,12 +1186,12 @@ trackedFiles:
     pristine_git_object: 88beb724329e1fc39af520fb5f263e07a84e5674
   docs/models/entitywebhook.md:
     id: 361d48680953
-    last_write_checksum: sha1:3b8688cc8db9950dcec6564c3109a249fb53c74f
-    pristine_git_object: 102bc38163cd115d6223e37bb36fa78401baf65e
+    last_write_checksum: sha1:b71802a9ec830d463981a11b892b12a1203d4477
+    pristine_git_object: 24389a9b4667bc932e486dfe0e0a12a36f239017
   docs/models/entitywebhookevent.md:
     id: 4608ce0972bf
-    last_write_checksum: sha1:61765e6a46212f4a7c7d014a23f527845ee6bf03
-    pristine_git_object: f75d7ad5dcf91b3794c9bef7690e32941bbe5958
+    last_write_checksum: sha1:167d8b7e045802d55e19c2a397d6c9d079f92fe2
+    pristine_git_object: d952ef601983a777c8020be5d58bc786b309d7f3
   docs/models/entitywebhookeventembedded.md:
     id: 2f5181894e43
     last_write_checksum: sha1:970d148cf1a074c74f941abf1294c6c27eb49c20
@@ -1200,10 +1200,10 @@ trackedFiles:
     id: 14a5bb4d4b2f
     last_write_checksum: sha1:3ed6e4655852cc69265c0a38412c967db76b6523
     pristine_git_object: b5789efb871223eea993e7a681280a93c1614805
-  docs/models/entitywebhookeventwebhookeventtypes.md:
-    id: 197b04a2a12d
-    last_write_checksum: sha1:d8968de8f873d2a47dbbbf2940ae560d9607e3ec
-    pristine_git_object: b38419e98518277b4d8df1f5604a8ad722569b68
+  docs/models/entitywebhookeventwebhookeventtypesresponse.md:
+    id: 5f3a60c3ecb2
+    last_write_checksum: sha1:ecb0186be63f4db8dfd80ce12ce50c227dbe978d
+    pristine_git_object: cbd94f0fef08d7155773e95e1d38b10176670847
   docs/models/entitywebhooklinks.md:
     id: 604767b2d528
     last_write_checksum: sha1:0965d49ee2486504f0feb948f50c12937f22441f
@@ -2406,8 +2406,8 @@ trackedFiles:
     pristine_git_object: 5492009e5fda8b5870b8545b196cc5002db8c587
   docs/models/listentitywebhook.md:
     id: b9a1bc200a10
-    last_write_checksum: sha1:44895ec9faf76961389852398dd215795b58bfbc
-    pristine_git_object: a528818cc6cd7ee5734c0e3d96d7cd5925afb2db
+    last_write_checksum: sha1:0736a1132cfc5fb9e93f914fc0715d833930d034
+    pristine_git_object: c8e329f2993b9871cf6dce83872dd842cb0e20c1
   docs/models/listentitywebhooklinks.md:
     id: 35f28e909bf0
     last_write_checksum: sha1:0465d92f565d14063f6800ad0753b01b286a9638
@@ -4544,6 +4544,10 @@ trackedFiles:
     id: 9f3a891e62d0
     last_write_checksum: sha1:c129d3f96906e6bc19269158c8ebf9cec5a11056
     pristine_git_object: dbdb7fda031ba06883f2d498e896fc882ea4a09f
+  docs/models/webhookeventtypesresponse.md:
+    id: 3add58c64fc8
+    last_write_checksum: sha1:9cd39bc07973343c56bcd284d744c34027b28c80
+    pristine_git_object: f11c2cbb2bedb8219657275ca34852a4ffcc96f1
   docs/models/webhookstatus.md:
     id: 68d3b89180be
     last_write_checksum: sha1:478687729a43a1a03d7825fe298e43cb6b4ecdd4
@@ -4722,8 +4726,8 @@ trackedFiles:
     pristine_git_object: cb9c15d314c1930557401074329ed7a737147919
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:722300252e9c0f62f63b89c367da76ca8c7a0f56
-    pristine_git_object: 9bda491d8b302e731c04d6ef150b03acdafedeb3
+    last_write_checksum: sha1:3415e6bfd4df2d3746b73078425eb15302d21379
+    pristine_git_object: 39fe5ab3a418c6ce325a21e93aa3fafb70dd29fc
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:17dcc3fb79415ed986719b824a6c91ba8b8d3d71
@@ -4750,8 +4754,8 @@ trackedFiles:
     pristine_git_object: e8d4d3154ec8db4ccf1d3cc59ac088776b37863d
   src/mollie/_version.py:
     id: 04555310b049
-    last_write_checksum: sha1:be50f9c740ebfad4f9fcd767c672888ae5e1f8cb
-    pristine_git_object: 7a7bbf57ae6ffb9002a3bd0b8f5f5988cb7e1cf3
+    last_write_checksum: sha1:fd23c0f7072aac08530227cf2c6351f43b548828
+    pristine_git_object: 0741be6232783c3157a6c3bdadf3d21d2b01707a
   src/mollie/accounts.py:
     id: 83fe34bf1ba6
     last_write_checksum: sha1:ce0389fd42e4972b6b3cfda02fa47dc3def055bc
@@ -4834,8 +4838,8 @@ trackedFiles:
     pristine_git_object: ec7075d59e6ac01711ead9637381addd2fe08869
   src/mollie/models/__init__.py:
     id: 6afa296e99ce
-    last_write_checksum: sha1:50498d6f42df3f72e14a83c4190401c88912bb8a
-    pristine_git_object: 84bf840f3ba11818bcf655e1038ea5549b49128a
+    last_write_checksum: sha1:732622fdf5f3e4e0e3f066ea479e8156f167c2b2
+    pristine_git_object: 29d4d6660cd0b68ecbddaeeabe56a7f2457fd6c7
   src/mollie/models/_links.py:
     id: c778bf22f272
     last_write_checksum: sha1:69f20edde25278dfe630734f8e5784e006d0358c
@@ -5130,8 +5134,8 @@ trackedFiles:
     pristine_git_object: 613d99d9aa62acaf9010df0702da8fa55d0a3c59
   src/mollie/models/create_webhook.py:
     id: 90f838fcce7a
-    last_write_checksum: sha1:c1d721e479fc8b15e7817fb71e678d7e4a6b7e58
-    pristine_git_object: 635075feb26c5fd2ce9b1e7ae8600471e8b4ca42
+    last_write_checksum: sha1:fbe6797699c00ff45b7818c02c3e965e864047b1
+    pristine_git_object: 5a0f9b2a9e076bfedfb727746a0cde29449b48df
   src/mollie/models/create_webhookop.py:
     id: f9420635142f
     last_write_checksum: sha1:d9c30232d72521b7285fd91685336f835db30986
@@ -5418,12 +5422,12 @@ trackedFiles:
     pristine_git_object: 673c9ca10185db6d3405439a1f32ebf801cff626
   src/mollie/models/entity_webhook.py:
     id: a02d7f20e353
-    last_write_checksum: sha1:bef55a64ec50c1de673091ad880a5c9cf7b8cb75
-    pristine_git_object: be63676e77d661662ef25c5d51cd2124a0fa3f62
+    last_write_checksum: sha1:5760e5eb4e7b62e1ac19f9a6653018066b2313d5
+    pristine_git_object: 21fd8ad7ba4a0018e9198255ffedd841265d383b
   src/mollie/models/entity_webhook_event.py:
     id: 2db7196b42ba
-    last_write_checksum: sha1:e1da27e29703b05e843ac8446275f8eb38119eb4
-    pristine_git_object: cdb15ff3afa7c45197962c4673b43686b886b596
+    last_write_checksum: sha1:0796c520d1c6443f4769ebb269823957c554d6a2
+    pristine_git_object: a9ce8d709aa5b244b32ae8c23f14785b9b072d3a
   src/mollie/models/error_response.py:
     id: db6489b710b3
     last_write_checksum: sha1:9a442cfe8e30760f983793aa1fc784d3e2c1481e
@@ -5810,8 +5814,8 @@ trackedFiles:
     pristine_git_object: f8419a127269fd35f8ddb14444cb359764d303e2
   src/mollie/models/list_entity_webhook.py:
     id: c7c7c2acfb8b
-    last_write_checksum: sha1:45c903939f57c5e9bf3831f4aecdb3a0a0b4195e
-    pristine_git_object: fcbe78420cfd34c7b1eb3f5a00b4e83eb231619d
+    last_write_checksum: sha1:25dab59dfc2a232b8117f9add3495f60e4837fbd
+    pristine_git_object: 2f461d2e94228796af08237dd5ebf439dfac9b91
   src/mollie/models/list_filesop.py:
     id: 2f53eb9ef8f1
     last_write_checksum: sha1:44781c0693b78226325c5ed2193a768ae055281a
@@ -6756,6 +6760,10 @@ trackedFiles:
     id: 2e00ccde906c
     last_write_checksum: sha1:c597d6178c0f4da2b584b7f0b0f4c566df2d2c6c
     pristine_git_object: b7af139017affdfc329ee82b9428202332b5223d
+  src/mollie/models/webhook_event_types_response.py:
+    id: cbc342f5ab8c
+    last_write_checksum: sha1:8eceb07ddba37b291eec484e4d77a5cb8edc7135
+    pristine_git_object: a0b7b800a204a98ee5565423ffb500e26039f1ea
   src/mollie/models/webhook_status.py:
     id: 450da8431c7d
     last_write_checksum: sha1:3cb36590dc4b85d46178604969915de95b868f73
@@ -12930,4 +12938,6 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Python SDK Changes:\n* `client.captures.list()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.captures[]._embedded` **Added**\n* `client.refunds.get()`:  `request.embed` **Changed** (Breaking ⚠️)\n* `client.captures.get()`:  `request.embed` **Changed** (Breaking ⚠️)\n* `client.settlements.list_chargebacks()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.chargebacks[]._embedded` **Added**\n* `client.chargebacks.get()`:  `request.embed` **Changed** (Breaking ⚠️)\n* `client.chargebacks.list()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.chargebacks[]._embedded` **Added**\n* `client.refunds.list()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.refunds[]._embedded` **Added**\n* `client.refunds.all()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.refunds[]._embedded` **Added**\n* `client.chargebacks.all()`: \n  *  `request.embed` **Changed** (Breaking ⚠️)\n  *  `response._embedded.chargebacks[]._embedded` **Added**\n* `client.captures.create()`:  `response._embedded` **Added**\n* `client.settlements.list_refunds()`:  `response._embedded.refunds[]._embedded` **Added**\n* `client.payments.list()`:  `response._embedded.payments[]._embedded` **Added**\n* `client.payments.update()`:  `response._embedded` **Added**\n* `client.payments.get()`:  `response._embedded` **Changed**\n* `client.payments.cancel()`:  `response._embedded` **Added**\n* `client.settlements.list_captures()`:  `response._embedded.captures[]._embedded` **Added**\n* `client.webhook_events.get()`:  `response._embedded.entity` **Changed**\n* `client.payments.create()`:  `response._embedded` **Added**\n* `client.settlements.list_payments()`:  `response._embedded.payments[]._embedded` **Added**\n* `client.refunds.create()`:  `response._embedded` **Added**\n* `client.payment_links.list_payments()`:  `response._embedded.payments[]._embedded` **Added**\n* `client.customers.create_payment()`:  `response._embedded` **Added**\n* `client.customers.list_payments()`:  `response._embedded.payments[]._embedded` **Added**\n* `client.subscriptions.list_payments()`:  `response._embedded.payments[]._embedded` **Added**\n"
+releaseNotes: |
+  ## Python SDK Changes:
+  * `client.webhook_events.get()`:  `response` **Changed** (Breaking ⚠️)
