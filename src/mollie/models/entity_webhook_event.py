@@ -39,7 +39,9 @@ from typing import Optional, Union
 from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
-class EntityWebhookEventWebhookEventTypes(str, Enum, metaclass=utils.OpenEnumMeta):
+class EntityWebhookEventWebhookEventTypesResponse(
+    str, Enum, metaclass=utils.OpenEnumMeta
+):
     r"""The list of events to enable for this webhook. You may specify `'*'` to add all events, except those
     that require explicit selection.
     """
@@ -245,7 +247,7 @@ class EntityWebhookEventTypedDict(TypedDict):
     r"""Indicates the response contains a webhook event object. Will always contain the string `event` for this endpoint."""
     id: str
     r"""The identifier uniquely referring to this event."""
-    webhook_event_types: EntityWebhookEventWebhookEventTypes
+    webhook_event_types_response: EntityWebhookEventWebhookEventTypesResponse
     entity_id: str
     r"""The entity token that triggered the event"""
     created_at: str
@@ -263,8 +265,8 @@ class EntityWebhookEvent(BaseModel):
     id: str
     r"""The identifier uniquely referring to this event."""
 
-    webhook_event_types: Annotated[
-        EntityWebhookEventWebhookEventTypes, pydantic.Field(alias="type")
+    webhook_event_types_response: Annotated[
+        EntityWebhookEventWebhookEventTypesResponse, pydantic.Field(alias="type")
     ]
 
     entity_id: Annotated[str, pydantic.Field(alias="entityId")]
@@ -281,11 +283,11 @@ class EntityWebhookEvent(BaseModel):
     ] = UNSET
     r"""Full payload of the event."""
 
-    @field_serializer("webhook_event_types")
-    def serialize_webhook_event_types(self, value):
+    @field_serializer("webhook_event_types_response")
+    def serialize_webhook_event_types_response(self, value):
         if isinstance(value, str):
             try:
-                return models.EntityWebhookEventWebhookEventTypes(value)
+                return models.EntityWebhookEventWebhookEventTypesResponse(value)
             except ValueError:
                 return value
         return value

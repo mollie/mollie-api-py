@@ -4,7 +4,7 @@
 from __future__ import annotations
 from .mode import Mode
 from .url import URL, URLTypedDict
-from .webhook_event_types import WebhookEventTypes
+from .webhook_event_types_response import WebhookEventTypesResponse
 from .webhook_status import WebhookStatus
 from mollie import models
 from mollie.types import (
@@ -55,7 +55,7 @@ class EntityWebhookTypedDict(TypedDict):
     r"""The subscription's date time of creation."""
     name: str
     r"""The subscription's name."""
-    event_types: List[WebhookEventTypes]
+    event_types: List[WebhookEventTypesResponse]
     r"""The events types that are subscribed."""
     status: WebhookStatus
     r"""The subscription's current status."""
@@ -86,7 +86,9 @@ class EntityWebhook(BaseModel):
     name: str
     r"""The subscription's name."""
 
-    event_types: Annotated[List[WebhookEventTypes], pydantic.Field(alias="eventTypes")]
+    event_types: Annotated[
+        List[WebhookEventTypesResponse], pydantic.Field(alias="eventTypes")
+    ]
     r"""The events types that are subscribed."""
 
     status: WebhookStatus
