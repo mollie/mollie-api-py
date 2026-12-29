@@ -40,11 +40,11 @@ class EntityCaptureResponseLinksTypedDict(TypedDict):
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
     payment: URLTypedDict
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
-    documentation: URLTypedDict
-    r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
     settlement: NotRequired[Nullable[URLNullableTypedDict]]
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
     shipment: NotRequired[Nullable[URLNullableTypedDict]]
+    r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
+    documentation: NotRequired[URLTypedDict]
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
 
 
@@ -57,13 +57,13 @@ class EntityCaptureResponseLinks(BaseModel):
     payment: URL
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
 
-    documentation: URL
-    r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
-
     settlement: OptionalNullable[URLNullable] = UNSET
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
 
     shipment: OptionalNullable[URLNullable] = UNSET
+    r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
+
+    documentation: Optional[URL] = None
     r"""In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field."""
 
     @model_serializer(mode="wrap")
@@ -71,7 +71,7 @@ class EntityCaptureResponseLinks(BaseModel):
         return serialize_with_info(self.serialize_model, handler, info)
 
     def serialize_model(self, handler):
-        optional_fields = set(["settlement", "shipment"])
+        optional_fields = set(["settlement", "shipment", "documentation"])
         nullable_fields = set(["settlement", "shipment"])
         exclude_none = current_exclude_none()
         skip_filtered = exclude_none is False or current_filtered_dump()
