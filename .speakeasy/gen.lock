@@ -1,19 +1,19 @@
 lockVersion: ""
 id: ""
 management:
-  docChecksum: 9db9635df262c51f70fc5193332ebe89
+  docChecksum: 8f5aa097e5146205acfaa83c27e9af6a
   docVersion: 1.0.0
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 1.12.12
-  configChecksum: e8e5e034a8cd1b2c6f92581bd74e31fb
+  releaseVersion: 1.12.13
+  configChecksum: 961d4e4253a0a65c5d8c6e782095c064
   repoURL: https://github.com/mollie/mollie-api-py.git
   installationURL: https://github.com/mollie/mollie-api-py.git
   published: true
 persistentEdits:
-  generation_id: 49ac610d-764c-4475-bb1c-37fa6dd5e5d0
-  pristine_commit_hash: ef31ad210fc47e9add83e2c012a823956235f0c4
-  pristine_tree_hash: 5de10b3a4ae248d70f0e9c7f668d88b568b02232
+  generation_id: 6896d836-c684-49ab-b810-d99353a3d962
+  pristine_commit_hash: a493fd7469b715e389f59d0a0ef8b85d257b2844
+  pristine_tree_hash: 02767ce57a3e9667b73ceef3799bfa82aecec102
 features:
   python:
     additionalDependencies: 1.1.0
@@ -2518,8 +2518,8 @@ trackedFiles:
     pristine_git_object: 2d24399bf2f59feb02adac86e6fc81c403564f57
   docs/models/listmethodsrequest.md:
     id: b8d73025ce4a
-    last_write_checksum: sha1:e9b0517faba2c596325cad6959548c1e46808238
-    pristine_git_object: 860d0eacb8f22caa468c94653296fc85f0536697
+    last_write_checksum: sha1:92b1185fd265b78abc024ac378df783419de164e
+    pristine_git_object: 564b26d667a6b67261d0ec512a6a5f810a690221
   docs/models/listmethodsresponse.md:
     id: e6c15597a00d
     last_write_checksum: sha1:4a215c77eba01b160be691b126a36ae1fbfadd14
@@ -4622,8 +4622,8 @@ trackedFiles:
     pristine_git_object: 584df3e13c57c5c507691b776264728c5ff63511
   docs/sdks/methods/README.md:
     id: 430c1db41d45
-    last_write_checksum: sha1:a22b7c7bd0c20610320a762967499ee3b8c40ff9
-    pristine_git_object: 22ae02aa6104f605276e32df2fc703e66d406681
+    last_write_checksum: sha1:d50736c401b736d070cd106eb5fc871a6336f702
+    pristine_git_object: b231c3a59f352c1b836050f595c88fa1bda7d135
   docs/sdks/oauth/README.md:
     id: 80ad2c1a7b62
     last_write_checksum: sha1:cf9d4f68323bf490a41e5c1755e8eaa2a86925a1
@@ -4726,8 +4726,8 @@ trackedFiles:
     pristine_git_object: cb9c15d314c1930557401074329ed7a737147919
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:cee3c7847d392f82a25351eaec8c2ebbc47f3e44
-    pristine_git_object: 0119f38bf32f05ec310e57975af8fa54f5da3635
+    last_write_checksum: sha1:7e263d610df63908d6cbe95d53ab1a4a0610b173
+    pristine_git_object: 57695d0c04f7a2ead55e40fbc92ff7b60adcc882
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:17dcc3fb79415ed986719b824a6c91ba8b8d3d71
@@ -4754,8 +4754,8 @@ trackedFiles:
     pristine_git_object: e8d4d3154ec8db4ccf1d3cc59ac088776b37863d
   src/mollie/_version.py:
     id: 04555310b049
-    last_write_checksum: sha1:d5f9c066c55b9a97d33de918e4ba6a928d46b314
-    pristine_git_object: 62c19a0349909449f021eb3bc4c60627d5cd2c91
+    last_write_checksum: sha1:2e7640b85e051de48c4c061b84937210a6711877
+    pristine_git_object: 61f28093773763589affb17390662c0206938d58
   src/mollie/accounts.py:
     id: 83fe34bf1ba6
     last_write_checksum: sha1:ce0389fd42e4972b6b3cfda02fa47dc3def055bc
@@ -4834,8 +4834,8 @@ trackedFiles:
     pristine_git_object: 0cb31538d68ac677e26d2d5464366dc6cb58b347
   src/mollie/methods.py:
     id: 29a56c8fab24
-    last_write_checksum: sha1:52adbead477c71e7e9d709a181229d20c153fba9
-    pristine_git_object: ec7075d59e6ac01711ead9637381addd2fe08869
+    last_write_checksum: sha1:b15adeb01bc495ef24caee28e96d64fd2ea4f17b
+    pristine_git_object: fc30e651f81a36a87a34f89fcd397c7a6c32e872
   src/mollie/models/__init__.py:
     id: 6afa296e99ce
     last_write_checksum: sha1:732622fdf5f3e4e0e3f066ea479e8156f167c2b2
@@ -5842,8 +5842,8 @@ trackedFiles:
     pristine_git_object: 47aaa12106c8a6f374f35d4f802cf6777475f62e
   src/mollie/models/list_methodsop.py:
     id: 7d9f911ed6b8
-    last_write_checksum: sha1:5d94353e7c6268391c5052fabe32a0d49e81ce90
-    pristine_git_object: 4ed53205db97ad2e5d34a6b7b7a6bf066e315fb4
+    last_write_checksum: sha1:750f03bde2f3adccaf0078725f7077b73aa2aafb
+    pristine_git_object: 983772fe12a18f49947816ba680e0f2ce1bccf16
   src/mollie/models/list_partner_clientsop.py:
     id: b1b825b39254
     last_write_checksum: sha1:e9e5d880b2489b5d8ae41352e1801ea9587ae100
@@ -8957,8 +8957,8 @@ examples:
           locale: "en_US"
           amount: {"currency": "EUR", "value": "10.00"}
           billingCountry: "DE"
-          includeWallets: "applepay"
-          orderLineCategories: "eco"
+          includeWallets: ["applepay"]
+          orderLineCategories: ["eco"]
         header:
           idempotency-key: "123e4567-e89b-12d3-a456-426"
           X-Client-Signature: "MEUCIQDx8sJvK3z..."
@@ -8973,8 +8973,8 @@ examples:
           locale: "en_US"
           amount: {"currency": "EUR", "value": "10.00"}
           billingCountry: "DE"
-          includeWallets: "applepay"
-          orderLineCategories: "eco"
+          includeWallets: ["applepay"]
+          orderLineCategories: ["eco"]
         header:
           idempotency-key: "123e4567-e89b-12d3-a456-426"
           X-Client-Signature: "MEUCIQDx8sJvK3z..."
@@ -8989,8 +8989,8 @@ examples:
           locale: "en_US"
           amount: {"currency": "EUR", "value": "10.00"}
           billingCountry: "DE"
-          includeWallets: "applepay"
-          orderLineCategories: "eco"
+          includeWallets: ["applepay"]
+          orderLineCategories: ["eco"]
         header:
           idempotency-key: "123e4567-e89b-12d3-a456-426"
           X-Client-Signature: "MEUCIQDx8sJvK3z..."
@@ -9005,8 +9005,8 @@ examples:
           locale: "en_US"
           amount: {"currency": "EUR", "value": "10.00"}
           billingCountry: "DE"
-          includeWallets: "applepay"
-          orderLineCategories: "eco"
+          includeWallets: ["applepay"]
+          orderLineCategories: ["eco"]
         header:
           idempotency-key: "123e4567-e89b-12d3-a456-426"
           X-Client-Signature: "MEUCIQDx8sJvK3z..."
@@ -12940,19 +12940,4 @@ examplesVersion: 1.0.2
 generatedTests: {}
 releaseNotes: |
   ## Python SDK Changes:
-  * `client.settlements.list_payments()`:  `response._embedded.payments[]._embedded` **Changed**
-  * `client.webhook_events.get()`:  `response._embedded.entity` **Changed**
-  * `client.payments.create()`:  `response._embedded` **Changed**
-  * `client.payments.list()`:  `response._embedded.payments[]._embedded` **Changed**
-  * `client.payments.get()`:  `response._embedded` **Changed**
-  * `client.payments.update()`:  `response._embedded` **Changed**
-  * `client.payments.cancel()`:  `response._embedded` **Changed**
-  * `client.refunds.create()`:  `response._links.documentation` **Changed**
-  * `client.refunds.get()`:  `response._links.documentation` **Changed**
-  * `client.chargebacks.get()`:  `response._links.documentation` **Changed**
-  * `client.captures.create()`:  `response._links.documentation` **Changed**
-  * `client.captures.get()`:  `response._links.documentation` **Changed**
-  * `client.payment_links.list_payments()`:  `response._embedded.payments[]._embedded` **Changed**
-  * `client.customers.create_payment()`:  `response._embedded` **Changed**
-  * `client.customers.list_payments()`:  `response._embedded.payments[]._embedded` **Changed**
-  * `client.subscriptions.list_payments()`:  `response._embedded.payments[]._embedded` **Changed**
+  * `client.methods.list()`:  `request` **Changed** (Breaking ⚠️)
