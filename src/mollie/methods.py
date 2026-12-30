@@ -7,7 +7,7 @@ from mollie._hooks import HookContext
 from mollie.types import Nullable, OptionalNullable, UNSET
 from mollie.utils import get_security_from_env
 from mollie.utils.unmarshal_json_response import unmarshal_json_response
-from typing import Any, Mapping, Optional, Union
+from typing import Any, Iterable, List, Mapping, Optional, Union
 
 
 class Methods(BaseSDK):
@@ -19,8 +19,10 @@ class Methods(BaseSDK):
         amount: Optional[Union[models.Amount, models.AmountTypedDict]] = None,
         resource: Optional[models.MethodResourceParameter] = None,
         billing_country: Optional[str] = None,
-        include_wallets: Optional[models.MethodIncludeWalletsParameter] = None,
-        order_line_categories: Optional[models.LineCategories] = None,
+        include_wallets: Optional[
+            Iterable[models.MethodIncludeWalletsParameter]
+        ] = None,
+        order_line_categories: Optional[Iterable[models.LineCategories]] = None,
         profile_id: Optional[str] = None,
         include: OptionalNullable[str] = UNSET,
         testmode: Optional[bool] = None,
@@ -118,8 +120,12 @@ class Methods(BaseSDK):
             amount=utils.get_pydantic_model(amount, Optional[models.Amount]),
             resource=resource,
             billing_country=billing_country,
-            include_wallets=include_wallets,
-            order_line_categories=order_line_categories,
+            include_wallets=utils.unmarshal(
+                include_wallets, Optional[List[models.MethodIncludeWalletsParameter]]
+            ),
+            order_line_categories=utils.unmarshal(
+                order_line_categories, Optional[List[models.LineCategories]]
+            ),
             profile_id=profile_id,
             include=include,
             testmode=testmode,
@@ -229,8 +235,10 @@ class Methods(BaseSDK):
         amount: Optional[Union[models.Amount, models.AmountTypedDict]] = None,
         resource: Optional[models.MethodResourceParameter] = None,
         billing_country: Optional[str] = None,
-        include_wallets: Optional[models.MethodIncludeWalletsParameter] = None,
-        order_line_categories: Optional[models.LineCategories] = None,
+        include_wallets: Optional[
+            Iterable[models.MethodIncludeWalletsParameter]
+        ] = None,
+        order_line_categories: Optional[Iterable[models.LineCategories]] = None,
         profile_id: Optional[str] = None,
         include: OptionalNullable[str] = UNSET,
         testmode: Optional[bool] = None,
@@ -328,8 +336,12 @@ class Methods(BaseSDK):
             amount=utils.get_pydantic_model(amount, Optional[models.Amount]),
             resource=resource,
             billing_country=billing_country,
-            include_wallets=include_wallets,
-            order_line_categories=order_line_categories,
+            include_wallets=utils.unmarshal(
+                include_wallets, Optional[List[models.MethodIncludeWalletsParameter]]
+            ),
+            order_line_categories=utils.unmarshal(
+                order_line_categories, Optional[List[models.LineCategories]]
+            ),
             profile_id=profile_id,
             include=include,
             testmode=testmode,

@@ -124,11 +124,11 @@ class ListMethodsRequestTypedDict(TypedDict):
 
     Example: `/v2/methods?resource=orders&billingCountry=DE`
     """
-    include_wallets: NotRequired[MethodIncludeWalletsParameter]
+    include_wallets: NotRequired[List[MethodIncludeWalletsParameter]]
     r"""A comma-separated list of the wallets you support in your checkout. Wallets often require wallet specific code
     to check if they are available on the shoppers device, hence the need to indicate your support.
     """
-    order_line_categories: NotRequired[LineCategories]
+    order_line_categories: NotRequired[List[LineCategories]]
     r"""A comma-separated list of the line categories you support in your checkout.
 
     Example: `/v2/methods?orderLineCategories=eco,meal`
@@ -217,18 +217,18 @@ class ListMethodsRequest(BaseModel):
     """
 
     include_wallets: Annotated[
-        Optional[MethodIncludeWalletsParameter],
+        Optional[List[MethodIncludeWalletsParameter]],
         pydantic.Field(alias="includeWallets"),
-        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=False)),
     ] = None
     r"""A comma-separated list of the wallets you support in your checkout. Wallets often require wallet specific code
     to check if they are available on the shoppers device, hence the need to indicate your support.
     """
 
     order_line_categories: Annotated[
-        Optional[LineCategories],
+        Optional[List[LineCategories]],
         pydantic.Field(alias="orderLineCategories"),
-        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=False)),
     ] = None
     r"""A comma-separated list of the line categories you support in your checkout.
 
